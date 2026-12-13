@@ -7,6 +7,53 @@ English-only reading list is at `/papers/`.
 Run `sh scripts/build.sh` to build and validate production output. Hugo is
 located by the existing helper; no npm install is needed.
 
+## Family tree
+
+The unlisted family tree is at `/family/` and `/es/family/`. Shared people and
+parent links live in `data/family.json`. Exact dates use `birthDate` and
+`deathDate` in `YYYY`, `YYYY-MM`, or `YYYY-MM-DD` form. The earlier `birthYear`
+and `deathYear` fields are still supported. Cards show years; hover, focus, or
+tap an underlined year for its full available date. A single unknown endpoint
+shows `?`; if both are unknown the date line is omitted. There is no fixed
+generation limit, and distant generations use Roman numerals.
+
+Rodolfo's 46 profiles were transcribed from FamilySearch on December 13, 2026.
+`docs/familysearch-rodolfo-vassallo.txt` contains the complete text tree,
+profile links, and discrepancies needing review. The corresponding `.jsonl`
+file preserves the original values, including estimates and branches excluded
+from display. The text also appends every original profile, including those
+excluded from the selected tree. The `-edits.json` file records the family's subsequent decisions:
+end the Rodino line at Bernardino (excluding Francesco and his ancestors),
+remove incomplete parent couples, normalize names and accents, and fill missing
+birth countries from the family's information. It adds no unverified towns.
+These are the site's contributed tree facts, not independent verification of
+historical documents.
+
+After editing that transcription, run `python3 scripts/import_familysearch.py`
+to regenerate the text tree and Rodolfo's website records. This works offline
+and does not modify FamilySearch. Use
+`python3 scripts/import_familysearch.py --check` to check synchronization, and
+`python3 scripts/family.test.py` for the
+date parsing and ancestor graph regression checks.
+
+The maternal review uses `docs/familysearch-maternal.jsonl` (70 profiles) and
+`docs/familysearch-maternal-original.json` (the 42 original family records).
+`docs/familysearch-maternal.txt` contains the selected tree, discrepancies,
+all original family data, and all transcribed profiles, including incomplete
+names, approximate dates, duplicate parent couples, and rejected links.
+`docs/familysearch-maternal-edits.json` maps profiles to existing people and
+records explicit choices. Conflicting family dates are preserved; blank source
+fields do not erase family knowledge. The family supplied Spain for missing
+countries in the Galician branches and Italy for the remaining new ancestors;
+these overrides add no towns
+and do not alter the original transcription.
+The impossible Codutti parent link and the disputed Metica parent link are
+excluded from display. Research files are outside Hugo's published content.
+
+Run `python3 scripts/import_maternal_familysearch.py` to regenerate the maternal
+text and website data, or add `--check` to verify synchronization. Both importers
+work offline, leave FamilySearch untouched, and preserve the other branches.
+
 ## Reading list
 
 The page reads the public Zotero group **6771640**, configured in

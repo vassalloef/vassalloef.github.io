@@ -1,0 +1,5 @@
+{{- with .date -}}
+  <time datetime="{{ . }}">{{ if gt (len .) 4 }}<button type="button" class="date-detail" data-date="{{ partial "family-date.html" (dict "date" . "months" $.months) }}" data-tooltip-label="{{ $.label }}" title="{{ partial "family-date.html" (dict "date" . "months" $.months) }}" aria-label="{{ $.label }}: {{ partial "family-date.html" (dict "date" . "months" $.months) }}" aria-expanded="false" aria-controls="birthplace-tooltip">{{ substr . 0 4 }}</button>{{ else }}{{ . }}{{ end }}</time>
+{{- else -}}
+  {{- with .year -}}{{ . }}{{- else -}}{{ $.missing }}{{- end -}}
+{{- end -}}

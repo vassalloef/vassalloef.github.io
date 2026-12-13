@@ -1,0 +1,10 @@
+{{- $number := int . -}}
+{{- $roman := "" -}}
+{{- range (slice (dict "value" 1000 "symbol" "M") (dict "value" 900 "symbol" "CM") (dict "value" 500 "symbol" "D") (dict "value" 400 "symbol" "CD") (dict "value" 100 "symbol" "C") (dict "value" 90 "symbol" "XC") (dict "value" 50 "symbol" "L") (dict "value" 40 "symbol" "XL") (dict "value" 10 "symbol" "X") (dict "value" 9 "symbol" "IX") (dict "value" 5 "symbol" "V") (dict "value" 4 "symbol" "IV") (dict "value" 1 "symbol" "I")) -}}
+  {{- $count := int (div $number .value) -}}
+  {{- if gt $count 0 -}}
+    {{- $roman = printf "%s%s" $roman (strings.Repeat $count .symbol) -}}
+    {{- $number = mod $number .value -}}
+  {{- end -}}
+{{- end -}}
+{{- return (printf "Gen. %s" $roman) -}}

@@ -1,0 +1,109 @@
+{
+  "localIds": {
+    "P31R-NSM": "omar-1922",
+    "G8RZ-P4M": "ana-maria",
+    "GRMF-VW1": "constantino",
+    "GR9J-4C6": "carmen",
+    "G27T-R27": "jose-athos",
+    "G7JX-78W": "francisco-teodoro",
+    "G5CZ-PM7": "cecilia-josefina",
+    "GNZF-98H": "ana-vispo",
+    "G7JP-N3N": "ignazio-lentati",
+    "GR96-GMM": "corina-peregrini",
+    "GRMY-W2Z": "mateo-sassari",
+    "GRMX-4BB": "teresa-mazzoneto",
+    "K8LH-GH1": "julia-codutti",
+    "KCQ5-TW4": "jose-bravo",
+    "LCZC-N3R": "santiago-zampa",
+    "LCZC-NHK": "delfina",
+    "GH43-X89": "francisco-antonio-vispo-blanco",
+    "GNZF-7P2": "sofia-espino",
+    "G7VW-H36": "pasquale-lentati",
+    "G7VW-DXX": "angiola-magnini",
+    "G7JP-QGN": "giovanni-battista-peregrini",
+    "G7JP-NQH": "luigia-corina-metica",
+    "L6H3-KGT": "luigi-codutti",
+    "L6H3-LVC": "cecilia-pegoraro",
+    "L6W1-W27": "luis-bravo",
+    "L6W1-W2T": "maria-chilese",
+    "LZYD-GBS": "antonio-zampa",
+    "LZYD-P7J": "domenica-franzolini",
+    "LTLB-PLP": "antonio-vispo-basanta",
+    "LTLB-1QB": "josefa-blanco-lopez",
+    "9NGG-RNJ": "juan-leon-espino",
+    "LTLB-1FV": "gregoria-alegre",
+    "G7VW-RTX": "stefano-giuseppe-magnini",
+    "G7V4-8QZ": "angiola-cantoreggi",
+    "G48F-QJG": "giussepe-peregrini",
+    "G7JP-ZGD": "santina-marliani",
+    "L6W1-WGY": "santiago-bravo",
+    "L6W1-WPR": "anna-peressutti",
+    "L6W1-43S": "giuseppe-chilese",
+    "L6W1-47T": "monica-peruzzi"
+  },
+  "requireCompleteParentPairs": true,
+  "stopAtProfiles": [
+    "L6H3-KGT",
+    "G7JP-NQH",
+    "G7Y6-585",
+    "GQGL-XZB",
+    "GQGG-SC3",
+    "GXX8-98H"
+  ],
+  "parentCoupleChoices": {
+    "G27T-R27": 0
+  },
+  "preserveDates": {
+    "P31R-NSM": [
+      "birth"
+    ],
+    "G8RZ-P4M": [
+      "birth"
+    ]
+  },
+  "preserveBirthplaceProfiles": [
+    "LTLB-1FV"
+  ],
+  "nameWords": {
+    "Maria": "María",
+    "Jose": "José",
+    "Lopez": "López",
+    "Angelo": "Ángelo",
+    "Angela": "Ángela",
+    "Geronima": "Gerónima",
+    "Domenica": "Doménica",
+    "Ramon": "Ramón",
+    "Leon": "León",
+    "Fernandez": "Fernández",
+    "Monica": "Mónica",
+    "Domenico": "Doménico"
+  },
+  "notes": [
+    "Omar Hugo Lentati Villalba (P31R-NSM): FamilySearch dice 23/07/1920; el árbol familiar dice 1922–1976. Se conservan 1922 y 1976. No se combina el día y mes de una fecha discrepante con el año familiar.",
+    "Ana Sassari Vispo (G8RZ-P4M): FamilySearch dice 23/07/1920, exactamente la misma fecha que su esposo, y no da defunción; la familia aportó 1919–1971 y Salto. Se conservan esos datos y el nombre Ana María Sassari. La coincidencia de fechas requiere revisar documentos.",
+    "Se preservan los nombres familiares existentes; variantes como Constantino Eliseo Lentati, Ana Vispo Espino Leida, Maria Chilisi y Domenica O Dominga Franzolini quedan en las fichas originales.",
+    "Cecilia Josefina Bravo (G5CZ-PM7): no tiene padres ni nacimiento cargados en FamilySearch. Se mantiene el vínculo familiar previo con José Bravo y Julia Codutti, y La Eduvigis como lugar de nacimiento. Las fichas de José y Julia se localizaron por separado; su matrimonio coincide con el árbol familiar. FamilySearch no documenta aquí el enlace de Cecilia con ellos.",
+    "José Athos Sassari (G27T-R27): figuran dos parejas de padres. Se conserva Mateo Sassari (GRMY-W2Z) y Teresa Mazzoneto (GRMX-4BB), que coinciden con los nombres familiares. Las fichas alternativas Mateo Sassaro (GNZX-B5B) y Teresa Mazzoneto (GNZF-S3V) se archivan, sin fusionarlas ni mostrarlas dos veces.",
+    "Carmen Villalba y Delfina Van de Voorde: cada ficha repite uno de los padres en una segunda relación incompleta. Se usa la pareja completa; ambas presentaciones se conservan en la transcripción.",
+    "Leona Villalba (G7Y6-585): aparecen Pedro Villalba / la Cruz Verón y Verón / Cruz Benítez como parejas alternativas. La primera carece de un nombre personal inequívoco y la segunda tiene solo un apellido. Se omiten ambas parejas y sus antepasados de la página. Ramón Villalba solo tiene un progenitor llamado Cruz, que también se excluye.",
+    "Luigi Codutti (L6H3-KGT), nacido en 1858, está enlazado a Severo Yedro (1880) y Juana Cáceres (1885). Ese vínculo es cronológicamente imposible: la página termina en Luigi. Se consultaron y guardaron ambas fichas para documentar el problema; no se siguió esa ascendencia errónea. Sus enlaces a Giovanni Battista Codutti (GQGG-7MQ), Rosa Dreosso (GQGL-2BQ), Giovanni Bernardinis (GQGL-124) y Maria Martini (G9LM-7LR) están transcritos, pero esas cuatro fichas no se consultaron.",
+    "Giovanni Battista Peregrini (G7JP-QGN) y su esposa Luigia Corina Metica (G7JP-NQH) tienen los mismos padres enlazados. Se conserva el vínculo de Giovanni ya presente en el árbol familiar; no se agrega esa pareja a Luigia sin documentación. Giussepe Peregrini tiene solo un padre conocido (G48F-3FD), por lo que ese nivel no se muestra.",
+    "Gregoria Alegre (LTLB-1FV): FamilySearch da Argentina, frente a Uruguay en el árbol familiar. Se mantiene Uruguay y se archiva la discrepancia; no hay localidad para resolverla.",
+    "Las fechas aproximadamente 1837 de Luigi Pegoraro y aproximadamente 1780 de Giuseppe Franzolini y Rosa Fabris permanecen en el texto, sin convertirse en años exactos en la página.",
+    "No se confunden otros eventos con hechos vitales: por ejemplo, la inscripción de defunción de José Athos Sassari del 11/09/1960 no se usa como fecha de defunción.",
+    "Las ramas admisibles terminan en fichas sin más padres cargados. Los nacimientos exactos más antiguos añadidos son los de Bernardino Zampa y Doménica Bon, ambos de 1790; no se encontró una continuación materna hasta el siglo XVII en estos vínculos.",
+    "Indicación posterior de la familia sobre los antepasados nuevos sin país de nacimiento: España para Tereza Fernández, José Blanco y Juana López, de las ramas gallegas; Italia para Ramón Villalba, Leona Villalba, Pedro Vandervorde, María Matilde Domenero, Rosa Del Do, Francesco Peruzzi y Ángela Fin. Estos países son aportes familiares, no datos de FamilySearch; las localidades siguen vacías."
+  ],
+  "birthCountryOverrides": {
+    "G7YP-D33": "IT",
+    "G7Y6-585": "IT",
+    "PM1G-BCG": "IT",
+    "PM1P-N7K": "IT",
+    "GD26-R7B": "IT",
+    "GH43-VRZ": "ES",
+    "G8S5-WXK": "ES",
+    "G8S5-717": "ES",
+    "G1R1-6SY": "IT",
+    "G1R1-5J6": "IT"
+  }
+}

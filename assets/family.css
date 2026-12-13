@@ -62,6 +62,9 @@ h1>span{color:var(--gold)}
 .person h2{font-size:20px;font-weight:800;letter-spacing:-.4px;line-height:1.2;overflow-wrap:anywhere}
 .person-dates,.person-age{color:var(--muted);font-variant-numeric:tabular-nums;margin-top:10px;line-height:1.3}
 .person-age{margin-top:4px}
+.person-dates time{display:inline-block;white-space:nowrap}
+.date-detail{padding:0;border:0;border-radius:2px;background:transparent;color:inherit;font:inherit;line-height:inherit;text-decoration:underline dotted;text-underline-offset:3px;cursor:help}
+.date-detail:hover,.date-detail[aria-expanded=true]{color:var(--ink);text-decoration-color:var(--gold)}
 .person-root{background:var(--ink);border-color:var(--ink);color:white;box-shadow:0 8px 20px #17385815}
 .person-root .person-role,.person-root .person-dates,.person-root .person-age{color:#d6e8f4}
 .person-root:after{content:"";position:absolute;width:9px;height:9px;border-radius:50%;background:var(--gold-soft);bottom:-5px;left:calc(50% - 4px);box-shadow:0 0 0 5px #f3e2ad26}

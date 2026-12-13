@@ -1,0 +1,942 @@
+RAMA DE RODOLFO ALBERTO VASSALLO
+FamilySearch — consulta del 13 de diciembre de 2026
+
+29 personas: Rodolfo y 28 antepasados directos; 9 generaciones
+contando a Rodolfo. Rama seleccionada por la familia a partir de las
+46 fichas consultadas. El nacimiento preciso más antiguo incluido es de 1632.
+
+Criterios:
+- ? = dato no disponible o fecha aproximada omitida.
+- Se conserva la precisión disponible: año, mes/año o día/mes/año.
+- No se sustituyen nacimientos por bautismos ni se inventan apellidos.
+- Se corrigen mayúsculas y tildes en los nombres mostrados.
+- Se omiten parejas incompletas y su ascendencia. Se excluye a Francesco
+  Rodino y su ascendencia; esa línea termina en Bernardino Rodino.
+- Los países que faltaban fueron indicados por la familia: Italia,
+  salvo Elena Eyarche, nacida en Argentina. No se agregan localidades.
+- Los lugares conservan el texto de la ficha, con espacios normalizados.
+- Se transcriben los datos y vínculos de FamilySearch; esta recopilación
+  no constituye una comprobación independiente de documentos históricos.
+- El archivo JSONL conserva las 46 fichas originales, incluidas las ramas
+  excluidas. El archivo -edits.json conserva las decisiones de la familia.
+
+Discrepancias para revisar:
+- Aquiles Miguel Vassallo (GZF5-FGF): la ficha de nacimiento dice día 24;
+  la fecha normalizada y el encabezado dicen 25. Se transcribe 24/09/1864.
+- Anna Maria Vera (G5JD-3HT): el lugar escrito es "Rocchetta Cario",
+  asociado por FamilySearch a una localidad de Caserta, Campania.
+  Se conserva el lugar escrito sin agregar esa provincia o región.
+- Varias localidades tienen provincias distintas entre el texto original
+  y la normalización de FamilySearch. Se conserva el texto original.
+
+ÁRBOL (cada nivel de sangría representa una generación)
+
+Rodolfo Alberto Vassallo
+  Nacimiento: 20/11/1938
+  Defunción: 18/12/1999
+  Lugar de nacimiento: Ayacucho, Ayacucho, Buenos Aires, Argentina
+  Perfil: https://www.familysearch.org/en/tree/person/details/GG5D-PC3
+
+  Padre: Felipe Epifanio Vassallo
+    Nacimiento: 13/07/1901
+    Defunción: ?
+    Lugar de nacimiento: San Justo, La Matanza, Buenos Aires, Argentina
+    Perfil: https://www.familysearch.org/en/tree/person/details/G31Z-H89
+
+    Padre: Aquiles Miguel Vassallo
+      Nacimiento: 24/09/1864
+      Defunción: 22/07/1945
+      Lugar de nacimiento: San Francesco d'Albaro, Genova, Italia
+      Perfil: https://www.familysearch.org/en/tree/person/details/GZF5-FGF
+
+      Padre: Ángelo Vassallo
+        Lugar de nacimiento: San Martino d'Albaro, Genova, Genova, Italia
+        Perfil: https://www.familysearch.org/en/tree/person/details/GRSF-Y2W
+
+        Padre: Giovanni Vassallo
+          Nacimiento: ?
+          Defunción: 16/11/1870
+          Lugar de nacimiento: Genova, Liguria, Italia
+          Perfil: https://www.familysearch.org/en/tree/person/details/GZL3-LBR
+          Fin de la rama incluida.
+
+        Madre: Anna María Corsiglia
+          Nacimiento: 1792
+          Defunción: 05/01/1882
+          Lugar de nacimiento: San Martino D'albaro, Italia
+          Perfil: https://www.familysearch.org/en/tree/person/details/GZR8-H2J
+          Fin de la rama incluida.
+
+      Madre: Catterina Leveratto
+        Nacimiento: 1833
+        Defunción: 26/10/1885
+        Lugar de nacimiento: San Martino d'Albaro, Genova, Genova, Italia
+        Perfil: https://www.familysearch.org/en/tree/person/details/GCM5-Z2D
+        Fin de la rama incluida.
+
+    Madre: María Magdalena Satragno
+      Nacimiento: 15/10/1870
+      Defunción: 08/08/1943
+      Lugar de nacimiento: San Justo, La Matanza, Buenos Aires, Argentina
+      Perfil: https://www.familysearch.org/en/tree/person/details/KGRG-YFH
+
+      Padre: Epifanio Satragno
+        Nacimiento: 31/10/1825
+        Defunción: 02/05/1903
+        Lugar de nacimiento: Rocchetta Cairo, Cairo Montenotte, Genova, Liguria, Italia
+        Perfil: https://www.familysearch.org/en/tree/person/details/KGT6-DWD
+
+        Padre: Lorenzo Satragno
+          Nacimiento: 1784
+          Defunción: ?
+          Lugar de nacimiento: Rocchetta Cairo, Cairo Montenotte, Genova, Liguria, Italia
+          Perfil: https://www.familysearch.org/en/tree/person/details/G5JD-8YJ
+
+          Padre: Paolo Satragno
+            Lugar de nacimiento: Serole, Asti, Piemonte, Italia
+            Perfil: https://www.familysearch.org/en/tree/person/details/GS3C-KZT
+            Fin de la rama incluida.
+
+          Madre: Ángela María Ferraro
+            Lugar de nacimiento: Rocchetta Cairo, Cairo Montenotte, Savona, Liguria, Italia
+            Perfil: https://www.familysearch.org/en/tree/person/details/GS3C-R35
+            Fin de la rama incluida.
+
+        Madre: Anna María Vera
+          Nacimiento: 1797
+          Defunción: 27/09/1876
+          Lugar de nacimiento: Rocchetta Cario, Italia
+          Perfil: https://www.familysearch.org/en/tree/person/details/G5JD-3HT
+
+          Padre: Bartolomeo Vera
+            Nacimiento: ?
+            Defunción: 08/06/1852
+            Lugar de nacimiento: Italia
+            Perfil: https://www.familysearch.org/en/tree/person/details/G1GF-J9D
+            Fin de la rama incluida.
+
+          Madre: Giacinta Cristoforetti
+            Lugar de nacimiento: Italia
+            Perfil: https://www.familysearch.org/en/tree/person/details/P4Q1-XKM
+            Fin de la rama incluida.
+
+      Madre: María Rodino
+        Nacimiento: 13/06/1827
+        Defunción: ?
+        Lugar de nacimiento: Rocchetta Cairo, Cairo Montenotte, Genova, Italia
+        Perfil: https://www.familysearch.org/en/tree/person/details/KGT6-DW6
+
+        Padre: Giovanni Battista Rodino
+          Nacimiento: 26/01/1791
+          Defunción: 17/05/1857
+          Lugar de nacimiento: Cairo Montenotte, Savona, Liguria, Italia
+          Perfil: https://www.familysearch.org/en/tree/person/details/G451-7D6
+
+          Padre: Giuseppe Rodino
+            Lugar de nacimiento: Cairo Montenotte, Savona, Liguria, Italia
+            Perfil: https://www.familysearch.org/en/tree/person/details/GK1R-JBN
+
+            Padre: Giovanni Battista Rodino
+              Nacimiento: 12/09/1716
+              Defunción: 27/01/1788
+              Lugar de nacimiento: Cairo Montenotte, Savona, Liguria, Italia
+              Perfil: https://www.familysearch.org/en/tree/person/details/GK1R-3F2
+
+              Padre: Vincenzo Francesco Rodino
+                Nacimiento: 23/01/1678
+                Defunción: ?
+                Lugar de nacimiento: Cairo Montenotte, Savona, Liguria, Italia
+                Perfil: https://www.familysearch.org/en/tree/person/details/GK15-3YV
+
+                Padre: Bernardino Rodino
+                  Nacimiento: 19/06/1632
+                  Defunción: 05/09/1686
+                  Lugar de nacimiento: Cairo Montenotte, Savona, Liguria, Italia
+                  Perfil: https://www.familysearch.org/en/tree/person/details/GXX8-98H
+                  Fin de la rama incluida.
+
+                Madre: Gerónima Rosetti
+                  Lugar de nacimiento: Spigno Monferrato, Alessandria, Piemonte, Italia
+                  Perfil: https://www.familysearch.org/en/tree/person/details/GK1P-4Q1
+                  Fin de la rama incluida.
+
+              Madre: Giovanna María Astesiano
+                Nacimiento: 10/08/1688
+                Defunción: ?
+                Lugar de nacimiento: Cairo Montenotte, Savona, Liguria, Italia
+                Perfil: https://www.familysearch.org/en/tree/person/details/GK1P-TBH
+
+                Padre: Giacomo Filippo Astesiano
+                  Nacimiento: 01/05/1664
+                  Defunción: ?
+                  Lugar de nacimiento: Santa Giulia, Dego, Savona, Liguria, Italia
+                  Perfil: https://www.familysearch.org/en/tree/person/details/GK1P-LFY
+                  Fin de la rama incluida.
+
+                Madre: Clara María Mombelli
+                  Lugar de nacimiento: Italia
+                  Perfil: https://www.familysearch.org/en/tree/person/details/GK15-S86
+                  Fin de la rama incluida.
+
+            Madre: María Ighina
+              Lugar de nacimiento: Calizzano, Savona, Liguria, Italia
+              Perfil: https://www.familysearch.org/en/tree/person/details/GK1R-4TK
+              Fin de la rama incluida.
+
+          Madre: Teresa Negrino
+            Lugar de nacimiento: Italia
+            Perfil: https://www.familysearch.org/en/tree/person/details/G8JZ-1RX
+            Fin de la rama incluida.
+
+        Madre: Caterina Briano
+          Nacimiento: ?
+          Defunción: 25/03/1848
+          Lugar de nacimiento: Italia
+          Perfil: https://www.familysearch.org/en/tree/person/details/G8JZ-1K4
+          Fin de la rama incluida.
+
+  Madre: Elena Eyarche
+    Lugar de nacimiento: Argentina
+    Perfil: https://www.familysearch.org/en/tree/person/details/GLZ1-CNQ
+    Fin de la rama incluida.
+
+FICHAS ORIGINALES COMPLETAS
+Se conservan literalmente los valores recopilados, incluso las fechas
+aproximadas, los nombres incompletos y los vínculos excluidos de la página.
+Los campos vacíos significan que ese dato no estaba disponible en la ficha.
+Los datos normalizados por FamilySearch se distinguen de los escritos.
+
+Rodolfo Alberto Vassallo [GG5D-PC3]
+https://www.familysearch.org/en/tree/person/details/GG5D-PC3
+Estado en la página: incluido como Rodolfo Alberto Vassallo.
+{
+  "id": "GG5D-PC3",
+  "name": "Rodolfo Alberto Vassallo",
+  "birth": "20/11/1938",
+  "birthStandard": "20 November 1938",
+  "birthPlace": "Ayacucho, Ayacucho, Buenos Aires, Argentina",
+  "birthPlaceStandard": "Ayacucho, Ayacucho, Buenos Aires, Argentina",
+  "death": "18/12/1999",
+  "deathStandard": "18 December 1999",
+  "birthSources": 0,
+  "father": "G31Z-H89",
+  "mother": "GLZ1-CNQ"
+}
+
+Felipe Epifanio Vassallo [G31Z-H89]
+https://www.familysearch.org/en/tree/person/details/G31Z-H89
+Estado en la página: incluido como Felipe Epifanio Vassallo.
+{
+  "id": "G31Z-H89",
+  "name": "Felipe Epifanio Vassallo",
+  "birth": "13 de julio de 1901",
+  "birthStandard": "13 July 1901",
+  "birthPlace": "San Justo, La Matanza, Buenos Aires, Argentina",
+  "birthPlaceStandard": "San Justo, La Matanza, Buenos Aires, Argentina",
+  "death": "",
+  "deathStandard": "",
+  "birthSources": 2,
+  "father": "GZF5-FGF",
+  "mother": "KGRG-YFH"
+}
+
+Elena Eyarche [GLZ1-CNQ]
+https://www.familysearch.org/en/tree/person/details/GLZ1-CNQ
+Estado en la página: incluido como Elena Eyarche.
+{
+  "id": "GLZ1-CNQ",
+  "name": "Elena Eyarche",
+  "birth": "",
+  "birthStandard": "",
+  "birthPlace": "",
+  "birthPlaceStandard": "",
+  "death": "",
+  "deathStandard": "",
+  "birthSources": 0
+}
+
+Aquiles Miguel Vassallo [GZF5-FGF]
+https://www.familysearch.org/en/tree/person/details/GZF5-FGF
+Estado en la página: incluido como Aquiles Miguel Vassallo.
+{
+  "id": "GZF5-FGF",
+  "name": "Aquiles Miguel Vassallo",
+  "birth": "24 de septiembre de 1864",
+  "birthStandard": "25 September 1864",
+  "birthPlace": "San Francesco d'Albaro, Genova, Italia",
+  "birthPlaceStandard": "San Francesco d'Albaro, Genoa, Liguria, Italy",
+  "death": "22 de julio de 1945",
+  "deathStandard": "22 July 1945",
+  "birthSources": 3,
+  "father": "GRSF-Y2W",
+  "mother": "GCM5-Z2D"
+}
+
+María Magdalena Satragno [KGRG-YFH]
+https://www.familysearch.org/en/tree/person/details/KGRG-YFH
+Estado en la página: incluido como María Magdalena Satragno.
+{
+  "id": "KGRG-YFH",
+  "name": "María Magdalena Satragno",
+  "birth": "15 de octubre de 1870",
+  "birthStandard": "15 October 1870",
+  "birthPlace": "San Justo, La Matanza, Buenos Aires, Argentina",
+  "birthPlaceStandard": "San Justo, La Matanza, Buenos Aires, Argentina",
+  "death": "8 de agosto de 1943",
+  "deathStandard": "8 August 1943",
+  "birthSources": 4,
+  "father": "KGT6-DWD",
+  "mother": "KGT6-DW6"
+}
+
+Angelo Vassallo [GRSF-Y2W]
+https://www.familysearch.org/en/tree/person/details/GRSF-Y2W
+Estado en la página: incluido como Ángelo Vassallo.
+{
+  "id": "GRSF-Y2W",
+  "name": "Angelo Vassallo",
+  "birth": "aproximadamente 1821",
+  "birthStandard": "about 1821",
+  "birthPlace": "San Martino d'Albaro, Genova, Genova, Italia",
+  "birthPlaceStandard": "San Martino d'Albaro, Genoa, Genoa, Liguria, Italy",
+  "death": "",
+  "deathStandard": "",
+  "birthSources": 2,
+  "father": "GZL3-LBR",
+  "mother": "GZR8-H2J"
+}
+
+Catterina Leveratto [GCM5-Z2D]
+https://www.familysearch.org/en/tree/person/details/GCM5-Z2D
+Estado en la página: incluido como Catterina Leveratto.
+{
+  "id": "GCM5-Z2D",
+  "name": "Catterina Leveratto",
+  "birth": "1833",
+  "birthStandard": "1833",
+  "birthPlace": "San Martino d'Albaro, Genova, Genova, Italia",
+  "birthPlaceStandard": "San Martino d'Albaro, Genoa, Genoa, Liguria, Italy",
+  "death": "26 de octubre de 1885",
+  "deathStandard": "26 October 1885",
+  "birthSources": 2,
+  "father": "G8KG-CGR"
+}
+
+Epifanio Satragno [KGT6-DWD]
+https://www.familysearch.org/en/tree/person/details/KGT6-DWD
+Estado en la página: incluido como Epifanio Satragno.
+{
+  "id": "KGT6-DWD",
+  "name": "Epifanio Satragno",
+  "birth": "31 de octubre de 1825",
+  "birthStandard": "31 October 1825",
+  "birthPlace": "Rocchetta Cairo, Cairo Montenotte, Genova, Liguria, Italia",
+  "birthPlaceStandard": "Rocchetta Cairo, Cairo Montenotte, Genoa, Liguria, Italy",
+  "death": "2 May 1903",
+  "deathStandard": "2 May 1903",
+  "birthSources": 5,
+  "father": "G5JD-8YJ",
+  "mother": "G5JD-3HT"
+}
+
+Maria Rodino [KGT6-DW6]
+https://www.familysearch.org/en/tree/person/details/KGT6-DW6
+Estado en la página: incluido como María Rodino.
+{
+  "id": "KGT6-DW6",
+  "name": "Maria Rodino",
+  "birth": "13 de junio de 1827",
+  "birthStandard": "13 June 1827",
+  "birthPlace": "Rocchetta Cairo, Cairo Montenotte, Genova, Italia",
+  "birthPlaceStandard": "Rocchetta Cairo, Cairo Montenotte, Genoa, Liguria, Italy",
+  "death": "",
+  "deathStandard": "",
+  "birthSources": 1,
+  "father": "G451-7D6",
+  "mother": "G8JZ-1K4"
+}
+
+Giovanni Vassallo [GZL3-LBR]
+https://www.familysearch.org/en/tree/person/details/GZL3-LBR
+Estado en la página: incluido como Giovanni Vassallo.
+{
+  "id": "GZL3-LBR",
+  "name": "Giovanni Vassallo",
+  "birth": "Aproximadamente 1785",
+  "birthStandard": "about 1785",
+  "birthPlace": "Genova, Liguria, Italy",
+  "birthPlaceStandard": "Genoa, Liguria, Italy",
+  "death": "16 de noviembre de 1870",
+  "deathStandard": "16 November 1870",
+  "birthSources": 1,
+  "father": "GZR8-FGM",
+  "mother": "GZR8-HCW"
+}
+
+Anna Maria Corsiglia [GZR8-H2J]
+https://www.familysearch.org/en/tree/person/details/GZR8-H2J
+Estado en la página: incluido como Anna María Corsiglia.
+{
+  "id": "GZR8-H2J",
+  "name": "Anna Maria Corsiglia",
+  "birth": "1792",
+  "birthStandard": "1792",
+  "birthPlace": "San Martino D'albaro",
+  "birthPlaceStandard": "San Martino d'Albaro, Genoa, Genoa, Liguria, Italy",
+  "death": "05 Jan 1882",
+  "deathStandard": "5 January 1882",
+  "birthSources": 2,
+  "father": "GZRG-2MR",
+  "mother": "GZRG-JHD"
+}
+
+Angelo Leveratto [G8KG-CGR]
+https://www.familysearch.org/en/tree/person/details/G8KG-CGR
+Estado en la página: excluido; se conserva para investigación.
+{
+  "id": "G8KG-CGR",
+  "name": "Angelo Leveratto",
+  "birth": "",
+  "birthStandard": "",
+  "birthPlace": "",
+  "birthPlaceStandard": "",
+  "death": "",
+  "deathStandard": "",
+  "birthSources": 0
+}
+
+Lorenzo Satragno [G5JD-8YJ]
+https://www.familysearch.org/en/tree/person/details/G5JD-8YJ
+Estado en la página: incluido como Lorenzo Satragno.
+{
+  "id": "G5JD-8YJ",
+  "name": "Lorenzo Satragno",
+  "birth": "1784",
+  "birthStandard": "1784",
+  "birthPlace": "Rocchetta Cairo, Cairo Montenotte, Genova, Liguria, Italy",
+  "birthPlaceStandard": "Rocchetta Cairo, Cairo Montenotte, Genoa, Liguria, Italy",
+  "death": "",
+  "deathStandard": "",
+  "birthSources": 0,
+  "father": "GS3C-KZT",
+  "mother": "GS3C-R35"
+}
+
+Anna Maria Vera [G5JD-3HT]
+https://www.familysearch.org/en/tree/person/details/G5JD-3HT
+Estado en la página: incluido como Anna María Vera.
+{
+  "id": "G5JD-3HT",
+  "name": "Anna Maria Vera",
+  "birth": "1797",
+  "birthStandard": "1797",
+  "birthPlace": "Rocchetta Cario",
+  "birthPlaceStandard": "Rocchetta, Caserta, Campania, Italy",
+  "death": "27 de septiembre de 1876",
+  "deathStandard": "27 September 1876",
+  "birthSources": 1,
+  "father": "G1GF-J9D",
+  "mother": "P4Q1-XKM"
+}
+
+Giovanni Battista Rodino [G451-7D6]
+https://www.familysearch.org/en/tree/person/details/G451-7D6
+Estado en la página: incluido como Giovanni Battista Rodino.
+{
+  "id": "G451-7D6",
+  "name": "Giovanni Battista Rodino",
+  "birth": "26 de enero de 1791",
+  "birthStandard": "26 January 1791",
+  "birthPlace": "Cairo Montenotte, Savona, Liguria, Italia",
+  "birthPlaceStandard": "Cairo Montenotte, Savona, Liguria, Italy",
+  "death": "17 de mayo de 1857",
+  "deathStandard": "17 May 1857",
+  "birthSources": 0,
+  "father": "GK1R-JBN",
+  "mother": "G8JZ-1RX"
+}
+
+Caterina Briano [G8JZ-1K4]
+https://www.familysearch.org/en/tree/person/details/G8JZ-1K4
+Estado en la página: incluido como Caterina Briano.
+{
+  "id": "G8JZ-1K4",
+  "name": "Caterina Briano",
+  "birth": "aproximadamente 1800",
+  "birthStandard": "about 1800",
+  "birthPlace": "",
+  "birthPlaceStandard": "",
+  "death": "25 de marzo de 1848",
+  "deathStandard": "25 March 1848",
+  "birthSources": 0
+}
+
+Giobatta Vassallo [GZR8-FGM]
+https://www.familysearch.org/en/tree/person/details/GZR8-FGM
+Estado en la página: excluido; se conserva para investigación.
+{
+  "id": "GZR8-FGM",
+  "name": "Giobatta Vassallo",
+  "birth": "",
+  "birthStandard": "",
+  "birthPlace": "Italia",
+  "birthPlaceStandard": "Italy",
+  "death": "",
+  "deathStandard": "",
+  "birthSources": 0
+}
+
+Vittoria [GZR8-HCW]
+https://www.familysearch.org/en/tree/person/details/GZR8-HCW
+Estado en la página: excluido; se conserva para investigación.
+{
+  "id": "GZR8-HCW",
+  "name": "Vittoria",
+  "birth": "",
+  "birthStandard": "",
+  "birthPlace": "Italia",
+  "birthPlaceStandard": "Italy",
+  "death": "",
+  "deathStandard": "",
+  "birthSources": 0
+}
+
+Angelo Corsiglia [GZRG-2MR]
+https://www.familysearch.org/en/tree/person/details/GZRG-2MR
+Estado en la página: excluido; se conserva para investigación.
+{
+  "id": "GZRG-2MR",
+  "name": "Angelo Corsiglia",
+  "birth": "",
+  "birthStandard": "",
+  "birthPlace": "",
+  "birthPlaceStandard": "",
+  "death": "",
+  "deathStandard": "",
+  "birthSources": 0,
+  "father": "G858-7Z8"
+}
+
+Maria [GZRG-JHD]
+https://www.familysearch.org/en/tree/person/details/GZRG-JHD
+Estado en la página: excluido; se conserva para investigación.
+{
+  "id": "GZRG-JHD",
+  "name": "Maria",
+  "birth": "",
+  "birthStandard": "",
+  "birthPlace": "",
+  "birthPlaceStandard": "",
+  "death": "",
+  "deathStandard": "",
+  "birthSources": 0
+}
+
+Paolo Satragno [GS3C-KZT]
+https://www.familysearch.org/en/tree/person/details/GS3C-KZT
+Estado en la página: incluido como Paolo Satragno.
+{
+  "id": "GS3C-KZT",
+  "name": "Paolo Satragno",
+  "birth": "",
+  "birthStandard": "",
+  "birthPlace": "Serole, Asti, Piemonte, Italia",
+  "birthPlaceStandard": "Serole, Alessandria, Piedmont, Italy",
+  "death": "",
+  "deathStandard": "",
+  "birthSources": 0,
+  "father": "G6FL-DNW"
+}
+
+Angela Maria Ferraro [GS3C-R35]
+https://www.familysearch.org/en/tree/person/details/GS3C-R35
+Estado en la página: incluido como Ángela María Ferraro.
+{
+  "id": "GS3C-R35",
+  "name": "Angela Maria Ferraro",
+  "birth": "",
+  "birthStandard": "",
+  "birthPlace": "Rocchetta Cairo, Cairo Montenotte, Savona, Liguria, Italia",
+  "birthPlaceStandard": "Rocchetta Cairo, Cairo Montenotte, Genoa, Liguria, Italy",
+  "death": "",
+  "deathStandard": "",
+  "birthSources": 0,
+  "father": "G1GF-6WS"
+}
+
+Bartolomeo Vera [G1GF-J9D]
+https://www.familysearch.org/en/tree/person/details/G1GF-J9D
+Estado en la página: incluido como Bartolomeo Vera.
+{
+  "id": "G1GF-J9D",
+  "name": "Bartolomeo Vera",
+  "birth": "circa 1772",
+  "birthStandard": "about 1772",
+  "birthPlace": "",
+  "birthPlaceStandard": "",
+  "death": "8 giugno 1852",
+  "deathStandard": "8 June 1852",
+  "birthSources": 0,
+  "father": "G1GF-6L2",
+  "mother": "G1GF-RZP"
+}
+
+Giacinta Cristoforetti [P4Q1-XKM]
+https://www.familysearch.org/en/tree/person/details/P4Q1-XKM
+Estado en la página: incluido como Giacinta Cristoforetti.
+{
+  "id": "P4Q1-XKM",
+  "name": "Giacinta Cristoforetti",
+  "birth": "",
+  "birthStandard": "",
+  "birthPlace": "",
+  "birthPlaceStandard": "",
+  "death": "",
+  "deathStandard": "",
+  "birthSources": 0
+}
+
+Giuseppe Rodino [GK1R-JBN]
+https://www.familysearch.org/en/tree/person/details/GK1R-JBN
+Estado en la página: incluido como Giuseppe Rodino.
+{
+  "id": "GK1R-JBN",
+  "name": "Giuseppe Rodino",
+  "birth": "",
+  "birthStandard": "",
+  "birthPlace": "Cairo Montenotte, Savona, Liguria, Italia",
+  "birthPlaceStandard": "Cairo Montenotte, Savona, Liguria, Italy",
+  "death": "",
+  "deathStandard": "",
+  "birthSources": 0,
+  "father": "GK1R-3F2",
+  "mother": "GK1R-4TK"
+}
+
+Teresa Negrino [G8JZ-1RX]
+https://www.familysearch.org/en/tree/person/details/G8JZ-1RX
+Estado en la página: incluido como Teresa Negrino.
+{
+  "id": "G8JZ-1RX",
+  "name": "Teresa Negrino",
+  "birth": "",
+  "birthStandard": "",
+  "birthPlace": "",
+  "birthPlaceStandard": "",
+  "death": "",
+  "deathStandard": "",
+  "birthSources": 0
+}
+
+Giussepe Joseph Corsiglia [G858-7Z8]
+https://www.familysearch.org/en/tree/person/details/G858-7Z8
+Estado en la página: excluido; se conserva para investigación.
+{
+  "id": "G858-7Z8",
+  "name": "Giussepe Joseph Corsiglia",
+  "birth": "",
+  "birthStandard": "",
+  "birthPlace": "San Martino d'Albaro, Genova, Genova, Italia",
+  "birthPlaceStandard": "San Martino d'Albaro, Genoa, Genoa, Liguria, Italy",
+  "death": "",
+  "deathStandard": "",
+  "birthSources": 0
+}
+
+Michele Satragno [G6FL-DNW]
+https://www.familysearch.org/en/tree/person/details/G6FL-DNW
+Estado en la página: excluido; se conserva para investigación.
+{
+  "id": "G6FL-DNW",
+  "name": "Michele Satragno",
+  "birth": "",
+  "birthStandard": "",
+  "birthPlace": "",
+  "birthPlaceStandard": "",
+  "death": "",
+  "deathStandard": "",
+  "birthSources": 0
+}
+
+Francesco Ferraro [G1GF-6WS]
+https://www.familysearch.org/en/tree/person/details/G1GF-6WS
+Estado en la página: excluido; se conserva para investigación.
+{
+  "id": "G1GF-6WS",
+  "name": "Francesco Ferraro",
+  "birth": "",
+  "birthStandard": "",
+  "birthPlace": "",
+  "birthPlaceStandard": "",
+  "death": "",
+  "deathStandard": "",
+  "birthSources": 0
+}
+
+Giovanni Vera [G1GF-6L2]
+https://www.familysearch.org/en/tree/person/details/G1GF-6L2
+Estado en la página: excluido; se conserva para investigación.
+{
+  "id": "G1GF-6L2",
+  "name": "Giovanni Vera",
+  "birth": "",
+  "birthStandard": "",
+  "birthPlace": "",
+  "birthPlaceStandard": "",
+  "death": "",
+  "deathStandard": "",
+  "birthSources": 0
+}
+
+Maria [G1GF-RZP]
+https://www.familysearch.org/en/tree/person/details/G1GF-RZP
+Estado en la página: excluido; se conserva para investigación.
+{
+  "id": "G1GF-RZP",
+  "name": "Maria",
+  "birth": "",
+  "birthStandard": "",
+  "birthPlace": "",
+  "birthPlaceStandard": "",
+  "death": "",
+  "deathStandard": "",
+  "birthSources": 0
+}
+
+Giovanni Battista Rodino [GK1R-3F2]
+https://www.familysearch.org/en/tree/person/details/GK1R-3F2
+Estado en la página: incluido como Giovanni Battista Rodino.
+{
+  "id": "GK1R-3F2",
+  "name": "Giovanni Battista Rodino",
+  "birth": "12 de septiembre de 1716",
+  "birthStandard": "12 September 1716",
+  "birthPlace": "Cairo Montenotte, Savona, Liguria, Italia",
+  "birthPlaceStandard": "Cairo Montenotte, Savona, Liguria, Italy",
+  "death": "27 de enero de 1788",
+  "deathStandard": "27 January 1788",
+  "birthSources": 0,
+  "father": "GK15-3YV",
+  "mother": "GK1P-TBH"
+}
+
+Maria Ighina [GK1R-4TK]
+https://www.familysearch.org/en/tree/person/details/GK1R-4TK
+Estado en la página: incluido como María Ighina.
+{
+  "id": "GK1R-4TK",
+  "name": "Maria Ighina",
+  "birth": "",
+  "birthStandard": "",
+  "birthPlace": "Calizzano, Savona, Liguria, Italia",
+  "birthPlaceStandard": "Calizzano, Savona, Liguria, Italy",
+  "death": "",
+  "deathStandard": "",
+  "birthSources": 0
+}
+
+Vincenzo Francesco Rodino [GK15-3YV]
+https://www.familysearch.org/en/tree/person/details/GK15-3YV
+Estado en la página: incluido como Vincenzo Francesco Rodino.
+{
+  "id": "GK15-3YV",
+  "name": "Vincenzo Francesco Rodino",
+  "birth": "23 de enero de 1678",
+  "birthStandard": "23 January 1678",
+  "birthPlace": "Cairo Montenotte, Savona, Liguria, Italia",
+  "birthPlaceStandard": "Cairo Montenotte, Savona, Liguria, Italy",
+  "death": "aproximadamente 1742",
+  "deathStandard": "about 1742",
+  "birthSources": 0,
+  "father": "GXX8-98H",
+  "mother": "GK1P-4Q1"
+}
+
+Giovanna Maria Astesiano [GK1P-TBH]
+https://www.familysearch.org/en/tree/person/details/GK1P-TBH
+Estado en la página: incluido como Giovanna María Astesiano.
+{
+  "id": "GK1P-TBH",
+  "name": "Giovanna Maria Astesiano",
+  "birth": "10 de agosto de 1688",
+  "birthStandard": "10 August 1688",
+  "birthPlace": "Cairo Montenotte, Savona, Liguria, Italia",
+  "birthPlaceStandard": "Cairo Montenotte, Savona, Liguria, Italy",
+  "death": "",
+  "deathStandard": "",
+  "birthSources": 0,
+  "father": "GK1P-LFY",
+  "mother": "GK15-S86"
+}
+
+Bernardino Rodino [GXX8-98H]
+https://www.familysearch.org/en/tree/person/details/GXX8-98H
+Estado en la página: incluido como Bernardino Rodino.
+{
+  "id": "GXX8-98H",
+  "name": "Bernardino Rodino",
+  "birth": "19 Jun 1632",
+  "birthStandard": "19 June 1632",
+  "birthPlace": "Cairo Montenotte, Savona, Liguria, Italia",
+  "birthPlaceStandard": "Cairo Montenotte, Savona, Liguria, Italy",
+  "death": "5 Sep 1686",
+  "deathStandard": "5 September 1686",
+  "birthSources": 0,
+  "father": "G9RK-2GZ",
+  "mother": "G9RB-LH9"
+}
+
+Geronima Rosetti [GK1P-4Q1]
+https://www.familysearch.org/en/tree/person/details/GK1P-4Q1
+Estado en la página: incluido como Gerónima Rosetti.
+{
+  "id": "GK1P-4Q1",
+  "name": "Geronima Rosetti",
+  "birth": "",
+  "birthStandard": "",
+  "birthPlace": "Spigno Monferrato, Alessandria, Piemonte, Italia",
+  "birthPlaceStandard": "Spigno Monferrato, Alessandria, Piedmont, Italy",
+  "death": "",
+  "deathStandard": "",
+  "birthSources": 0
+}
+
+Giacomo Filippo Astesiano [GK1P-LFY]
+https://www.familysearch.org/en/tree/person/details/GK1P-LFY
+Estado en la página: incluido como Giacomo Filippo Astesiano.
+{
+  "id": "GK1P-LFY",
+  "name": "Giacomo Filippo Astesiano",
+  "birth": "1 de mayo de 1664",
+  "birthStandard": "1 May 1664",
+  "birthPlace": "Santa Giulia, Dego, Savona, Liguria, Italia",
+  "birthPlaceStandard": "Santa Giulia, Dego, Savona, Liguria, Italy",
+  "death": "",
+  "deathStandard": "",
+  "birthSources": 0
+}
+
+Clara Maria Mombelli [GK15-S86]
+https://www.familysearch.org/en/tree/person/details/GK15-S86
+Estado en la página: incluido como Clara María Mombelli.
+{
+  "id": "GK15-S86",
+  "name": "Clara Maria Mombelli",
+  "birth": "",
+  "birthStandard": "",
+  "birthPlace": "",
+  "birthPlaceStandard": "",
+  "death": "",
+  "deathStandard": "",
+  "birthSources": 0
+}
+
+Francesco Rodino [G9RK-2GZ]
+https://www.familysearch.org/en/tree/person/details/G9RK-2GZ
+Estado en la página: excluido; se conserva para investigación.
+{
+  "id": "G9RK-2GZ",
+  "name": "Francesco Rodino",
+  "birth": "3 de octubre de 1599",
+  "birthStandard": "3 October 1599",
+  "birthPlace": "Cairo Montenotte, Savona, Liguria, Italy",
+  "birthPlaceStandard": "Cairo Montenotte, Genoa, Liguria, Italy",
+  "death": "2 de noviembre de 1674",
+  "deathStandard": "2 November 1674",
+  "birthSources": 0,
+  "father": "G9RK-WX8",
+  "mother": "GH6D-XPT"
+}
+
+Margherita [G9RB-LH9]
+https://www.familysearch.org/en/tree/person/details/G9RB-LH9
+Estado en la página: excluido; se conserva para investigación.
+{
+  "id": "G9RB-LH9",
+  "name": "Margherita",
+  "birth": "1596",
+  "birthStandard": "1596",
+  "birthPlace": "Cairo Montenotte, Savona, Liguria, Italy",
+  "birthPlaceStandard": "Cairo Montenotte, Savona, Liguria, Italy",
+  "death": "1 maggio 1676",
+  "deathStandard": "1 May 1676",
+  "birthSources": 0,
+  "father": "G9RK-F4N"
+}
+
+Giorgino RODINO [G9RK-WX8]
+https://www.familysearch.org/en/tree/person/details/G9RK-WX8
+Estado en la página: excluido; se conserva para investigación.
+{
+  "id": "G9RK-WX8",
+  "name": "Giorgino RODINO",
+  "birth": "2 de diciembre de 1562",
+  "birthStandard": "2 December 1562",
+  "birthPlace": "Cairo Montenotte, Savona, Liguria, Italia",
+  "birthPlaceStandard": "Cairo Montenotte, Savona, Liguria, Italy",
+  "death": "",
+  "deathStandard": "",
+  "birthSources": 0,
+  "father": "GH6D-KRD"
+}
+
+Margherita CARLE [GH6D-XPT]
+https://www.familysearch.org/en/tree/person/details/GH6D-XPT
+Estado en la página: excluido; se conserva para investigación.
+{
+  "id": "GH6D-XPT",
+  "name": "Margherita CARLE",
+  "birth": "",
+  "birthStandard": "",
+  "birthPlace": "Rocchetta di Cairo,Savona,Italia",
+  "birthPlaceStandard": "Cairo Montenotte, Savona, Liguria, Italy",
+  "death": "",
+  "deathStandard": "",
+  "birthSources": 0,
+  "father": "GH6D-XTH"
+}
+
+Bartolomeo [G9RK-F4N]
+https://www.familysearch.org/en/tree/person/details/G9RK-F4N
+Estado en la página: excluido; se conserva para investigación.
+{
+  "id": "G9RK-F4N",
+  "name": "Bartolomeo",
+  "birth": "",
+  "birthStandard": "",
+  "birthPlace": "",
+  "birthPlaceStandard": "",
+  "death": "",
+  "deathStandard": "",
+  "birthSources": 0
+}
+
+Bartolomeo RODINO [GH6D-KRD]
+https://www.familysearch.org/en/tree/person/details/GH6D-KRD
+Estado en la página: excluido; se conserva para investigación.
+{
+  "id": "GH6D-KRD",
+  "name": "Bartolomeo RODINO",
+  "birth": "",
+  "birthStandard": "",
+  "birthPlace": "Cairo Montenotte, Savona, Liguria, Italia",
+  "birthPlaceStandard": "Cairo Montenotte, Savona, Liguria, Italy",
+  "death": "",
+  "deathStandard": "",
+  "birthSources": 0
+}
+
+Bartolomeo CARLE [GH6D-XTH]
+https://www.familysearch.org/en/tree/person/details/GH6D-XTH
+Estado en la página: excluido; se conserva para investigación.
+{
+  "id": "GH6D-XTH",
+  "name": "Bartolomeo CARLE",
+  "birth": "",
+  "birthStandard": "",
+  "birthPlace": "",
+  "birthPlaceStandard": "",
+  "death": "",
+  "deathStandard": "",
+  "birthSources": 0
+}

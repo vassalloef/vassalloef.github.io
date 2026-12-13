@@ -14,7 +14,6 @@
   const cardWidth = 224;
   const gap = 24;
   const padding = 38;
-  const maxGeneration = 7;
   let branch = 'all';
   let scale = 1;
   let width = 0;
@@ -34,7 +33,7 @@
   // The names stay in semantic HTML; JavaScript only positions their cards.
   function measure(node) {
     activeNodes.push(node);
-    node.visibleParents = node.parents.filter(parent => parent.depth <= maxGeneration && (branch === 'all' || parent.side === branch));
+    node.visibleParents = node.parents.filter(parent => branch === 'all' || parent.side === branch);
     const parentWidths = node.visibleParents.map(measure);
     const gutter = node.depth === 0 ? 56 : gap;
     node.width = Math.max(cardWidth, parentWidths.reduce((sum, size) => sum + size, 0) + Math.max(0, parentWidths.length - 1) * gutter);
@@ -173,6 +172,7 @@
 
   // Keep place names readable at every tree zoom level and on touchscreens.
   const placeTooltip = document.querySelector('.birthplace-tooltip');
+  const placeLabel = placeTooltip.querySelector('span').textContent;
   let placeFlag = null;
   let placePinned = false;
   let placeTimer;
@@ -205,7 +205,8 @@
     clearTimeout(placeTimer);
     if (placeFlag !== flag) { hidePlace(); placeFlag = flag; }
     flag.setAttribute('aria-expanded', 'true');
-    placeTooltip.querySelector('strong').textContent = flag.dataset.birthplace;
+    placeTooltip.querySelector('span').textContent = flag.dataset.tooltipLabel || placeLabel;
+    placeTooltip.querySelector('strong').textContent = flag.dataset.birthplace || flag.dataset.date;
     placeTooltip.hidden = false;
     positionPlace();
   }
@@ -214,7 +215,7 @@
     if (!placePinned && document.activeElement !== placeFlag) placeTimer = setTimeout(hidePlace, 150);
   }
 
-  document.querySelectorAll('.birth-flag').forEach(flag => {
+  document.querySelectorAll('.birth-flag, .date-detail').forEach(flag => {
     // Retain native title tooltips as a no-JavaScript fallback only.
     flag.removeAttribute('title');
     flag.addEventListener('pointerenter', event => { if (event.pointerType === 'mouse') showPlace(flag); });

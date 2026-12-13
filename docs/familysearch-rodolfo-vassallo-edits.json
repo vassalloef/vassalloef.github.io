@@ -1,0 +1,15 @@
+{
+  "stopAtProfiles": ["GXX8-98H"],
+  "requireCompleteParentPairs": true,
+  "missingBirthCountry": "IT",
+  "birthCountryOverrides": {"GLZ1-CNQ": "AR"},
+  "nameWords": {
+    "Maria": "María",
+    "Jose": "José",
+    "Lopez": "López",
+    "Angelo": "Ángelo",
+    "Angela": "Ángela",
+    "Geronima": "Gerónima",
+    "Domenica": "Doménica"
+  }
+}

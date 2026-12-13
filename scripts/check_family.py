@@ -3,6 +3,7 @@
 import json
 import re
 import sys
+from datetime import date
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urlparse
@@ -16,7 +17,6 @@ def validate_family(family):
 
     def walk(person_id, depth, path):
         assert person_id not in path, f'Ancestor cycle at {person_id}'
-        assert depth <= 7, f'{person_id}: maximum is seven generations before the root'
         assert person_id in people, f'Missing person: {person_id}'
         person = people[person_id]
         assert person.get('name', '').strip(), f'{person_id}: name is required'
@@ -29,6 +29,20 @@ def validate_family(family):
                 assert type(person[field]) is int and person[field] >= 0, f'{person_id}: invalid {field}'
         if 'deathYear' in person:
             assert 'birthYear' in person and person['deathYear'] >= person['birthYear'], f'{person_id}: invalid lifespan'
+        for field in ('birthDate', 'deathDate'):
+            if field in person:
+                value = person[field]
+                assert isinstance(value, str) and re.fullmatch(r'\d{4}(-\d{2}){0,2}', value), f'{person_id}: use an exact ISO date, month, or year for {field}'
+                date.fromisoformat((value + '-01-01')[:10] if len(value) == 4 else value + '-01' if len(value) == 7 else value)
+                year_field = field.replace('Date', 'Year')
+                if year_field in person:
+                    assert int(value[:4]) == person[year_field], f'{person_id}: inconsistent {field}'
+        if person.get('birthDate') and person.get('deathDate'):
+            assert int(person['deathDate'][:4]) >= int(person['birthDate'][:4]), f'{person_id}: invalid lifespan'
+            if len(person['birthDate']) == len(person['deathDate']) == 10:
+                assert person['deathDate'] >= person['birthDate'], f'{person_id}: death precedes birth'
+        if 'familysearchId' in person:
+            assert re.fullmatch(r'[A-Z0-9]{4}-[A-Z0-9]{3}', person['familysearchId']), f'{person_id}: invalid FamilySearch ID'
         parents = [person[relation] for relation in ('mother', 'father') if person.get(relation)]
         assert len(parents) == len(set(parents)), f'{person_id}: duplicate parents'
         reached.add(person_id)
@@ -44,7 +58,7 @@ class FamilyPage(HTMLParser):
     def __init__(self, text):
         super().__init__()
         self.people, self.ids, self.links, self.robots, self.lang = [], [], [], '', ''
-        self.flags, self.controls = [], []
+        self.flags, self.controls, self.times = [], [], []
         self.feed(text)
 
     def handle_starttag(self, tag, attrs):
@@ -57,6 +71,8 @@ class FamilyPage(HTMLParser):
             self.ids.append(a['id'])
         if 'data-person' in a:
             self.people.append(a['data-person'])
+        if tag == 'time' and self.people:
+            self.times.append((self.people[-1], a.get('datetime')))
         if tag == 'button' and 'data-birthplace' in a:
             self.flags.append((a.get('data-country'), a['data-birthplace']))
             assert a.get('aria-label') and a.get('aria-controls'), 'Birthplace needs an accessible name and tooltip'
@@ -73,6 +89,8 @@ def check_output(output, family):
         assert page.lang == lang
         assert {'noindex', 'nofollow', 'noarchive'} <= set(page.robots.replace(' ', '').split(','))
         assert set(page.people) == set(family['people']), 'Missing or unexpected relatives'
+        expected_times = {(key, person[field]) for key, person in family['people'].items() for field in ('birthDate', 'deathDate') if field in person}
+        assert set(page.times) == expected_times, 'Exact dates were truncated or omitted in the generated tree'
         assert len(page.ids) == len(set(page.ids)), 'Duplicate tree IDs'
         assert set(page.controls) <= set(page.ids), 'Missing controlled tooltip'
         countries = json.loads((ROOT / 'data/family_copy.json').read_text())[lang]['countries']

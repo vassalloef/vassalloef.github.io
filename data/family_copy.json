@@ -1,5 +1,8 @@
 {
   "en": {
+    "months": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+    "motherAncestor": "Ancestor · generation %d",
+    "fatherAncestor": "Ancestor · generation %d",
     "title": "Our family tree",
     "intro": "The people who came before me.",
     "album": "Family album",
@@ -15,6 +18,8 @@
     "hint": "Drag or swipe to explore",
     "note": "Hover, focus, or tap a flag to see the birthplace.",
     "birthplace": "Birthplace",
+    "birthDate": "Birth",
+    "deathDate": "Death",
     "countries": {
       "AR": "Argentina",
       "UY": "Uruguay",
@@ -50,6 +55,9 @@
     ]
   },
   "es": {
+    "months": ["ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sep", "oct", "nov", "dic"],
+    "motherAncestor": "Antepasada · generación %d",
+    "fatherAncestor": "Antepasado · generación %d",
     "title": "Nuestro árbol familiar",
     "intro": "Las personas que vinieron antes que yo.",
     "album": "Álbum familiar",
@@ -65,6 +73,8 @@
     "hint": "Arrastrá o deslizá para explorar",
     "note": "Pasá el cursor, enfocá o tocá una bandera para ver el lugar de nacimiento.",
     "birthplace": "Lugar de nacimiento",
+    "birthDate": "Nacimiento",
+    "deathDate": "Defunción",
     "countries": {
       "AR": "Argentina",
       "UY": "Uruguay",
