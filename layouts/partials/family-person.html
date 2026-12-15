@@ -1,5 +1,7 @@
 {{ $person := index .people .id }}
 {{ $t := .t }}
+{{ $note := "" }}
+{{ with index .notes .id }}{{ $note = index . $.lang | default .es }}{{ end }}
 {{ $role := $t.me }}
 {{ if gt .generation 0 }}
   {{ $roles := index $t .relation }}
@@ -10,20 +12,20 @@
   {{ end }}
 {{ end }}
 <li class="ancestor-branch" data-person="{{ .id }}" data-generation="{{ .generation }}" data-side="{{ .side }}">
-  <article class="person{{ if eq .generation 0 }} person-root{{ end }}" aria-labelledby="name-{{ .path }}">
+  <article class="person{{ if eq .generation 0 }} person-root{{ end }}{{ with $note }} has-note{{ end }}" aria-labelledby="name-{{ .path }}"{{ with $note }} data-note="{{ . }}" tabindex="0" aria-haspopup="dialog" aria-controls="person-note-panel" aria-describedby="person-note-hint"{{ end }}>
     <div class="person-top"><span class="person-role">{{ $role }}</span>
       {{ with $person.birthCountry }}
         {{ $country := index $t.countries . | default . }}
         {{ $place := $country }}
         {{ with $person.birthPlace }}{{ $place = printf "%s, %s" . $country }}{{ end }}
         <button type="button" class="birth-flag" data-country="{{ . }}" data-birthplace="{{ $place }}" aria-label="{{ $t.birthplace }} · {{ $person.name }}: {{ $place }}" title="{{ $place }}" aria-expanded="false" aria-controls="birthplace-tooltip">
-          {{ if in (slice "AR" "UY" "IT" "ES") . }}<img src="{{ printf "images/flags/%s.svg" (lower .) | relURL }}" alt="" width="34" height="24" aria-hidden="true">{{ else }}<span class="country-fallback" aria-hidden="true">{{ . }}</span>{{ end }}
+          {{ if in (slice "AR" "UY" "IT" "ES" "BE") . }}<img src="{{ printf "images/flags/%s.svg" (lower .) | relURL }}" alt="" width="34" height="24" aria-hidden="true">{{ else }}<span class="country-fallback" aria-hidden="true">{{ . }}</span>{{ end }}
         </button>
       {{ end }}
     </div>
     <h2 id="name-{{ .path }}">{{ $person.name }}</h2>
     {{ if or $person.birthDate $person.deathDate $person.birthYear $person.deathYear }}
-      {{ $missing := cond (isset $person "familysearchId") "?" "" }}
+      {{ $missing := cond (or (isset $person "familysearchId") $person.deceased) "?" "" }}
       <p class="person-dates">{{ partial "family-person-date.html" (dict "date" $person.birthDate "year" $person.birthYear "months" $t.months "label" $t.birthDate "missing" "?") }} <span aria-hidden="true">–</span> {{ partial "family-person-date.html" (dict "date" $person.deathDate "year" $person.deathYear "months" $t.months "label" $t.deathDate "missing" $missing) }}</p>
     {{ end }}
     {{ if isset $person "age" }}<p class="person-age">{{ if $person.deathYear }}{{ $t.ageAtDeath }}{{ else }}{{ $t.age }}{{ end }} {{ $person.age }}</p>{{ end }}
@@ -35,7 +37,7 @@
       {{ with index $person $relation }}
         {{ $side := $context.side }}
         {{ if eq $context.generation 0 }}{{ $side = cond (eq $relation "mother") "maternal" "paternal" }}{{ end }}
-        {{ partial "family-person.html" (dict "people" $context.people "id" . "t" $t "generation" (add $context.generation 1) "relation" $relation "side" $side "path" (printf "%s-%s" $context.path $relation)) }}
+        {{ partial "family-person.html" (dict "people" $context.people "id" . "t" $t "notes" $context.notes "lang" $context.lang "generation" (add $context.generation 1) "relation" $relation "side" $side "path" (printf "%s-%s" $context.path $relation)) }}
       {{ end }}
     {{ end }}
   </ol>

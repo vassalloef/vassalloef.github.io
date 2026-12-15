@@ -1,6 +1,19 @@
 {
   "en": {
-    "months": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+    "months": [
+      "Jan",
+      "Feb",
+      "Mar",
+      "Apr",
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct",
+      "Nov",
+      "Dec"
+    ],
     "motherAncestor": "Ancestor · generation %d",
     "fatherAncestor": "Ancestor · generation %d",
     "title": "Our family tree",
@@ -24,7 +37,8 @@
       "AR": "Argentina",
       "UY": "Uruguay",
       "IT": "Italy",
-      "ES": "Spain"
+      "ES": "Spain",
+      "BE": "Belgium"
     },
     "ancestors": "ancestors",
     "generations": "generations",
@@ -52,10 +66,47 @@
       "3× great-grandfather",
       "4× great-grandfather",
       "5× great-grandfather"
-    ]
+    ],
+    "maps": {
+      "title": "Where we come from",
+      "intro": "The places where our family was born.",
+      "southAmerica": "Argentina · Uruguay",
+      "europe": "Spain · Italy · Belgium",
+      "map": "Map of birthplaces",
+      "localities": "places",
+      "reset": "Show all",
+      "zoomIn": "Zoom in on map",
+      "zoomOut": "Zoom out on map",
+      "seeRelatives": "See relatives born here",
+      "expand": "Zoom in to separate the places",
+      "hint": "Hover over or tap a point to see who was born there. Groups +N combine nearby places: tap to zoom in. Relatives whose birth town is unknown appear in the directory.",
+      "directory": "View places and relatives",
+      "loading": "Loading map…",
+      "tileError": "The map background could not load. You can still view places and relatives below.",
+      "close": "Close details",
+      "unknownLocality": "Birth town unknown",
+      "countryOnly": "country without a known town",
+      "countryOnlyPlural": "countries without a known town"
+    },
+    "personalNote": "Fabrizio’s note",
+    "personalNoteHint": "Has a note by Fabrizio. Press Enter to read it.",
+    "closeNote": "Close note"
   },
   "es": {
-    "months": ["ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sep", "oct", "nov", "dic"],
+    "months": [
+      "ene",
+      "feb",
+      "mar",
+      "abr",
+      "may",
+      "jun",
+      "jul",
+      "ago",
+      "sep",
+      "oct",
+      "nov",
+      "dic"
+    ],
     "motherAncestor": "Antepasada · generación %d",
     "fatherAncestor": "Antepasado · generación %d",
     "title": "Nuestro árbol familiar",
@@ -79,7 +130,8 @@
       "AR": "Argentina",
       "UY": "Uruguay",
       "IT": "Italia",
-      "ES": "España"
+      "ES": "España",
+      "BE": "Bélgica"
     },
     "ancestors": "antepasados",
     "generations": "generaciones",
@@ -107,6 +159,30 @@
       "Trastatarabuelo",
       "Antepasado · generación 6",
       "Antepasado · generación 7"
-    ]
+    ],
+    "maps": {
+      "title": "De dónde venimos",
+      "intro": "Los lugares de nacimiento de nuestra familia.",
+      "southAmerica": "Argentina · Uruguay",
+      "europe": "España · Italia · Bélgica",
+      "map": "Mapa de lugares de nacimiento",
+      "localities": "localidades",
+      "reset": "Ver todo",
+      "zoomIn": "Acercar el mapa",
+      "zoomOut": "Alejar el mapa",
+      "seeRelatives": "Ver familiares nacidos aquí",
+      "expand": "Acercar para separar las localidades",
+      "hint": "Pasá el cursor o tocá un punto para ver quiénes nacieron ahí. Los grupos +N reúnen localidades cercanas: tocá para acercar. Los familiares sin localidad conocida figuran en el listado.",
+      "directory": "Ver localidades y familiares",
+      "loading": "Cargando mapa…",
+      "tileError": "No se pudo cargar el fondo del mapa. Podés consultar las localidades y familiares debajo.",
+      "close": "Cerrar detalle",
+      "unknownLocality": "Localidad de nacimiento desconocida",
+      "countryOnly": "país sin localidad",
+      "countryOnlyPlural": "países sin localidad"
+    },
+    "personalNote": "Nota de Fabrizio",
+    "personalNoteHint": "Tiene una nota de Fabrizio. Pulsá Enter para leerla.",
+    "closeNote": "Cerrar nota"
   }
 }

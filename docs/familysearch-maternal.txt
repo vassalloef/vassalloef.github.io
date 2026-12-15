@@ -1,8 +1,8 @@
 ASCENDENCIA DE SILVIA ZAMPA Y OMAR HUGO LENTATI
 FamilySearch — consulta del 13 de diciembre de 2026
 
-70 fichas consultadas; 62 personas en las dos ramas
-mostradas, incluidos Silvia y Omar; 20 personas nuevas.
+70 fichas consultadas; 74 personas en las dos ramas
+mostradas, incluidos Silvia y Omar; 32 personas nuevas.
 
 ALCANCE Y CRITERIOS
 Se recorrieron los padres de las fichas identificadas hasta agotar los
@@ -34,6 +34,2755 @@ DECISIONES Y DISCREPANCIAS
 - No se confunden otros eventos con hechos vitales: por ejemplo, la inscripción de defunción de José Athos Sassari del 11/09/1960 no se usa como fecha de defunción.
 - Las ramas admisibles terminan en fichas sin más padres cargados. Los nacimientos exactos más antiguos añadidos son los de Bernardino Zampa y Doménica Bon, ambos de 1790; no se encontró una continuación materna hasta el siglo XVII en estos vínculos.
 - Indicación posterior de la familia sobre los antepasados nuevos sin país de nacimiento: España para Tereza Fernández, José Blanco y Juana López, de las ramas gallegas; Italia para Ramón Villalba, Leona Villalba, Pedro Vandervorde, María Matilde Domenero, Rosa Del Do, Francesco Peruzzi y Ángela Fin. Estos países son aportes familiares, no datos de FamilySearch; las localidades siguen vacías.
+- Revisión documental aportada el 15/12/2026: Delfina nació el 20/07/1890 en Empedrado, Corrientes, y murió el 20/06/1981. El 22/06 es la inscripción. Se sustituyen los datos anteriores de Laguna Blanca y 1950; se preservan en las transcripciones originales. Fuentes M1, DE, CE y M3 del suplemento.
+- Pedro Van de Voorde y María Matilde d’Haenens eran belgas. Se reemplaza la indicación familiar previa de Italia. La grafía d’Haenens es provisional según el acta de Elena; Domenero queda como transcripción anterior, sin acreditarse como apellido alternativo.
+- Pedro nació hacia 1855 y María Matilde hacia 1857, estimaciones por edad. Se conservan en esta investigación, sin fecha exacta en las tarjetas.
+- El acta de Elena identifica como padres de Pedro a Juan Bautista Van de Voorde y Virginia, y como padres de María Matilde a Bruno d’Haenens y Coleta. Los apellidos de Virginia (posiblemente Van Hesel / Van Hezel) y Coleta (lectura Bultine no confirmada) siguen pendientes. Por la regla familiar de parejas completas, las dos parejas y sus antepasados se archivan sin mostrarse. No se infieren sus países.
+- Se incorporan 53 notas bilingües conservando las notas personales anteriores. Las inferencias y el contexto histórico llevan etiquetas explícitas; los homónimos Peruzzi no se convierten en antepasados. Las fuentes y dudas editoriales quedan íntegramente en los suplementos.
+- Complemento belga del 15/12/2026: las actas de Hansbeke confirman los apellidos D’haenens, Van Nevel y Bultinck. Se reemplaza la provisionalidad anotada en el suplemento anterior, preservado íntegro como historial. Se mantienen los IDs existentes de Pedro y María Matilde y se agregan 12 antepasados de parejas completas.
+- Pedro/Petrus Van de Voorde nació el 05/03/1855 en Hansbeke; el 6 corresponde al acta. María Matilde nació en enero de 1857; no se carga el día 30 ni Nevele, que siguen como lecturas a confirmar. El nacimiento de Joannes Baptiste se fija en 20/07/1823 según el original frente al 21 aparente del matrimonio.
+- Se agregan las localidades natales documentadas Hansbeke, Ursel y Nevele, con geografía actual, sin confundir residencia, matrimonio o defunción con nacimiento. Bruno, Coleta, Benedictus, Theresia, Joannes De Weert y Joanna Plets no reciben país natal por inferencia.
+- Los años aproximados de Francies Van Nevel (hacia 1777) y Marie Thérèse Gyssels (hacia 1786) quedan en la investigación. La fecha de defunción de Bruno es 01/12/1871; Halluin es solo una pista y no se asigna como lugar. Se conservan vacíos los datos sin respaldo.
+- La madre de Francies, Marie Anne, tiene el apellido sin resolver. Por la regla de parejas completas tampoco se publica a su esposo Herman Van Nevel. Pieter Gyssels y Marie Magdalena siguen en revisión y fuera del árbol. Los cuatro quedan completos en el suplemento, sin crear antepasados por coincidencia de nombres.
+- De los 27 textos del complemento belga se muestran 26; el de Marie Anne queda archivado con su filiación en revisión. Se reemplaza la nota de agricultor de Pedro por la del guardabarreras y agricultor; la inferencia migratoria de María Matilde pasa a enero de 1884–julio de 1890, solo si los padres viajaron juntos. No se deduce barco ni subsidio.
+- René/Ireneo y Alphonsus se conservan como investigación colateral, sin agregarlos como antepasados ni dar por probada la identidad de René e Ireneo. Las notas internas, discrepancias, variantes y fuentes se conservan íntegramente.
+- Corrección posterior de la familia: se asigna la bandera de Bélgica a Bruno D’haenens, Coleta Bultinck, Benedictus Dominicus Van de Voorde, Theresia Teirlinck, Joannes De Weert y Joanna Catharina Plets. El país es una indicación familiar; no se completan sus localidades natales. Se retira el sombreado de Bélgica del mapa: los casos sin localidad se conservan en el listado, y el mapa usa únicamente puntos de localidades documentadas.
+
+INVESTIGACIÓN COMPLEMENTARIA — silvia-zampa-research-2026-12-15.md
+# Silvia Zampa · Cambios para el árbol familiar
+
+Revisión del 15 de diciembre de 2026 · [Sitio en español](https://vassalloef.com/es/family/) · [Sitio en inglés](https://vassalloef.com/family/)
+
+**3 fichas para modificar · 4 antepasados para agregar · 53 textos breves en español e inglés.**
+
+Este documento contiene la lista de cambios, los textos en español y sus referencias. El archivo complementario `Silvia_Zampa.json` incluye ambas versiones de cada texto, valores anteriores y propuestos, vínculos y notas. Los dos describen las mismas operaciones. Usarlos una sola vez.
+
+## 1. Cambios en las fichas existentes
+
+| Ficha actual | Campo | Antes | Valor propuesto | Fuentes |
+|---|---|---|---|---|
+| Delfina Van de Voorde | Nacimiento | 1890 | **20 de julio de 1890** | [DE](#ref-de) |
+| Delfina Van de Voorde | Lugar natal | Laguna Blanca, Chaco | **Empedrado, Corrientes, Argentina** 🇦🇷 | [M1](#ref-m1) [CE](#ref-ce) |
+| Delfina Van de Voorde | Fallecimiento | 1950 | **20 de junio de 1981** | [DE](#ref-de) |
+| Pedro Vandervorde | Nombre | Pedro Vandervorde | **Pedro Van de Voorde** | [M1](#ref-m1) [M3](#ref-m3) [EL](#ref-el) |
+| Pedro Vandervorde | Nacimiento | Sin año | **c. 1855** | [CE](#ref-ce) [EL](#ref-el) |
+| Pedro Vandervorde | Lugar natal | Italia | **Bélgica** 🇧🇪 | [CE](#ref-ce) [M1](#ref-m1) |
+| María Matilde Domenero | Nombre | María Matilde Domenero | **María Matilde d’Haenens** (grafía provisional) | [EL](#ref-el) [M1](#ref-m1) |
+| María Matilde Domenero | Nacimiento | Sin año | **c. 1857** | [CE](#ref-ce) [EL](#ref-el) |
+| María Matilde Domenero | Lugar natal | Italia | **Bélgica** 🇧🇪 | [CE](#ref-ce) [M1](#ref-m1) |
+
+La partida de defunción de Delfina consigna el nacimiento y la fecha de muerte. Su matrimonio especifica el pueblo natal. No se localizó su partida de nacimiento. Conservar vacías las defunciones de Pedro y María Matilde. Los años aproximados de ambos se deducen de sus edades en la documentación argentina.
+
+## 2. Cuatro altas en la rama belga
+
+Los cuatro nombres proceden del [acta de nacimiento de Elena](https://www.familysearch.org/ark:/61903/3:1:3QHV-J36C-39WD-8), hermana de Delfina. Pedro identificó a los padres de ambos cónyuges. **Para las cuatro altas dejar vacíos nacimiento, fallecimiento y lugar natal.**
+
+| Persona nueva | Vínculo | Nota interna |
+|---|---|---|
+| **Juan Bautista Van de Voorde** | Padre de Pedro Van de Voorde | Nombre en castellano según el documento argentino. |
+| **Virginia** | Madre de Pedro Van de Voorde | Solo el nombre. Posible lectura del apellido «Van Hesel» o «Van Hezel», pendiente. |
+| **Bruno d’Haenens** | Padre de María Matilde d’Haenens | Misma grafía provisional que para su hija. |
+| **Coleta** | Madre de María Matilde d’Haenens | Solo el nombre. La lectura «Bultine» no está confirmada. |
+
+## 3. Criterios de implementación
+
+- Aplicar solo a Silvia Zampa y sus antepasados directos. Las claves del documento son locales. Resolver cada ficha por nombre y vínculo con el hijo indicado. Conservar los identificadores y enlaces existentes, incluso si cambia el apellido.
+- Modificar únicamente los campos de set. expected identifica el valor visible al revisar la web. Si ya coincide con el propuesto, no repetir la operación. Si aparece un tercer valor, conservarlo hasta cotejar la fuente. Un campo ausente se conserva en una ficha existente y queda vacío en una nueva.
+- Usar fechas civiles sin conversión de zona horaria. Mostrar los años estimados con «c.» o «hacia». Si la interfaz solo admite fechas exactas, dejar el año estimado en una nota. No inventar el 1 de enero. Las banderas indican geografía actual. Los cambios de soberanía van en los textos.
+- Para las altas, comprobar primero si ya hay un padre o una madre compatible. child_key señala a la persona de la que el registro es progenitor. El rol de parentesco no acredita un matrimonio. No deducir apellidos, países ni fechas por los datos de los hijos.
+- Agregar cada fact una sola vez en su idioma. Las referencias y notas de edición son internas. No reemplazar textos que el agente ya haya incorporado. Conservar los matices de las inferencias y presentar el contexto del apellido como tal. No mostrar el contexto de homónimos como biografía.
+- Los nombres de búsqueda son para cotejo interno. No crear personas nuevas por traducciones, errores de transcripción o variantes de un apellido. En particular, la forma antigua Domenero se conserva solo para identificar la ficha.
+
+## 4. Textos breves por persona
+
+Cada viñeta es un texto independiente. **Biografía** describe la persona. **Contexto** sitúa su lugar o apellido en una época. **Inferencia** identifica una conclusión al cruzar registros. Los rótulos y códigos de fuente pueden quedar fuera de la tarjeta. Las notas de edición nunca se muestran como hechos.
+
+### Silvia Zampa
+
+- **Inferencia** · Tres familias de las que desciende figuran en la nómina de 1878 de Resistencia. Allí aparecen como Zampa, Bravo y Chilisi. [WEB](#ref-web) [NO](#ref-no) [M1](#ref-m1) [CH](#ref-ch)
+- **Biografía** · Su abuela paterna, Delfina, nació en Corrientes y era hija de dos inmigrantes belgas. [WEB](#ref-web) [CE](#ref-ce) [M1](#ref-m1)
+
+### Francisco Teodoro Zampa
+
+- **Biografía** · Su padre era un agricultor de Pagnacco y su madre, una costurera correntina de padres belgas. [WEB](#ref-web) [M1](#ref-m1)
+
+### Delfina Van de Voorde
+
+> **Edición** · Conservar el nombre y la bandera argentina. El día y mes de nacimiento proceden de la defunción, el lugar del matrimonio. No se localizó la partida natal. La muerte se inscribió el 22 de junio. El 20 es la fecha del fallecimiento.
+
+- **Biografía** · A los cuatro años vivía en la zona rural de Empedrado con sus padres y su hermano Ireneo, los tres nacidos en Bélgica. [CE](#ref-ce)
+- **Biografía** · Era costurera. Se casó con Santiago Zampa en Resistencia el 22 de febrero de 1908, a los 17 años. [M1](#ref-m1) [M2](#ref-m2)
+- **Biografía** · El acta de casamiento conserva su firma junto a las de Santiago y su padre, Pedro. [M3](#ref-m3)
+- **Biografía** · Murió en el Sanatorio Centenario de Resistencia, un mes antes de cumplir 91 años. [DE](#ref-de)
+
+### Pedro Van de Voorde
+
+> **Edición** · Año estimado por edad en el censo de 1895 y en el acta de Elena. Usar solo la bandera belga. La firma de 1908 apoya la grafía separada.
+
+- **Biografía** · En 1895 trabajaba como agricultor en la zona rural de Empedrado, Corrientes. [CE](#ref-ce)
+- **Biografía** · En 1908 dio su consentimiento para que su hija Delfina, de 17 años, se casara y firmó el acta con los novios. [M1](#ref-m1) [M2](#ref-m2) [M3](#ref-m3)
+- **Biografía** · Al registrar a su hija Elena dejó por escrito los nombres de los cuatro abuelos de la niña. [EL](#ref-el)
+
+### María Matilde d’Haenens
+
+> **Edición** · Año estimado por edad en el censo de 1895 y en el acta de Elena. Usar solo la bandera belga. Grafía de trabajo tomada del acta de Elena. La forma legal belga y el uso de mayúsculas siguen pendientes. No publicar Domenero como apellido alternativo acreditado.
+
+- **Biografía** · Su hijo Ireneo nació en Bélgica y su hija Delfina en Empedrado, Corrientes. [CE](#ref-ce) [M1](#ref-m1)
+- **Biografía** · En 1895 declaró cuatro hijos y trece años de matrimonio con Pedro. [CE](#ref-ce)
+- **Inferencia** · Si la familia viajó junta, habría emigrado entre el nacimiento de Ireneo en Bélgica, hacia 1883, y el de Delfina en Corrientes, en 1890. [CE](#ref-ce) [IR](#ref-ir) [ID](#ref-id) [DE](#ref-de) [M1](#ref-m1)
+
+### Santiago Zampa
+
+> **Edición** · Conservar 1873-08-01 y 1969-07-11. La fecha de muerte es la del árbol. El nombre italiano sirve para buscar registros. La crónica de 1967 le atribuye 93 años y el acta de 1908, 32. Del nacimiento se deducen 94 y 34 respectivamente.
+
+- **Biografía** · En Pagnacco fue registrado como Giacomo Zampa. En su acta de casamiento argentina firmó Santiago Zampa. [GN](#ref-gn) [GI](#ref-gi) [M3](#ref-m3)
+- **Inferencia** · Todo indica que José era su mellizo. Ambos figuran con los mismos padres y nacieron en Pagnacco el 1 de agosto de 1873. [GI](#ref-gi) [GP](#ref-gp) [NO](#ref-no)
+- **Biografía** · Tenía cuatro años cuando llegó a Resistencia en 1878 con sus padres y sus hermanos Catalina y José. [GI](#ref-gi) [NO](#ref-no)
+- **Biografía** · Quince años después de emigrar, él y José aún figuraban en las listas de reclutamiento de Udine de 1893. [GI](#ref-gi) [GP](#ref-gp) [NO](#ref-no)
+- **Biografía** · En 1908 trabajaba como agricultor y se casó con Delfina Van de Voorde en Resistencia. [M1](#ref-m1)
+- **Biografía** · En 1967 apenas recordaba el desembarco, pero sí cómo las primeras chozas de Resistencia dieron paso a casas y edificios. [F67](#ref-f67)
+- **Biografía** · En su cumpleaños 94, en Colonia San Miguel, brindó por su salud y prometió asistir al 90.º aniversario de Resistencia. [F67](#ref-f67) [GI](#ref-gi)
+
+### Antonio Zampa
+
+> **Edición** · Mantener el lugar con la precisión actual. Pagnacco es el lugar de nacimiento de sus hijos. La nota de 1969 no es prueba de su defunción.
+
+- **Contexto** · Cuando nació en 1835, la zona de Udine pertenecía al Reino Lombardo-Véneto, bajo dominio austríaco. [WEB](#ref-web) [UD](#ref-ud)
+- **Biografía** · Llegó a Resistencia en 1878 con Dominga Franzolini y sus tres hijos, Catalina, Santiago y José. [NO](#ref-no)
+
+### Doménica Franzolini
+
+- **Contexto** · Nació en 1837, casi treinta años antes de que Udine se incorporara al Reino de Italia en 1866. [WEB](#ref-web) [UD](#ref-ud)
+- **Biografía** · En los registros de sus hijos en Italia figura como Domenica y en los documentos argentinos como Dominga. [GI](#ref-gi) [GP](#ref-gp) [NO](#ref-no) [M1](#ref-m1)
+- **Biografía** · Su madre, Anna, y su esposo, Antonio, compartían el apellido Zampa. [WEB](#ref-web) [DO](#ref-do)
+
+### Anna Zampa
+
+> **Edición** · Conservar su vínculo con Doménico Franzolini. Mantener separada de la Anna Zampa que aparece en la ficha militar de Luigi Bravo.
+
+- **Contexto** · Nació en Pagnacco en octubre de 1806, el mismo año en que el Friul pasó al Reino de Italia de Napoleón. [AN](#ref-an) [UD](#ref-ud) [UN](#ref-un)
+- **Contexto** · En su municipio, Pagnacco, el apellido Zampa ya aparece en una referencia a un testamento de 1468. [AN](#ref-an) [ZA](#ref-za)
+
+### Doménico Franzolini
+
+> **Edición** · Conservar el año estimado de 1804. El índice de defunción lo identifica por su esposa y sus padres.
+
+- **Contexto** · En el transcurso de su vida, su Friul natal pasó del dominio austríaco al napoleónico, volvió a Austria y se incorporó a Italia. [WEB](#ref-web) [DO](#ref-do) [UN](#ref-un) [UD](#ref-ud)
+- **Contexto** · Su pueblo natal, Zampis, se llama Çampis en friulano. Allí es especialmente frecuente el apellido de su esposa, Zampa. [WEB](#ref-web) [ZA](#ref-za)
+
+### Bernardino Zampa
+
+> **Edición** · No cambiar el nombre ni crear otro padre. El índice de Anna dice Bernardo y el de Marianna dice Bernardino. Verificar los originales antes de unificar las dos familias.
+
+- **Biografía** · En el índice del nacimiento de su hija Anna, en 1806, su nombre figura como Bernardo. [AN](#ref-an)
+
+### Doménica Bon
+
+- **Contexto** · Hacia 1790, cuando se estima que nació, su pueblo de Plaino todavía pertenecía a la República de Venecia. [WEB](#ref-web) [UN](#ref-un) [UD](#ref-ud)
+
+### Cecilia Josefina Bravo
+
+- **Inferencia** · Sus abuelos paternos, Luis Bravo y María Chilese, aparecen de chicos en la misma nómina de colonos de 1878. [WEB](#ref-web) [NO](#ref-no) [CH](#ref-ch)
+
+### José Bravo
+
+- **Biografía** · Nació en El Palmar, Chaco. Sus padres, Luis Bravo y María Chilese, habían nacido en Italia. [WEB](#ref-web) [LB](#ref-lb) [CH](#ref-ch)
+
+### Luis Bravo
+
+> **Edición** · Conservar Fontanabona como dato del árbol. El registro militar corrobora Pagnacco. Mantener por ahora a Anna Peressutti, consignada en su defunción, y la duda en notas internas.
+
+- **Contexto** · Nació en 1862 en Pagnacco, bajo dominio austríaco. Tenía cuatro años cuando la región se incorporó a Italia. [WEB](#ref-web) [LU](#ref-lu) [UD](#ref-ud)
+- **Biografía** · Tenía 15 años cuando llegó a Resistencia. En la nómina de 1878 figura junto a sus hermanos Florencio y Lola. [NO](#ref-no) [LU](#ref-lu)
+- **Inferencia** · Él y su futura esposa, María Chilese, figuran con sus respectivas familias en la misma lista de inmigrantes de 1878. [NO](#ref-no) [CH](#ref-ch) [LB](#ref-lb)
+
+### Santiago Bravo
+
+- **Biografía** · En la nómina de 1878 figura con Anita y tres hijos, Luis, Florencio y Lola. [NO](#ref-no) [LB](#ref-lb) [LU](#ref-lu)
+
+### Anna Peressutti
+
+> **Edición** · Conflicto de filiación pendiente. No presentar «Anita» como prueba independiente del apellido.
+
+- **Biografía** · El acta de defunción de Luis Bravo, de 1924, la nombra como su madre. [LB](#ref-lb)
+
+### María Chilese Peruzzi
+
+> **Edición** · Conservar Chilese. Chilisi es una grafía de la nómina. No inferir Castelgomberto como lugar de nacimiento de María por ser el de su madre.
+
+- **Inferencia** · En la nómina de 1878, su familia aparece como Chilisi. María figura con sus hermanos Catalina, Ángel, Moisés y Antonio. [NO](#ref-no) [CH](#ref-ch)
+- **Biografía** · Se casó con Luis Bravo y lo sobrevivió por más de treinta años. [CH](#ref-ch) [LB](#ref-lb) [WEB](#ref-web)
+
+### Giuseppe Chilese
+
+- **Inferencia** · La nómina de 1878 lo identifica como José Chilisi y registra a Mónica y sus cinco hijos. [NO](#ref-no) [CH](#ref-ch)
+
+### Mónica Peruzzi
+
+- **Contexto** · En 1836, cuando nació, Castelgomberto pertenecía al Reino Lombardo-Véneto, gobernado por Austria. [WEB](#ref-web) [VI](#ref-vi)
+- **Inferencia** · Aparece en la lista de 1878 junto a José y sus hijos Catalina, María, Ángel, Moisés y Antonio. [NO](#ref-no) [CH](#ref-ch)
+- **Contexto** · En Castelgomberto, su pueblo natal, los Peruzzi aparecen ya en el censo de 1452. Diez personas compartían la misma casa. [WEB](#ref-web) [PE](#ref-pe)
+
+### Pietro Peruzzi
+
+- **Contexto** · Nació en Castelgomberto en 1811, cuando el Véneto formaba parte del Reino de Italia de Napoleón. [WEB](#ref-web) [VI](#ref-vi)
+- **Contexto** · En 1444, un Peruzzi de su pueblo, Giampietro, representó a Castelgomberto ante el obispo de Vicenza por una cuestión de diezmos. [WEB](#ref-web) [PE](#ref-pe)
+
+### Antonia Franceschi
+
+- **Contexto** · Nació en 1816, un año después de que Austria creara el Reino Lombardo-Véneto, que incluía a Castelgomberto. [WEB](#ref-web) [VI](#ref-vi)
+
+### Francesco Peruzzi
+
+> **Edición** · Ambas notas son sobre homónimos de la localidad de su hijo. Si la interfaz no permite distinguir contexto de biografía, omitirlas. Conservar solo Italia para su nacimiento.
+
+- **Contexto** · En 1609, un homónimo suyo fue uno de seis hombres detenidos en dos posadas por no embargar los bienes de un deudor en Castelgomberto. [WEB](#ref-web) [PE](#ref-pe)
+- **Contexto** · Durante la peste de 1630, Castelgomberto nombró a un homónimo suyo, Francesco Peruzzi, entre sus tres responsables de sanidad. [WEB](#ref-web) [PE](#ref-pe)
+
+### Julia Codutti
+
+> **Edición** · El fact solo usa fechas del árbol. Verificar la coincidencia de día y mes antes de publicar si las fechas aún son provisionales.
+
+- **Biografía** · Nació en Colonia Benítez el 12 de septiembre de 1899 y, según el árbol, murió el día de su cumpleaños número 74. [WEB](#ref-web)
+
+### Luigi Codutti
+
+> **Edición** · No enlazar con otro Luigi Codutti de la misma época sin confirmar padres o cónyuge.
+
+- **Contexto** · Nació en Moruzzo hacia 1858, cuando el pueblo aún estaba bajo dominio austríaco. [WEB](#ref-web) [UD](#ref-ud)
+- **Contexto** · En 2023 se presentó en su pueblo natal un libro sobre la historia de los Codutti en el Friul, escrito por Stefano N. Codutti. [WEB](#ref-web) [CO](#ref-co)
+
+### Cecilia Pegoraro Degnani
+
+- **Contexto** · Nació en Fagagna en 1873, siete años después de que la zona de Udine se incorporara al Reino de Italia. [WEB](#ref-web) [UD](#ref-ud)
+
+### Fichas sin cambios
+
+- **Rosa Fabris** · El índice de defunción de su hijo confirma su nombre. No precisar más su lugar de nacimiento. [DO](#ref-do)
+- **Giuseppe Franzolini** · El índice de defunción de su hijo confirma su nombre. [DO](#ref-do)
+- **Ángela Fin**
+- **Luigi Pegoraro**
+- **Rosa Del Do**
+
+## 5. Dudas y exclusiones para el agente
+
+- **Luis Bravo** · La defunción argentina dice Ana Peresutti y la lista italiana, Anna Zampa. Mantener a Anna Peressutti como figura en el árbol, con aviso interno. Buscar el bautismo del 12 de abril de 1862 en la parroquia correspondiente a Fontanabona o en el duplicado diocesano. Tobia Bravo es una pista, no un hermano confirmado. [LB](#ref-lb) [LU](#ref-lu) [TB](#ref-tb) [UA](#ref-ua)
+- **Santiago Zampa** · No atribuirle la foto contigua a la crónica de 1967, un idioma habitual, asistencia efectiva en 1968 ni el título de último sobreviviente. El artículo de 1969 nombra a Antonio y la edad tampoco encaja. La lista militar no demuestra servicio, regreso a Italia ni evasión. [F67](#ref-f67) [F69](#ref-f69) [GI](#ref-gi) [GP](#ref-gp)
+- **Matrimonio de Pedro y María Matilde** · Hacia 1882 es una estimación a partir de trece años de casados en 1895. No se documentó el lugar ni el día. La localidad de nacimiento de Ireneo parece decir Drongen, pero no asignarla a sus padres. No consta un barco ni una fecha de viaje. [CE](#ref-ce) [IR](#ref-ir) [ID](#ref-id)
+- **Hermanos fuera de la línea directa** · Mencionar a Giuseppe/José y Catalina como hermanos de Santiago, y a Ireneo y Elena como hermanos de Delfina. No sumarlos como antepasados. No completar fechas para Elena por aproximación. [NO](#ref-no) [GI](#ref-gi) [GP](#ref-gp) [CE](#ref-ce) [IR](#ref-ir) [EL](#ref-el)
+- **Zampa y Franzolini** · No convertir a Pietro Zampa, citado en 1468, en ancestro comprobado. Tampoco inferir parentesco entre Antonio y su suegra Anna por compartir apellido. No conectar a Bernardino con otros hijos a partir de un índice sin examinar las partidas. [ZA](#ref-za) [AN](#ref-an) [MA](#ref-ma) [DO](#ref-do)
+- **Peruzzi y Codutti** · La referencia del siglo XV y las historias de 1609 y 1630 describen a vecinos de Castelgomberto. No se probó que fueran antepasados, ni que los dos Francesco históricos fueran la misma persona. No añadir siglos al linaje Codutti por el libro de Moruzzo. [PE](#ref-pe) [CO](#ref-co)
+- **Llegada a Resistencia** · La nómina transcrita está encabezada con el 27 de enero de 1878. La conmemoración del 2 de febrero es otro dato. Mostrar solo 1878 en los relatos de llegada. No afirmar que viajaron en un mismo barco, que se conocieron en viaje o que fundaron la provincia. [NO](#ref-no) [F67](#ref-f67)
+- **Julia Codutti y las fechas heredadas** · La coincidencia de cumpleaños y muerte de Julia se calcula con los datos existentes. Si las fechas son tentativas, omitir el texto hasta confirmar. Los datos del árbol que se conservan no fueron todos verificados de nuevo con actas. [WEB](#ref-web)
+
+## 6. Verificación final
+
+- [ ] Comprobar Delfina en ambas versiones. Debe mostrar 1890–1981, los días 20 de julio y 20 de junio al desplegar las fechas y Empedrado en el lugar natal. No debe quedar otra Delfina en Laguna Blanca.
+- [ ] El padre y la madre de Delfina deben conservar sus vínculos y tener bandera belga. Sus cuatro abuelos deben quedar en las parejas de progenitores correctas. No dar banderas a los cuatro por inferencia.
+- [ ] Partiendo de los 94 antepasados que mostraba la página, si se agregan las cuatro fichas y nada más cambia, el total será 98. Recalcular a partir de los datos. No fijar el número en el código.
+- [ ] Verificar el filtro materno y los textos en ES y EN. No mezclar Santiago Bravo con Santiago Zampa, ni Anna Peressutti con Anna Zampa. Una segunda aplicación no debe duplicar fichas, fuentes ni facts.
+
+## 7. Fuentes trazables
+
+Los enlaces de FamilySearch pueden requerir iniciar sesión. Los índices italianos, la nómina transcrita, la prensa y las actas manuscritas tienen distinto valor probatorio. Las fuentes históricas respaldan el contexto geográfico, mientras que WEB identifica lo que ya decía el árbol.
+
+<a id="ref-web"></a>**WEB** · [Árbol de Fabrizio Vassallo. Base para nombres, vínculos y fechas que se conservan](https://vassalloef.com/family/)
+
+<a id="ref-webes"></a>**WEBES** · [Árbol en español](https://vassalloef.com/es/family/)
+
+<a id="ref-m1"></a>**M1** · [Registro Civil de Resistencia, 22 de febrero de 1908. Matrimonio Zampa–Van de Voorde, datos de los contrayentes, padres y consentimiento](https://www.familysearch.org/ark:/61903/3:1:3QHV-P3J3-X9ZF-F)
+
+<a id="ref-m2"></a>**M2** · [Matrimonio, segunda página. Continuación del consentimiento y ceremonia](https://www.familysearch.org/ark:/61903/3:1:3QHV-P3J3-X9ZP-B)
+
+<a id="ref-m3"></a>**M3** · [Matrimonio, tercera página. Firmas de Santiago, Delfina y Pedro, antes del acta 8](https://www.familysearch.org/ark:/61903/3:1:3QHV-P3J3-X9Z3-N)
+
+<a id="ref-ce"></a>**CE** · [Segundo Censo Nacional, 1895. Empedrado, primera sección rural, renglones 6–10](https://www.familysearch.org/ark:/61903/3:1:S3HY-66TJ-P)
+
+<a id="ref-de"></a>**DE** · [Defunción de Delfina Vandevoorde de Zampa, Resistencia, junio de 1981. Diferenciar fecha de muerte e inscripción](https://www.familysearch.org/ark:/61903/3:1:3QHV-J3DX-93SP)
+
+<a id="ref-el"></a>**EL** · [Nacimiento de Elena, hermana de Delfina. Pedro declara la filiación de ambos padres y los nombres de los cuatro abuelos](https://www.familysearch.org/ark:/61903/3:1:3QHV-J36C-39WD-8)
+
+<a id="ref-ir"></a>**IR** · [Matrimonio de Ireneo Van de Voorde, Makallé, 15 de mayo de 1943](https://www.familysearch.org/ark:/61903/3:1:3QHV-23XQ-S2DS)
+
+<a id="ref-id"></a>**ID** · [Defunción de Ireneo Van de Voorde, 1958](https://www.familysearch.org/ark:/61903/3:1:3QHV-V3XQ-SBY2)
+
+<a id="ref-gi"></a>**GI** · [Archivio di Stato di Udine, Friuli in prin. Giacomo Zampa, lista de 1893, volumen 228, n.º 614](https://friulinprin.cultura.gov.it/act/144883)
+
+<a id="ref-gp"></a>**GP** · [Misma serie. Giuseppe Zampa, n.º 688](https://friulinprin.cultura.gov.it/act/144946)
+
+<a id="ref-gn"></a>**GN** · [Índice de nacimientos de Udine, Giacomo Zampa, 1873](https://www.familysearch.org/ark:/61903/1:1:CJPW-7KN2)
+
+<a id="ref-no"></a>**NO** · [Nómina publicada del primer contingente de agricultores italianos de 1878. Buscar ZAMPA, BRAVO y CHILISI](https://www.famiglietrentine.org/la-llegada-de-los-inmigrantes-italianos-al-chaco-argentina/)
+
+<a id="ref-f67"></a>**F67** · [Friuli nel Mondo, noviembre de 1967, p. 7, «Un pioniere di Resistencia», columna izquierda](https://www.friulinelmondo.com/wp-content/uploads/assets/files/anni_60/168-11-1967.pdf#page=7)
+
+<a id="ref-f69"></a>**F69** · [Friuli nel Mondo, julio de 1969, p. 9, «L’ultimo pioniere di Resistencia». Identidad discutida](https://www.friulinelmondo.com/wp-content/uploads/assets/files/anni_60/185-07-1969.pdf#page=9)
+
+<a id="ref-an"></a>**AN** · [Índice del registro civil de Udine. Nacimiento de Anna Zampa, 1806](https://www.familysearch.org/ark:/61903/1:1:QGRV-VY7C)
+
+<a id="ref-ma"></a>**MA** · [Índice de Udine. Marianna Zampa, hija de Bernardino Zampa y Domenica Bon. Comparación de nombres](https://www.familysearch.org/ark:/61903/1:1:QGRV-Z7YH)
+
+<a id="ref-do"></a>**DO** · [Índice del registro civil de Udine. Defunción de Domenico Franzolini, 1888](https://www.familysearch.org/ark:/61903/1:1:QGRV-78GL)
+
+<a id="ref-za"></a>**ZA** · [La Patrie dal Friûl, noviembre de 2016, p. 3, entrada ZAMPA. Referencia al testamento de 1468](https://arlef.it/app/uploads/stampa-friulana/patrie.novembar-2016_cerce.pdf#page=3)
+
+<a id="ref-lu"></a>**LU** · [Friuli in prin. Luigi Bravo, Pagnacco, 12 de abril de 1862, lista de 1882, n.º 248](https://friulinprin.cultura.gov.it/act/135478)
+
+<a id="ref-lb"></a>**LB** · [Registro Civil del Chaco. Defunción de Luis Bravo, septiembre de 1924](https://www.familysearch.org/ark:/61903/3:1:3QHV-N3ZL-H9JH-G)
+
+<a id="ref-tb"></a>**TB** · [Friuli in prin. Tobia Bravo, 1869. Pista para cotejo, sin vínculo probado con Luis](https://friulinprin.cultura.gov.it/person/207178)
+
+<a id="ref-ch"></a>**CH** · [Registro Civil del Chaco. Defunción de María Chilese, 1955. Esposo y padres](https://www.familysearch.org/ark:/61903/3:1:3QHV-V36C-Q9GK-L)
+
+<a id="ref-ud"></a>**UD** · [Archivio di Stato di Udine, inventario de la anagrafe de Udine. Cronología de 1806 a 1866](https://archiviodistatoudine.cultura.gov.it/fileadmin/risorse/img_patrimonio/inventari/comune_udine_anagrafe_inventario.pdf#page=1)
+
+<a id="ref-un"></a>**UN** · [Archivio di Stato di Udine, archivo municipal napoleónico, cronología inicial](https://archiviodistatoudine.cultura.gov.it/fileadmin/risorse/img_patrimonio/inventari/comune_udine_pn_inventario.pdf#page=6)
+
+<a id="ref-ua"></a>**UA** · [Archivio di Stato di Udine. Registros parroquiales austríacos y duplicados diocesanos](https://archiviodistatoudine.cultura.gov.it/home/friuli-in-prin/ricerca-dei-documenti-anagrafici)
+
+<a id="ref-vi"></a>**VI** · [Archivio di Stato di Vicenza. Fondos napoleónicos y austríacos de Vicenza](https://archiviodistatovicenza.cultura.gov.it/patrimonio/archivi/)
+
+<a id="ref-pe"></a>**PE** · [Silvano Fornasa, «L’uomo, la terra e l’anima», Castelgomberto, 1999, pp. 111–369. Buscar «de Peruciis», «350 ducati» y «deputati alla sanità»](https://www.academia.edu/36777974/L_uomo_la_terra_e_l_anima_Storia_di_famiglie_vita_economica_e_dimensione_religiosa_a_Castelgomberto_in_et%C3%A0_Moderna_in_Castelgomberto_Storia_di_una_comunit%C3%A0_rurale_dal_Medioevo_all_Ottocento_a_cura_di_Silvano_Fornasa_e_Sergio_Zamperetti_Vicenza_1999_pp_111_369)
+
+<a id="ref-co"></a>**CO** · [Moruzzo, 17 de febrero de 2023. Presentación del libro de Stefano N. Codutti, I Codutti, antica famiglia del Friuli](https://www.vivimoruzzo.it/it/attivita-culturali-iniziative-varie-e-altro/archivio-eventi/dettaglio-news/article/presentazione-del-volume-i-codutti/)
+
+
+INVESTIGACIÓN COMPLEMENTARIA — silvia-zampa-research-2026-12-15.json
+{
+  "scope": "Silvia Zampa y sus antepasados directos",
+  "snapshot_date": "2026-12-15",
+  "languages": [
+    "es",
+    "en"
+  ],
+  "rules": [
+    "Aplicar solo a Silvia Zampa y sus antepasados directos. Las claves del documento son locales. Resolver cada ficha por nombre y vínculo con el hijo indicado. Conservar los identificadores y enlaces existentes, incluso si cambia el apellido.",
+    "Modificar únicamente los campos de set. expected identifica el valor visible al revisar la web. Si ya coincide con el propuesto, no repetir la operación. Si aparece un tercer valor, conservarlo hasta cotejar la fuente. Un campo ausente se conserva en una ficha existente y queda vacío en una nueva.",
+    "Usar fechas civiles sin conversión de zona horaria. Mostrar los años estimados con «c.» o «hacia». Si la interfaz solo admite fechas exactas, dejar el año estimado en una nota. No inventar el 1 de enero. Las banderas indican geografía actual. Los cambios de soberanía van en los textos.",
+    "Para las altas, comprobar primero si ya hay un padre o una madre compatible. child_key señala a la persona de la que el registro es progenitor. El rol de parentesco no acredita un matrimonio. No deducir apellidos, países ni fechas por los datos de los hijos.",
+    "Agregar cada fact una sola vez en su idioma. Las referencias y notas de edición son internas. No reemplazar textos que el agente ya haya incorporado. Conservar los matices de las inferencias y presentar el contexto del apellido como tal. No mostrar el contexto de homónimos como biografía.",
+    "Los nombres de búsqueda son para cotejo interno. No crear personas nuevas por traducciones, errores de transcripción o variantes de un apellido. En particular, la forma antigua Domenero se conserva solo para identificar la ficha."
+  ],
+  "people": [
+    {
+      "key": "silvia",
+      "match": "Silvia Zampa",
+      "action": "facts",
+      "child_key": null,
+      "expected": {},
+      "set": {},
+      "sources": [],
+      "editor_note": "",
+      "search_variants": [],
+      "facts": [
+        {
+          "kind": "inference",
+          "sources": [
+            "WEB",
+            "NO",
+            "M1",
+            "CH"
+          ],
+          "es": "Tres familias de las que desciende figuran en la nómina de 1878 de Resistencia. Allí aparecen como Zampa, Bravo y Chilisi.",
+          "en": "Three of her ancestral families appear on the 1878 Resistencia roster under the names Zampa, Bravo and Chilisi."
+        },
+        {
+          "kind": "biography",
+          "sources": [
+            "WEB",
+            "CE",
+            "M1"
+          ],
+          "es": "Su abuela paterna, Delfina, nació en Corrientes y era hija de dos inmigrantes belgas.",
+          "en": "Her paternal grandmother, Delfina, was born in Corrientes to two Belgian immigrants."
+        }
+      ]
+    },
+    {
+      "key": "francisco",
+      "match": "Francisco Teodoro Zampa",
+      "action": "facts",
+      "child_key": "silvia",
+      "expected": {},
+      "set": {},
+      "sources": [],
+      "editor_note": "",
+      "search_variants": [],
+      "facts": [
+        {
+          "kind": "biography",
+          "sources": [
+            "WEB",
+            "M1"
+          ],
+          "es": "Su padre era un agricultor de Pagnacco y su madre, una costurera correntina de padres belgas.",
+          "en": "His father was a farmer from Pagnacco. His mother was a seamstress from Corrientes whose parents came from Belgium."
+        }
+      ]
+    },
+    {
+      "key": "delfina",
+      "match": "Delfina Van de Voorde",
+      "action": "update",
+      "child_key": "francisco",
+      "expected": {
+        "birth": "1890",
+        "death": "1950",
+        "birthplace": "Laguna Blanca, Chaco, Argentina"
+      },
+      "set": {
+        "birth": "1890-07-20",
+        "death": "1981-06-20",
+        "birthplace": {
+          "es": "Empedrado, Corrientes, Argentina",
+          "en": "Empedrado, Corrientes, Argentina",
+          "country": "AR"
+        }
+      },
+      "sources": [
+        "M1",
+        "DE",
+        "CE",
+        "M3"
+      ],
+      "editor_note": "Conservar el nombre y la bandera argentina. El día y mes de nacimiento proceden de la defunción, el lugar del matrimonio. No se localizó la partida natal. La muerte se inscribió el 22 de junio. El 20 es la fecha del fallecimiento.",
+      "search_variants": [
+        "Delfina Vandevoorde de Zampa"
+      ],
+      "facts": [
+        {
+          "kind": "biography",
+          "sources": [
+            "CE"
+          ],
+          "es": "A los cuatro años vivía en la zona rural de Empedrado con sus padres y su hermano Ireneo, los tres nacidos en Bélgica.",
+          "en": "At four, she lived in rural Empedrado with her parents and her brother Ireneo, all three born in Belgium."
+        },
+        {
+          "kind": "biography",
+          "sources": [
+            "M1",
+            "M2"
+          ],
+          "es": "Era costurera. Se casó con Santiago Zampa en Resistencia el 22 de febrero de 1908, a los 17 años.",
+          "en": "She was a seamstress. She married Santiago Zampa in Resistencia on February 22, 1908, at age 17."
+        },
+        {
+          "kind": "biography",
+          "sources": [
+            "M3"
+          ],
+          "es": "El acta de casamiento conserva su firma junto a las de Santiago y su padre, Pedro.",
+          "en": "Her marriage record preserves her signature alongside those of Santiago and her father, Pedro."
+        },
+        {
+          "kind": "biography",
+          "sources": [
+            "DE"
+          ],
+          "es": "Murió en el Sanatorio Centenario de Resistencia, un mes antes de cumplir 91 años.",
+          "en": "She died at Sanatorio Centenario in Resistencia, one month before her 91st birthday."
+        }
+      ]
+    },
+    {
+      "key": "pedro",
+      "match": "Pedro Vandervorde",
+      "action": "update",
+      "child_key": "delfina",
+      "expected": {
+        "name": "Pedro Vandervorde",
+        "birthplace": "Italy"
+      },
+      "set": {
+        "name": "Pedro Van de Voorde",
+        "birth": {
+          "year": 1855,
+          "approximate": true
+        },
+        "birthplace": {
+          "es": "Bélgica",
+          "en": "Belgium",
+          "country": "BE"
+        }
+      },
+      "sources": [
+        "CE",
+        "M1",
+        "EL",
+        "M3"
+      ],
+      "editor_note": "Año estimado por edad en el censo de 1895 y en el acta de Elena. Usar solo la bandera belga. La firma de 1908 apoya la grafía separada.",
+      "search_variants": [
+        "Pedro Vandervorde",
+        "Pedro Vandevoorde"
+      ],
+      "facts": [
+        {
+          "kind": "biography",
+          "sources": [
+            "CE"
+          ],
+          "es": "En 1895 trabajaba como agricultor en la zona rural de Empedrado, Corrientes.",
+          "en": "In 1895 he farmed in rural Empedrado, Corrientes."
+        },
+        {
+          "kind": "biography",
+          "sources": [
+            "M1",
+            "M2",
+            "M3"
+          ],
+          "es": "En 1908 dio su consentimiento para que su hija Delfina, de 17 años, se casara y firmó el acta con los novios.",
+          "en": "In 1908 he consented to the marriage of his 17-year-old daughter Delfina and signed the record with the couple."
+        },
+        {
+          "kind": "biography",
+          "sources": [
+            "EL"
+          ],
+          "es": "Al registrar a su hija Elena dejó por escrito los nombres de los cuatro abuelos de la niña.",
+          "en": "When he registered his daughter Elena’s birth, he gave the names of all four grandparents."
+        }
+      ]
+    },
+    {
+      "key": "matilde",
+      "match": "María Matilde Domenero",
+      "action": "update",
+      "child_key": "delfina",
+      "expected": {
+        "name": "María Matilde Domenero",
+        "birthplace": "Italy"
+      },
+      "set": {
+        "name": "María Matilde d’Haenens",
+        "birth": {
+          "year": 1857,
+          "approximate": true
+        },
+        "birthplace": {
+          "es": "Bélgica",
+          "en": "Belgium",
+          "country": "BE"
+        }
+      },
+      "sources": [
+        "CE",
+        "M1",
+        "EL",
+        "DE"
+      ],
+      "editor_note": "Año estimado por edad en el censo de 1895 y en el acta de Elena. Usar solo la bandera belga. Grafía de trabajo tomada del acta de Elena. La forma legal belga y el uso de mayúsculas siguen pendientes. No publicar Domenero como apellido alternativo acreditado.",
+      "search_variants": [
+        "María Matilde Domenero",
+        "María Matilde Dehaenns",
+        "María Matilde D’Haenens"
+      ],
+      "facts": [
+        {
+          "kind": "biography",
+          "sources": [
+            "CE",
+            "M1"
+          ],
+          "es": "Su hijo Ireneo nació en Bélgica y su hija Delfina en Empedrado, Corrientes.",
+          "en": "Her son Ireneo was born in Belgium and her daughter Delfina in Empedrado, Corrientes."
+        },
+        {
+          "kind": "biography",
+          "sources": [
+            "CE"
+          ],
+          "es": "En 1895 declaró cuatro hijos y trece años de matrimonio con Pedro.",
+          "en": "In the 1895 census she reported four children and thirteen years of marriage."
+        },
+        {
+          "kind": "inference",
+          "sources": [
+            "CE",
+            "IR",
+            "ID",
+            "DE",
+            "M1"
+          ],
+          "es": "Si la familia viajó junta, habría emigrado entre el nacimiento de Ireneo en Bélgica, hacia 1883, y el de Delfina en Corrientes, en 1890.",
+          "en": "If the family traveled together, they likely migrated between Ireneo’s birth in Belgium around 1883 and Delfina’s in Corrientes in 1890."
+        }
+      ]
+    },
+    {
+      "key": "juan",
+      "match": null,
+      "action": "add",
+      "child_key": "pedro",
+      "expected": {},
+      "set": {
+        "name": "Juan Bautista Van de Voorde",
+        "parent_role": "father"
+      },
+      "sources": [
+        "EL"
+      ],
+      "editor_note": "Nombre en castellano según el documento argentino. Sin fechas ni lugar de nacimiento documentados. Identificar por la relación, nunca solo por el nombre.",
+      "search_variants": [],
+      "facts": []
+    },
+    {
+      "key": "virginia",
+      "match": null,
+      "action": "add",
+      "child_key": "pedro",
+      "expected": {},
+      "set": {
+        "name": "Virginia",
+        "parent_role": "mother"
+      },
+      "sources": [
+        "EL"
+      ],
+      "editor_note": "Solo el nombre. Posible lectura del apellido «Van Hesel» o «Van Hezel», pendiente. Sin fechas ni lugar de nacimiento documentados. Identificar por la relación, nunca solo por el nombre.",
+      "search_variants": [],
+      "facts": []
+    },
+    {
+      "key": "bruno",
+      "match": null,
+      "action": "add",
+      "child_key": "matilde",
+      "expected": {},
+      "set": {
+        "name": "Bruno d’Haenens",
+        "parent_role": "father"
+      },
+      "sources": [
+        "EL"
+      ],
+      "editor_note": "Misma grafía provisional que para su hija. Sin fechas ni lugar de nacimiento documentados. Identificar por la relación, nunca solo por el nombre.",
+      "search_variants": [],
+      "facts": []
+    },
+    {
+      "key": "coleta",
+      "match": null,
+      "action": "add",
+      "child_key": "matilde",
+      "expected": {},
+      "set": {
+        "name": "Coleta",
+        "parent_role": "mother"
+      },
+      "sources": [
+        "EL"
+      ],
+      "editor_note": "Solo el nombre. La lectura «Bultine» no está confirmada. Sin fechas ni lugar de nacimiento documentados. Identificar por la relación, nunca solo por el nombre.",
+      "search_variants": [],
+      "facts": []
+    },
+    {
+      "key": "santiago",
+      "match": "Santiago Zampa",
+      "action": "facts",
+      "child_key": "francisco",
+      "expected": {},
+      "set": {},
+      "sources": [
+        "GI",
+        "GN",
+        "F67",
+        "M1",
+        "WEB"
+      ],
+      "editor_note": "Conservar 1873-08-01 y 1969-07-11. La fecha de muerte es la del árbol. El nombre italiano sirve para buscar registros. La crónica de 1967 le atribuye 93 años y el acta de 1908, 32. Del nacimiento se deducen 94 y 34 respectivamente.",
+      "search_variants": [
+        "Giacomo Zampa"
+      ],
+      "facts": [
+        {
+          "kind": "biography",
+          "sources": [
+            "GN",
+            "GI",
+            "M3"
+          ],
+          "es": "En Pagnacco fue registrado como Giacomo Zampa. En su acta de casamiento argentina firmó Santiago Zampa.",
+          "en": "He was recorded as Giacomo Zampa in Pagnacco. On his Argentine marriage record he signed Santiago Zampa."
+        },
+        {
+          "kind": "inference",
+          "sources": [
+            "GI",
+            "GP",
+            "NO"
+          ],
+          "es": "Todo indica que José era su mellizo. Ambos figuran con los mismos padres y nacieron en Pagnacco el 1 de agosto de 1873.",
+          "en": "José appears to have been his twin. Both records name the same parents and give the same birth date and place, August 1, 1873, in Pagnacco."
+        },
+        {
+          "kind": "biography",
+          "sources": [
+            "GI",
+            "NO"
+          ],
+          "es": "Tenía cuatro años cuando llegó a Resistencia en 1878 con sus padres y sus hermanos Catalina y José.",
+          "en": "He was four when he arrived in Resistencia in 1878 with his parents and siblings Catalina and José."
+        },
+        {
+          "kind": "biography",
+          "sources": [
+            "GI",
+            "GP",
+            "NO"
+          ],
+          "es": "Quince años después de emigrar, él y José aún figuraban en las listas de reclutamiento de Udine de 1893.",
+          "en": "Fifteen years after emigrating, he and José still appeared on the 1893 conscription lists in Udine."
+        },
+        {
+          "kind": "biography",
+          "sources": [
+            "M1"
+          ],
+          "es": "En 1908 trabajaba como agricultor y se casó con Delfina Van de Voorde en Resistencia.",
+          "en": "In 1908 he worked as a farmer and married Delfina Van de Voorde in Resistencia."
+        },
+        {
+          "kind": "biography",
+          "sources": [
+            "F67"
+          ],
+          "es": "En 1967 apenas recordaba el desembarco, pero sí cómo las primeras chozas de Resistencia dieron paso a casas y edificios.",
+          "en": "In 1967 he barely remembered landing, but vividly recalled houses and larger buildings replacing Resistencia’s first huts."
+        },
+        {
+          "kind": "biography",
+          "sources": [
+            "F67",
+            "GI"
+          ],
+          "es": "En su cumpleaños 94, en Colonia San Miguel, brindó por su salud y prometió asistir al 90.º aniversario de Resistencia.",
+          "en": "On his 94th birthday in Colonia San Miguel, he raised a glass to his own health and promised to attend Resistencia’s 90th anniversary."
+        }
+      ]
+    },
+    {
+      "key": "antonio",
+      "match": "Antonio Zampa",
+      "action": "facts",
+      "child_key": "santiago",
+      "expected": {},
+      "set": {},
+      "sources": [],
+      "editor_note": "Mantener el lugar con la precisión actual. Pagnacco es el lugar de nacimiento de sus hijos. La nota de 1969 no es prueba de su defunción.",
+      "search_variants": [],
+      "facts": [
+        {
+          "kind": "context",
+          "sources": [
+            "WEB",
+            "UD"
+          ],
+          "es": "Cuando nació en 1835, la zona de Udine pertenecía al Reino Lombardo-Véneto, bajo dominio austríaco.",
+          "en": "When he was born in 1835, the Udine area was part of the Austrian-ruled Kingdom of Lombardy–Venetia."
+        },
+        {
+          "kind": "biography",
+          "sources": [
+            "NO"
+          ],
+          "es": "Llegó a Resistencia en 1878 con Dominga Franzolini y sus tres hijos, Catalina, Santiago y José.",
+          "en": "He arrived in Resistencia in 1878 with Dominga Franzolini and their three children, Catalina, Santiago and José."
+        }
+      ]
+    },
+    {
+      "key": "domenica",
+      "match": "Doménica Franzolini",
+      "action": "facts",
+      "child_key": "santiago",
+      "expected": {},
+      "set": {},
+      "sources": [],
+      "editor_note": "",
+      "search_variants": [
+        "Domenica Franzolini",
+        "Dominga Franzolini"
+      ],
+      "facts": [
+        {
+          "kind": "context",
+          "sources": [
+            "WEB",
+            "UD"
+          ],
+          "es": "Nació en 1837, casi treinta años antes de que Udine se incorporara al Reino de Italia en 1866.",
+          "en": "She was born in 1837, nearly thirty years before Udine joined the Kingdom of Italy in 1866."
+        },
+        {
+          "kind": "biography",
+          "sources": [
+            "GI",
+            "GP",
+            "NO",
+            "M1"
+          ],
+          "es": "En los registros de sus hijos en Italia figura como Domenica y en los documentos argentinos como Dominga.",
+          "en": "Her children’s Italian records call her Domenica. Argentine records call her Dominga."
+        },
+        {
+          "kind": "biography",
+          "sources": [
+            "WEB",
+            "DO"
+          ],
+          "es": "Su madre, Anna, y su esposo, Antonio, compartían el apellido Zampa.",
+          "en": "Her mother, Anna, and her husband, Antonio, shared the surname Zampa."
+        }
+      ]
+    },
+    {
+      "key": "anna",
+      "match": "Anna Zampa",
+      "action": "facts",
+      "child_key": "domenica",
+      "expected": {},
+      "set": {},
+      "sources": [],
+      "editor_note": "Conservar su vínculo con Doménico Franzolini. Mantener separada de la Anna Zampa que aparece en la ficha militar de Luigi Bravo.",
+      "search_variants": [],
+      "facts": [
+        {
+          "kind": "context",
+          "sources": [
+            "AN",
+            "UD",
+            "UN"
+          ],
+          "es": "Nació en Pagnacco en octubre de 1806, el mismo año en que el Friul pasó al Reino de Italia de Napoleón.",
+          "en": "She was born in Pagnacco in October 1806, the year Friuli became part of Napoleon’s Kingdom of Italy."
+        },
+        {
+          "kind": "context",
+          "sources": [
+            "AN",
+            "ZA"
+          ],
+          "es": "En su municipio, Pagnacco, el apellido Zampa ya aparece en una referencia a un testamento de 1468.",
+          "en": "In her home municipality of Pagnacco, a reference to a 1468 will already records the surname Zampa."
+        }
+      ]
+    },
+    {
+      "key": "domenico",
+      "match": "Doménico Franzolini",
+      "action": "facts",
+      "child_key": "domenica",
+      "expected": {},
+      "set": {},
+      "sources": [],
+      "editor_note": "Conservar el año estimado de 1804. El índice de defunción lo identifica por su esposa y sus padres.",
+      "search_variants": [
+        "Domenico Franzolini"
+      ],
+      "facts": [
+        {
+          "kind": "context",
+          "sources": [
+            "WEB",
+            "DO",
+            "UN",
+            "UD"
+          ],
+          "es": "En el transcurso de su vida, su Friul natal pasó del dominio austríaco al napoleónico, volvió a Austria y se incorporó a Italia.",
+          "en": "During his lifetime, his part of Friuli passed from Austrian to Napoleonic rule, returned to Austria and became part of Italy."
+        },
+        {
+          "kind": "context",
+          "sources": [
+            "WEB",
+            "ZA"
+          ],
+          "es": "Su pueblo natal, Zampis, se llama Çampis en friulano. Allí es especialmente frecuente el apellido de su esposa, Zampa.",
+          "en": "His birthplace, Zampis, is called Çampis in Friulian. His wife’s surname, Zampa, is particularly common there."
+        }
+      ]
+    },
+    {
+      "key": "bernardino",
+      "match": "Bernardino Zampa",
+      "action": "facts",
+      "child_key": "anna",
+      "expected": {},
+      "set": {},
+      "sources": [
+        "AN",
+        "MA"
+      ],
+      "editor_note": "No cambiar el nombre ni crear otro padre. El índice de Anna dice Bernardo y el de Marianna dice Bernardino. Verificar los originales antes de unificar las dos familias.",
+      "search_variants": [
+        "Bernardo Zampa"
+      ],
+      "facts": [
+        {
+          "kind": "biography",
+          "sources": [
+            "AN"
+          ],
+          "es": "En el índice del nacimiento de su hija Anna, en 1806, su nombre figura como Bernardo.",
+          "en": "The index of his daughter Anna’s 1806 birth lists his name as Bernardo."
+        }
+      ]
+    },
+    {
+      "key": "bon",
+      "match": "Doménica Bon",
+      "action": "facts",
+      "child_key": "anna",
+      "expected": {},
+      "set": {},
+      "sources": [],
+      "editor_note": "",
+      "search_variants": [
+        "Domenica Bon"
+      ],
+      "facts": [
+        {
+          "kind": "context",
+          "sources": [
+            "WEB",
+            "UN",
+            "UD"
+          ],
+          "es": "Hacia 1790, cuando se estima que nació, su pueblo de Plaino todavía pertenecía a la República de Venecia.",
+          "en": "Around 1790, her estimated year of birth, Plaino was still part of the Republic of Venice."
+        }
+      ]
+    },
+    {
+      "key": "rosa",
+      "match": "Rosa Fabris",
+      "action": "keep",
+      "child_key": "domenico",
+      "expected": {},
+      "set": {},
+      "sources": [
+        "DO"
+      ],
+      "editor_note": "El índice de defunción de su hijo confirma su nombre. No precisar más su lugar de nacimiento.",
+      "search_variants": [],
+      "facts": []
+    },
+    {
+      "key": "gfr",
+      "match": "Giuseppe Franzolini",
+      "action": "keep",
+      "child_key": "domenico",
+      "expected": {},
+      "set": {},
+      "sources": [
+        "DO"
+      ],
+      "editor_note": "El índice de defunción de su hijo confirma su nombre.",
+      "search_variants": [],
+      "facts": []
+    },
+    {
+      "key": "cecilia",
+      "match": "Cecilia Josefina Bravo",
+      "action": "facts",
+      "child_key": "silvia",
+      "expected": {},
+      "set": {},
+      "sources": [],
+      "editor_note": "",
+      "search_variants": [],
+      "facts": [
+        {
+          "kind": "inference",
+          "sources": [
+            "WEB",
+            "NO",
+            "CH"
+          ],
+          "es": "Sus abuelos paternos, Luis Bravo y María Chilese, aparecen de chicos en la misma nómina de colonos de 1878.",
+          "en": "Her paternal grandparents, Luis Bravo and María Chilese, appear as children on the same 1878 settlers’ roster."
+        }
+      ]
+    },
+    {
+      "key": "jose",
+      "match": "José Bravo",
+      "action": "facts",
+      "child_key": "cecilia",
+      "expected": {},
+      "set": {},
+      "sources": [],
+      "editor_note": "",
+      "search_variants": [],
+      "facts": [
+        {
+          "kind": "biography",
+          "sources": [
+            "WEB",
+            "LB",
+            "CH"
+          ],
+          "es": "Nació en El Palmar, Chaco. Sus padres, Luis Bravo y María Chilese, habían nacido en Italia.",
+          "en": "He was born in El Palmar, Chaco. Both of his parents, Luis Bravo and María Chilese, were born in Italy."
+        }
+      ]
+    },
+    {
+      "key": "luis",
+      "match": "Luis Bravo",
+      "action": "facts",
+      "child_key": "jose",
+      "expected": {},
+      "set": {},
+      "sources": [
+        "LB",
+        "LU",
+        "TB",
+        "UA"
+      ],
+      "editor_note": "Conservar Fontanabona como dato del árbol. El registro militar corrobora Pagnacco. Mantener por ahora a Anna Peressutti, consignada en su defunción, y la duda en notas internas.",
+      "search_variants": [
+        "Luigi Bravo"
+      ],
+      "facts": [
+        {
+          "kind": "context",
+          "sources": [
+            "WEB",
+            "LU",
+            "UD"
+          ],
+          "es": "Nació en 1862 en Pagnacco, bajo dominio austríaco. Tenía cuatro años cuando la región se incorporó a Italia.",
+          "en": "He was born in Austrian-ruled Pagnacco in 1862. He was four when the region became part of Italy."
+        },
+        {
+          "kind": "biography",
+          "sources": [
+            "NO",
+            "LU"
+          ],
+          "es": "Tenía 15 años cuando llegó a Resistencia. En la nómina de 1878 figura junto a sus hermanos Florencio y Lola.",
+          "en": "He was 15 when he arrived in Resistencia. The 1878 roster lists him alongside his siblings Florencio and Lola."
+        },
+        {
+          "kind": "inference",
+          "sources": [
+            "NO",
+            "CH",
+            "LB"
+          ],
+          "es": "Él y su futura esposa, María Chilese, figuran con sus respectivas familias en la misma lista de inmigrantes de 1878.",
+          "en": "He and his future wife, María Chilese, appear with their respective families on the same 1878 immigrant roster."
+        }
+      ]
+    },
+    {
+      "key": "sbravo",
+      "match": "Santiago Bravo",
+      "action": "facts",
+      "child_key": "luis",
+      "expected": {},
+      "set": {},
+      "sources": [],
+      "editor_note": "",
+      "search_variants": [
+        "Giacomo Bravo"
+      ],
+      "facts": [
+        {
+          "kind": "biography",
+          "sources": [
+            "NO",
+            "LB",
+            "LU"
+          ],
+          "es": "En la nómina de 1878 figura con Anita y tres hijos, Luis, Florencio y Lola.",
+          "en": "The 1878 roster lists him with Anita and three children, Luis, Florencio and Lola."
+        }
+      ]
+    },
+    {
+      "key": "peressutti",
+      "match": "Anna Peressutti",
+      "action": "facts",
+      "child_key": "luis",
+      "expected": {},
+      "set": {},
+      "sources": [
+        "LB",
+        "LU"
+      ],
+      "editor_note": "Conflicto de filiación pendiente. No presentar «Anita» como prueba independiente del apellido.",
+      "search_variants": [
+        "Ana Peresutti"
+      ],
+      "facts": [
+        {
+          "kind": "biography",
+          "sources": [
+            "LB"
+          ],
+          "es": "El acta de defunción de Luis Bravo, de 1924, la nombra como su madre.",
+          "en": "Luis Bravo’s 1924 death record names her as his mother."
+        }
+      ]
+    },
+    {
+      "key": "maria",
+      "match": "María Chilese Peruzzi",
+      "action": "facts",
+      "child_key": "jose",
+      "expected": {},
+      "set": {},
+      "sources": [],
+      "editor_note": "Conservar Chilese. Chilisi es una grafía de la nómina. No inferir Castelgomberto como lugar de nacimiento de María por ser el de su madre.",
+      "search_variants": [],
+      "facts": [
+        {
+          "kind": "inference",
+          "sources": [
+            "NO",
+            "CH"
+          ],
+          "es": "En la nómina de 1878, su familia aparece como Chilisi. María figura con sus hermanos Catalina, Ángel, Moisés y Antonio.",
+          "en": "The 1878 roster spells her family name Chilisi. María appears with her siblings Catalina, Ángel, Moisés and Antonio."
+        },
+        {
+          "kind": "biography",
+          "sources": [
+            "CH",
+            "LB",
+            "WEB"
+          ],
+          "es": "Se casó con Luis Bravo y lo sobrevivió por más de treinta años.",
+          "en": "She married Luis Bravo and outlived him by more than thirty years."
+        }
+      ]
+    },
+    {
+      "key": "chilese",
+      "match": "Giuseppe Chilese",
+      "action": "facts",
+      "child_key": "maria",
+      "expected": {},
+      "set": {},
+      "sources": [],
+      "editor_note": "",
+      "search_variants": [
+        "José Chilese",
+        "José Chilisi"
+      ],
+      "facts": [
+        {
+          "kind": "inference",
+          "sources": [
+            "NO",
+            "CH"
+          ],
+          "es": "La nómina de 1878 lo identifica como José Chilisi y registra a Mónica y sus cinco hijos.",
+          "en": "The 1878 roster lists him as José Chilisi, alongside Mónica and their five children."
+        }
+      ]
+    },
+    {
+      "key": "monica",
+      "match": "Mónica Peruzzi",
+      "action": "facts",
+      "child_key": "maria",
+      "expected": {},
+      "set": {},
+      "sources": [],
+      "editor_note": "",
+      "search_variants": [],
+      "facts": [
+        {
+          "kind": "context",
+          "sources": [
+            "WEB",
+            "VI"
+          ],
+          "es": "En 1836, cuando nació, Castelgomberto pertenecía al Reino Lombardo-Véneto, gobernado por Austria.",
+          "en": "In 1836, when she was born, Castelgomberto was part of the Austrian-ruled Kingdom of Lombardy–Venetia."
+        },
+        {
+          "kind": "inference",
+          "sources": [
+            "NO",
+            "CH"
+          ],
+          "es": "Aparece en la lista de 1878 junto a José y sus hijos Catalina, María, Ángel, Moisés y Antonio.",
+          "en": "She appears on the 1878 roster with José and their children Catalina, María, Ángel, Moisés and Antonio."
+        },
+        {
+          "kind": "context",
+          "sources": [
+            "WEB",
+            "PE"
+          ],
+          "es": "En Castelgomberto, su pueblo natal, los Peruzzi aparecen ya en el censo de 1452. Diez personas compartían la misma casa.",
+          "en": "In her hometown of Castelgomberto, the Peruzzi surname dates back to the 15th century. The 1452 census records a Peruzzi household of ten."
+        }
+      ]
+    },
+    {
+      "key": "pietro",
+      "match": "Pietro Peruzzi",
+      "action": "facts",
+      "child_key": "monica",
+      "expected": {},
+      "set": {},
+      "sources": [],
+      "editor_note": "",
+      "search_variants": [],
+      "facts": [
+        {
+          "kind": "context",
+          "sources": [
+            "WEB",
+            "VI"
+          ],
+          "es": "Nació en Castelgomberto en 1811, cuando el Véneto formaba parte del Reino de Italia de Napoleón.",
+          "en": "He was born in Castelgomberto in 1811, when Veneto was part of Napoleon’s Kingdom of Italy."
+        },
+        {
+          "kind": "context",
+          "sources": [
+            "WEB",
+            "PE"
+          ],
+          "es": "En 1444, un Peruzzi de su pueblo, Giampietro, representó a Castelgomberto ante el obispo de Vicenza por una cuestión de diezmos.",
+          "en": "In 1444 Giampietro Peruzzi, from the same town, represented Castelgomberto before the bishop of Vicenza on a matter of tithes."
+        }
+      ]
+    },
+    {
+      "key": "antonia",
+      "match": "Antonia Franceschi",
+      "action": "facts",
+      "child_key": "monica",
+      "expected": {},
+      "set": {},
+      "sources": [],
+      "editor_note": "",
+      "search_variants": [],
+      "facts": [
+        {
+          "kind": "context",
+          "sources": [
+            "WEB",
+            "VI"
+          ],
+          "es": "Nació en 1816, un año después de que Austria creara el Reino Lombardo-Véneto, que incluía a Castelgomberto.",
+          "en": "She was born in 1816, a year after Austria established the Kingdom of Lombardy–Venetia, which included Castelgomberto."
+        }
+      ]
+    },
+    {
+      "key": "francesco",
+      "match": "Francesco Peruzzi",
+      "action": "facts",
+      "child_key": "pietro",
+      "expected": {},
+      "set": {},
+      "sources": [],
+      "editor_note": "Ambas notas son sobre homónimos de la localidad de su hijo. Si la interfaz no permite distinguir contexto de biografía, omitirlas. Conservar solo Italia para su nacimiento.",
+      "search_variants": [],
+      "facts": [
+        {
+          "kind": "context",
+          "sources": [
+            "WEB",
+            "PE"
+          ],
+          "es": "En 1609, un homónimo suyo fue uno de seis hombres detenidos en dos posadas por no embargar los bienes de un deudor en Castelgomberto.",
+          "en": "In 1609, a namesake was one of six men detained in two inns for failing to seize a debtor’s property in Castelgomberto."
+        },
+        {
+          "kind": "context",
+          "sources": [
+            "WEB",
+            "PE"
+          ],
+          "es": "Durante la peste de 1630, Castelgomberto nombró a un homónimo suyo, Francesco Peruzzi, entre sus tres responsables de sanidad.",
+          "en": "During the 1630 plague, one of Castelgomberto’s three health officials was also named Francesco Peruzzi."
+        }
+      ]
+    },
+    {
+      "key": "angela",
+      "match": "Ángela Fin",
+      "action": "keep",
+      "child_key": "pietro",
+      "expected": {},
+      "set": {},
+      "sources": [],
+      "editor_note": "",
+      "search_variants": [],
+      "facts": []
+    },
+    {
+      "key": "julia",
+      "match": "Julia Codutti",
+      "action": "facts",
+      "child_key": "cecilia",
+      "expected": {},
+      "set": {},
+      "sources": [],
+      "editor_note": "El fact solo usa fechas del árbol. Verificar la coincidencia de día y mes antes de publicar si las fechas aún son provisionales.",
+      "search_variants": [],
+      "facts": [
+        {
+          "kind": "biography",
+          "sources": [
+            "WEB"
+          ],
+          "es": "Nació en Colonia Benítez el 12 de septiembre de 1899 y, según el árbol, murió el día de su cumpleaños número 74.",
+          "en": "She was born in Colonia Benítez on September 12, 1899. According to the tree, she died on her 74th birthday."
+        }
+      ]
+    },
+    {
+      "key": "luigi",
+      "match": "Luigi Codutti",
+      "action": "facts",
+      "child_key": "julia",
+      "expected": {},
+      "set": {},
+      "sources": [],
+      "editor_note": "No enlazar con otro Luigi Codutti de la misma época sin confirmar padres o cónyuge.",
+      "search_variants": [],
+      "facts": [
+        {
+          "kind": "context",
+          "sources": [
+            "WEB",
+            "UD"
+          ],
+          "es": "Nació en Moruzzo hacia 1858, cuando el pueblo aún estaba bajo dominio austríaco.",
+          "en": "He was born in Moruzzo around 1858, while the village was still under Austrian rule."
+        },
+        {
+          "kind": "context",
+          "sources": [
+            "WEB",
+            "CO"
+          ],
+          "es": "En 2023 se presentó en su pueblo natal un libro sobre la historia de los Codutti en el Friul, escrito por Stefano N. Codutti.",
+          "en": "In 2023 his hometown hosted the launch of Stefano N. Codutti’s book about the history of the Codutti family in Friuli."
+        }
+      ]
+    },
+    {
+      "key": "pegoraro",
+      "match": "Cecilia Pegoraro Degnani",
+      "action": "facts",
+      "child_key": "julia",
+      "expected": {},
+      "set": {},
+      "sources": [],
+      "editor_note": "",
+      "search_variants": [],
+      "facts": [
+        {
+          "kind": "context",
+          "sources": [
+            "WEB",
+            "UD"
+          ],
+          "es": "Nació en Fagagna en 1873, siete años después de que la zona de Udine se incorporara al Reino de Italia.",
+          "en": "She was born in Fagagna in 1873, seven years after the Udine area joined the Kingdom of Italy."
+        }
+      ]
+    },
+    {
+      "key": "lpeg",
+      "match": "Luigi Pegoraro",
+      "action": "keep",
+      "child_key": "pegoraro",
+      "expected": {},
+      "set": {},
+      "sources": [],
+      "editor_note": "",
+      "search_variants": [],
+      "facts": []
+    },
+    {
+      "key": "deldo",
+      "match": "Rosa Del Do",
+      "action": "keep",
+      "child_key": "pegoraro",
+      "expected": {},
+      "set": {},
+      "sources": [],
+      "editor_note": "",
+      "search_variants": [],
+      "facts": []
+    }
+  ],
+  "editorial_holds": [
+    {
+      "subject": "Luis Bravo",
+      "note": "La defunción argentina dice Ana Peresutti y la lista italiana, Anna Zampa. Mantener a Anna Peressutti como figura en el árbol, con aviso interno. Buscar el bautismo del 12 de abril de 1862 en la parroquia correspondiente a Fontanabona o en el duplicado diocesano. Tobia Bravo es una pista, no un hermano confirmado.",
+      "sources": [
+        "LB",
+        "LU",
+        "TB",
+        "UA"
+      ]
+    },
+    {
+      "subject": "Santiago Zampa",
+      "note": "No atribuirle la foto contigua a la crónica de 1967, un idioma habitual, asistencia efectiva en 1968 ni el título de último sobreviviente. El artículo de 1969 nombra a Antonio y la edad tampoco encaja. La lista militar no demuestra servicio, regreso a Italia ni evasión.",
+      "sources": [
+        "F67",
+        "F69",
+        "GI",
+        "GP"
+      ]
+    },
+    {
+      "subject": "Matrimonio de Pedro y María Matilde",
+      "note": "Hacia 1882 es una estimación a partir de trece años de casados en 1895. No se documentó el lugar ni el día. La localidad de nacimiento de Ireneo parece decir Drongen, pero no asignarla a sus padres. No consta un barco ni una fecha de viaje.",
+      "sources": [
+        "CE",
+        "IR",
+        "ID"
+      ]
+    },
+    {
+      "subject": "Hermanos fuera de la línea directa",
+      "note": "Mencionar a Giuseppe/José y Catalina como hermanos de Santiago, y a Ireneo y Elena como hermanos de Delfina. No sumarlos como antepasados. No completar fechas para Elena por aproximación.",
+      "sources": [
+        "NO",
+        "GI",
+        "GP",
+        "CE",
+        "IR",
+        "EL"
+      ]
+    },
+    {
+      "subject": "Zampa y Franzolini",
+      "note": "No convertir a Pietro Zampa, citado en 1468, en ancestro comprobado. Tampoco inferir parentesco entre Antonio y su suegra Anna por compartir apellido. No conectar a Bernardino con otros hijos a partir de un índice sin examinar las partidas.",
+      "sources": [
+        "ZA",
+        "AN",
+        "MA",
+        "DO"
+      ]
+    },
+    {
+      "subject": "Peruzzi y Codutti",
+      "note": "La referencia del siglo XV y las historias de 1609 y 1630 describen a vecinos de Castelgomberto. No se probó que fueran antepasados, ni que los dos Francesco históricos fueran la misma persona. No añadir siglos al linaje Codutti por el libro de Moruzzo.",
+      "sources": [
+        "PE",
+        "CO"
+      ]
+    },
+    {
+      "subject": "Llegada a Resistencia",
+      "note": "La nómina transcrita está encabezada con el 27 de enero de 1878. La conmemoración del 2 de febrero es otro dato. Mostrar solo 1878 en los relatos de llegada. No afirmar que viajaron en un mismo barco, que se conocieron en viaje o que fundaron la provincia.",
+      "sources": [
+        "NO",
+        "F67"
+      ]
+    },
+    {
+      "subject": "Julia Codutti y las fechas heredadas",
+      "note": "La coincidencia de cumpleaños y muerte de Julia se calcula con los datos existentes. Si las fechas son tentativas, omitir el texto hasta confirmar. Los datos del árbol que se conservan no fueron todos verificados de nuevo con actas.",
+      "sources": [
+        "WEB"
+      ]
+    }
+  ],
+  "checks": [
+    "Comprobar Delfina en ambas versiones. Debe mostrar 1890–1981, los días 20 de julio y 20 de junio al desplegar las fechas y Empedrado en el lugar natal. No debe quedar otra Delfina en Laguna Blanca.",
+    "El padre y la madre de Delfina deben conservar sus vínculos y tener bandera belga. Sus cuatro abuelos deben quedar en las parejas de progenitores correctas. No dar banderas a los cuatro por inferencia.",
+    "Partiendo de los 94 antepasados que mostraba la página, si se agregan las cuatro fichas y nada más cambia, el total será 98. Recalcular a partir de los datos. No fijar el número en el código.",
+    "Verificar el filtro materno y los textos en ES y EN. No mezclar Santiago Bravo con Santiago Zampa, ni Anna Peressutti con Anna Zampa. Una segunda aplicación no debe duplicar fichas, fuentes ni facts."
+  ],
+  "sources": {
+    "WEB": {
+      "title": "Árbol de Fabrizio Vassallo. Base para nombres, vínculos y fechas que se conservan",
+      "url": "https://vassalloef.com/family/"
+    },
+    "WEBES": {
+      "title": "Árbol en español",
+      "url": "https://vassalloef.com/es/family/"
+    },
+    "M1": {
+      "title": "Registro Civil de Resistencia, 22 de febrero de 1908. Matrimonio Zampa–Van de Voorde, datos de los contrayentes, padres y consentimiento",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3QHV-P3J3-X9ZF-F"
+    },
+    "M2": {
+      "title": "Matrimonio, segunda página. Continuación del consentimiento y ceremonia",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3QHV-P3J3-X9ZP-B"
+    },
+    "M3": {
+      "title": "Matrimonio, tercera página. Firmas de Santiago, Delfina y Pedro, antes del acta 8",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3QHV-P3J3-X9Z3-N"
+    },
+    "CE": {
+      "title": "Segundo Censo Nacional, 1895. Empedrado, primera sección rural, renglones 6–10",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:S3HY-66TJ-P"
+    },
+    "DE": {
+      "title": "Defunción de Delfina Vandevoorde de Zampa, Resistencia, junio de 1981. Diferenciar fecha de muerte e inscripción",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3QHV-J3DX-93SP"
+    },
+    "EL": {
+      "title": "Nacimiento de Elena, hermana de Delfina. Pedro declara la filiación de ambos padres y los nombres de los cuatro abuelos",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3QHV-J36C-39WD-8"
+    },
+    "IR": {
+      "title": "Matrimonio de Ireneo Van de Voorde, Makallé, 15 de mayo de 1943",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3QHV-23XQ-S2DS"
+    },
+    "ID": {
+      "title": "Defunción de Ireneo Van de Voorde, 1958",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3QHV-V3XQ-SBY2"
+    },
+    "GI": {
+      "title": "Archivio di Stato di Udine, Friuli in prin. Giacomo Zampa, lista de 1893, volumen 228, n.º 614",
+      "url": "https://friulinprin.cultura.gov.it/act/144883"
+    },
+    "GP": {
+      "title": "Misma serie. Giuseppe Zampa, n.º 688",
+      "url": "https://friulinprin.cultura.gov.it/act/144946"
+    },
+    "GN": {
+      "title": "Índice de nacimientos de Udine, Giacomo Zampa, 1873",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:CJPW-7KN2"
+    },
+    "NO": {
+      "title": "Nómina publicada del primer contingente de agricultores italianos de 1878. Buscar ZAMPA, BRAVO y CHILISI",
+      "url": "https://www.famiglietrentine.org/la-llegada-de-los-inmigrantes-italianos-al-chaco-argentina/"
+    },
+    "F67": {
+      "title": "Friuli nel Mondo, noviembre de 1967, p. 7, «Un pioniere di Resistencia», columna izquierda",
+      "url": "https://www.friulinelmondo.com/wp-content/uploads/assets/files/anni_60/168-11-1967.pdf#page=7"
+    },
+    "F69": {
+      "title": "Friuli nel Mondo, julio de 1969, p. 9, «L’ultimo pioniere di Resistencia». Identidad discutida",
+      "url": "https://www.friulinelmondo.com/wp-content/uploads/assets/files/anni_60/185-07-1969.pdf#page=9"
+    },
+    "AN": {
+      "title": "Índice del registro civil de Udine. Nacimiento de Anna Zampa, 1806",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:QGRV-VY7C"
+    },
+    "MA": {
+      "title": "Índice de Udine. Marianna Zampa, hija de Bernardino Zampa y Domenica Bon. Comparación de nombres",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:QGRV-Z7YH"
+    },
+    "DO": {
+      "title": "Índice del registro civil de Udine. Defunción de Domenico Franzolini, 1888",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:QGRV-78GL"
+    },
+    "ZA": {
+      "title": "La Patrie dal Friûl, noviembre de 2016, p. 3, entrada ZAMPA. Referencia al testamento de 1468",
+      "url": "https://arlef.it/app/uploads/stampa-friulana/patrie.novembar-2016_cerce.pdf#page=3"
+    },
+    "LU": {
+      "title": "Friuli in prin. Luigi Bravo, Pagnacco, 12 de abril de 1862, lista de 1882, n.º 248",
+      "url": "https://friulinprin.cultura.gov.it/act/135478"
+    },
+    "LB": {
+      "title": "Registro Civil del Chaco. Defunción de Luis Bravo, septiembre de 1924",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3QHV-N3ZL-H9JH-G"
+    },
+    "TB": {
+      "title": "Friuli in prin. Tobia Bravo, 1869. Pista para cotejo, sin vínculo probado con Luis",
+      "url": "https://friulinprin.cultura.gov.it/person/207178"
+    },
+    "CH": {
+      "title": "Registro Civil del Chaco. Defunción de María Chilese, 1955. Esposo y padres",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3QHV-V36C-Q9GK-L"
+    },
+    "UD": {
+      "title": "Archivio di Stato di Udine, inventario de la anagrafe de Udine. Cronología de 1806 a 1866",
+      "url": "https://archiviodistatoudine.cultura.gov.it/fileadmin/risorse/img_patrimonio/inventari/comune_udine_anagrafe_inventario.pdf#page=1"
+    },
+    "UN": {
+      "title": "Archivio di Stato di Udine, archivo municipal napoleónico, cronología inicial",
+      "url": "https://archiviodistatoudine.cultura.gov.it/fileadmin/risorse/img_patrimonio/inventari/comune_udine_pn_inventario.pdf#page=6"
+    },
+    "UA": {
+      "title": "Archivio di Stato di Udine. Registros parroquiales austríacos y duplicados diocesanos",
+      "url": "https://archiviodistatoudine.cultura.gov.it/home/friuli-in-prin/ricerca-dei-documenti-anagrafici"
+    },
+    "VI": {
+      "title": "Archivio di Stato di Vicenza. Fondos napoleónicos y austríacos de Vicenza",
+      "url": "https://archiviodistatovicenza.cultura.gov.it/patrimonio/archivi/"
+    },
+    "PE": {
+      "title": "Silvano Fornasa, «L’uomo, la terra e l’anima», Castelgomberto, 1999, pp. 111–369. Buscar «de Peruciis», «350 ducati» y «deputati alla sanità»",
+      "url": "https://www.academia.edu/36777974/L_uomo_la_terra_e_l_anima_Storia_di_famiglie_vita_economica_e_dimensione_religiosa_a_Castelgomberto_in_et%C3%A0_Moderna_in_Castelgomberto_Storia_di_una_comunit%C3%A0_rurale_dal_Medioevo_all_Ottocento_a_cura_di_Silvano_Fornasa_e_Sergio_Zamperetti_Vicenza_1999_pp_111_369"
+    },
+    "CO": {
+      "title": "Moruzzo, 17 de febrero de 2023. Presentación del libro de Stefano N. Codutti, I Codutti, antica famiglia del Friuli",
+      "url": "https://www.vivimoruzzo.it/it/attivita-culturali-iniziative-varie-e-altro/archivio-eventi/dettaglio-news/article/presentazione-del-volume-i-codutti/"
+    }
+  }
+}
+
+
+INVESTIGACIÓN COMPLEMENTARIA — belgian-branch-research-2026-12-15.md
+# De Hansbeke a Empedrado
+
+**Rama de Delfina Van de Voorde · 15 de diciembre de 2026**
+
+6 fichas para actualizar · 9 altas propuestas · 3 filiaciones a revisar · 27 textos breves bilingües en el JSON. Los enlaces de FamilySearch abren el folio completo y pueden requerir iniciar sesión.
+
+## La historia detrás de las actas
+
+**Dos firmas a ambos lados del Atlántico**
+En la página de 1882 se distinguen las firmas de Petrus, Mathilde y J. B. Van de Voorde. En 1908 Pedro vuelve a firmar, esta vez como padre de la novia. Son un lindo par de imágenes para mostrar juntas, sin hacer una pericia de identidad por caligrafía. [F82](https://www.familysearch.org/ark:/61903/3:1:33SQ-GB2S-J3) [M3](https://www.familysearch.org/ark:/61903/3:1:3QHV-P3J3-X9Z3-N)
+
+**Del telar al tren**
+Henricus y Francies eran tejedores. Marie y Marie Thérèse eran hilanderas. Los hijos de ambas familias se casaron en 1852. La crisis del tejido manual está documentada en el pueblo. El estudio que cita actas municipales sitúa los 50 telares en funcionamiento ya en 1844 y una reseña local da la misma cifra para 1846. Evitar deducir que una persona concreta recibió asistencia. [M17](https://www.familysearch.org/ark:/61903/3:1:S7WF-9QX1-M9) [J23](https://www.familysearch.org/ark:/61903/3:1:S7WF-9X6P-P9) [M21](https://www.familysearch.org/ark:/61903/3:1:S7WX-9789-M9) [V22](https://www.familysearch.org/ark:/61903/3:1:S7WF-9X61-G9) [M52](https://www.familysearch.org/ark:/61903/3:1:SQWX-YYF3-9) [TEX](https://www.landvannevele.com/upload/1/paginas/het%20klooster%20van%20hansbeke.pdf#page=7) [LOC](https://mijnplatteland.com/meetjesland/hansbeke/nl/wandeling.php)
+
+**Un alcalde con dirección conocida**
+Charles de Seille aparece como alcalde en las partidas de Virginie y Joannes. Una historia local lo sitúa entre 1819 y 1831 en el castillo de Sel, Voordestraat 7, Hansbeke. Era la residencia del funcionario, no la de la familia. [V22](https://www.familysearch.org/ark:/61903/3:1:S7WF-9X61-G9) [J23](https://www.familysearch.org/ark:/61903/3:1:S7WF-9X6P-P9) [LOC](https://mijnplatteland.com/meetjesland/hansbeke/nl/wandeling.php)
+
+**Antes de que existiera Bélgica**
+En el matrimonio de Francies se lee una fecha en el calendario francés para su madre. En 1822 y 1823, al nacer Virginie y Joannes, Hansbeke formaba parte del Reino Unido de los Países Bajos. En 1852 se casaron en la Bélgica independiente. [M21](https://www.familysearch.org/ark:/61903/3:1:S7WX-9789-M9) [CAL](https://www.senat.fr/connaitre-le-senat/lhistoire-du-senat/dossiers-dhistoire/le-senat-conservateur/tableau-de-concordance-entre-les-calendriers-republicain-et-gregorien.html) [V22](https://www.familysearch.org/ark:/61903/3:1:S7WF-9X61-G9) [J23](https://www.familysearch.org/ark:/61903/3:1:S7WF-9X6P-P9) [M52](https://www.familysearch.org/ark:/61903/3:1:SQWX-YYF3-9) [HIS](https://www.belgium.be/sites/default/files/downloads/280410_monarchie_EN.pdf#page=12)
+
+**La pista argentina**
+La campaña de Darío Beccar ofreció pasajes en Flandes Oriental. El primer embarque subsidiado desde Amberes fue en septiembre de 1888. Priorizar 1888 y 1889 al buscar listas. No hay prueba individual de subsidio, barco, puerto o fecha de llegada. [MIG](https://pdfs.semanticscholar.org/1633/14b4da5ec948344128792eb6e2ad88eb01b8.pdf#page=8) [CE](https://www.familysearch.org/ark:/61903/3:1:S3HY-66TJ-P) [A84](https://www.familysearch.org/ark:/61903/3:1:33S7-9P6M-9FP) [M1](https://www.familysearch.org/ark:/61903/3:1:3QHV-P3J3-X9ZF-F) [DE](https://www.familysearch.org/ark:/61903/3:1:3QHV-J3DX-93SP)
+
+**Qué queda por verificar**
+Buscar el nacimiento de Maria Mathildis en enero de 1857, con Nevele como pista a contrastar. Para Bruno, comprobar Halluin, departamento del Norte de Francia, el 1 de diciembre de 1871. El nombre está partido entre dos líneas. No asignar estos lugares como ciertos. Revisar las bajas del registro de población de Drongen y las defunciones locales para encontrar el destino de Alphonsus. [M82](https://www.familysearch.org/ark:/61903/3:1:33S7-8B2S-ZC) [A84](https://www.familysearch.org/ark:/61903/3:1:33S7-9P6M-9FP)
+
+## Cambios por persona
+
+Aplicar una sola vez junto con el complemento JSON. Las grafías de búsqueda y las notas de edición son internas.
+
+- Aplicar después de Silvia_Zampa.json. Reutilizar las claves de las seis fichas comunes. Si aún no se aplicó ese archivo, localizar por parentesco y variantes. Nunca duplicar personas. El vínculo delfina corresponde a Delfina Van de Voorde, esposa de Santiago Zampa.
+- Las nuevas fuentes belgas sustituyen el carácter provisional de D’haenens y las lecturas Van Hesel y Bultine. Reemplazar la estimación de Pedro por su fecha exacta y la de María Matilde por enero de 1857. Si la interfaz requiere día, mostrar solo el año y conservar el mes en una nota.
+- Conservar los facts argentinos anteriores, salvo los reemplazados aquí. En Pedro fusionar el dato de agricultor con el del ferrocarril. En Matilde reemplazar el intervalo migratorio 1883–1890 por enero de 1884 a julio de 1890 bajo la condición indicada.
+- Las fechas con día usan el calendario civil local. Los lugares de nacimiento usan la geografía actual. Conservar vacíos los campos sin respaldo. Las fichas review se reservan para cotejo y no se publican automáticamente. Los hechos contextuales describen el entorno.
+
+### Fichas existentes o incluidas en la entrega anterior
+
+| Persona | Vínculo | Nacimiento | Lugar natal | Muerte | Fuentes |
+|---|---|---|---|---|---|
+| Pedro Van de Voorde | Padre de Delfina Van de Voorde | 05/03/1855 | Hansbeke, Flandes Oriental, Bélgica | — | [P55](https://www.familysearch.org/ark:/61903/3:1:S7WF-96Y5-J9) [M82](https://www.familysearch.org/ark:/61903/3:1:33S7-8B2S-ZC) [F82](https://www.familysearch.org/ark:/61903/3:1:33SQ-GB2S-J3) [R83](https://www.familysearch.org/ark:/61903/3:1:33S7-9P6M-9K6) [A84](https://www.familysearch.org/ark:/61903/3:1:33S7-9P6M-9FP) [CE](https://www.familysearch.org/ark:/61903/3:1:S3HY-66TJ-P) [EL](https://www.familysearch.org/ark:/61903/3:1:3QHV-J36C-39WD-8) [M1](https://www.familysearch.org/ark:/61903/3:1:3QHV-P3J3-X9ZF-F) [M3](https://www.familysearch.org/ark:/61903/3:1:3QHV-P3J3-X9Z3-N) |
+| María Matilde D’haenens | Madre de Delfina Van de Voorde | enero de 1857 | — | — | [M82](https://www.familysearch.org/ark:/61903/3:1:33S7-8B2S-ZC) [F82](https://www.familysearch.org/ark:/61903/3:1:33SQ-GB2S-J3) [IND](https://www.familiekundedeinze.be/wp-content/uploads/2024/01/Huwelijken-fusie-Nevele-1796-1910.pdf) [R83](https://www.familysearch.org/ark:/61903/3:1:33S7-9P6M-9K6) [A84](https://www.familysearch.org/ark:/61903/3:1:33S7-9P6M-9FP) [EL](https://www.familysearch.org/ark:/61903/3:1:3QHV-J36C-39WD-8) [CE](https://www.familysearch.org/ark:/61903/3:1:S3HY-66TJ-P) [M1](https://www.familysearch.org/ark:/61903/3:1:3QHV-P3J3-X9ZF-F) |
+| Joannes Baptiste Van de Voorde | Padre de Pedro Van de Voorde | 20/07/1823 | Hansbeke, Flandes Oriental, Bélgica | — | [J23](https://www.familysearch.org/ark:/61903/3:1:S7WF-9X6P-P9) [M52](https://www.familysearch.org/ark:/61903/3:1:SQWX-YYF3-9) [P55](https://www.familysearch.org/ark:/61903/3:1:S7WF-96Y5-J9) [M82](https://www.familysearch.org/ark:/61903/3:1:33S7-8B2S-ZC) [IND](https://www.familiekundedeinze.be/wp-content/uploads/2024/01/Huwelijken-fusie-Nevele-1796-1910.pdf) |
+| Virginie Van Nevel | Madre de Pedro Van de Voorde | 29/07/1822 | Hansbeke, Flandes Oriental, Bélgica | — | [V22](https://www.familysearch.org/ark:/61903/3:1:S7WF-9X61-G9) [M52](https://www.familysearch.org/ark:/61903/3:1:SQWX-YYF3-9) [M82](https://www.familysearch.org/ark:/61903/3:1:33S7-8B2S-ZC) [P55](https://www.familysearch.org/ark:/61903/3:1:S7WF-96Y5-J9) [EL](https://www.familysearch.org/ark:/61903/3:1:3QHV-J36C-39WD-8) |
+| Bruno D’haenens | Padre de María Matilde D’haenens | — | — | 01/12/1871 | [M82](https://www.familysearch.org/ark:/61903/3:1:33S7-8B2S-ZC) [EL](https://www.familysearch.org/ark:/61903/3:1:3QHV-J36C-39WD-8) |
+| Coleta Bultinck | Madre de María Matilde D’haenens | — | — | — | [M82](https://www.familysearch.org/ark:/61903/3:1:33S7-8B2S-ZC) [EL](https://www.familysearch.org/ark:/61903/3:1:3QHV-J36C-39WD-8) |
+
+### Antepasados adicionales
+
+| Persona | Vínculo | Nacimiento | Lugar natal | Muerte | Fuentes |
+|---|---|---|---|---|---|
+| Henricus Van de Voorde | Padre de Joannes Baptiste Van de Voorde | 17/11/1793 | Hansbeke, Flandes Oriental, Bélgica | — | [M17](https://www.familysearch.org/ark:/61903/3:1:S7WF-9QX1-M9) [J23](https://www.familysearch.org/ark:/61903/3:1:S7WF-9X6P-P9) [M52](https://www.familysearch.org/ark:/61903/3:1:SQWX-YYF3-9) |
+| Marie De Weert | Madre de Joannes Baptiste Van de Voorde | 05/08/1791 | Ursel, Flandes Oriental, Bélgica | — | [M17](https://www.familysearch.org/ark:/61903/3:1:S7WF-9QX1-M9) [J23](https://www.familysearch.org/ark:/61903/3:1:S7WF-9X6P-P9) [M52](https://www.familysearch.org/ark:/61903/3:1:SQWX-YYF3-9) [IND](https://www.familiekundedeinze.be/wp-content/uploads/2024/01/Huwelijken-fusie-Nevele-1796-1910.pdf) |
+| Francies Van Nevel | Padre de Virginie Van Nevel | c. 1777 | Nevele, Flandes Oriental, Bélgica | 19/09/1823 | [M21](https://www.familysearch.org/ark:/61903/3:1:S7WX-9789-M9) [V22](https://www.familysearch.org/ark:/61903/3:1:S7WF-9X61-G9) [M52](https://www.familysearch.org/ark:/61903/3:1:SQWX-YYF3-9) [IND](https://www.familiekundedeinze.be/wp-content/uploads/2024/01/Huwelijken-fusie-Nevele-1796-1910.pdf) |
+| Marie Thérèse Gyssels | Madre de Virginie Van Nevel | c. 1786 | Hansbeke, Flandes Oriental, Bélgica | — | [M21](https://www.familysearch.org/ark:/61903/3:1:S7WX-9789-M9) [V22](https://www.familysearch.org/ark:/61903/3:1:S7WF-9X61-G9) [M52](https://www.familysearch.org/ark:/61903/3:1:SQWX-YYF3-9) [IND](https://www.familiekundedeinze.be/wp-content/uploads/2024/01/Huwelijken-fusie-Nevele-1796-1910.pdf) |
+| Benedictus Dominicus Van de Voorde | Padre de Henricus Van de Voorde | — | — | — | [M17](https://www.familysearch.org/ark:/61903/3:1:S7WF-9QX1-M9) [COL](https://dobbel-beker.be/GensdataWEBPubliek/indexpubliek000615.htm) |
+| Theresia Teirlinck | Madre de Henricus Van de Voorde | — | — | — | [M17](https://www.familysearch.org/ark:/61903/3:1:S7WF-9QX1-M9) [COL](https://dobbel-beker.be/GensdataWEBPubliek/indexpubliek000615.htm) |
+| Joannes De Weert | Padre de Marie De Weert | — | — | — | [M17](https://www.familysearch.org/ark:/61903/3:1:S7WF-9QX1-M9) |
+| Joanna Catharina Plets | Madre de Marie De Weert | — | — | — | [M17](https://www.familysearch.org/ark:/61903/3:1:S7WF-9QX1-M9) |
+| Herman Van Nevel | Padre de Francies Van Nevel | — | — | — | [M21](https://www.familysearch.org/ark:/61903/3:1:S7WX-9789-M9) |
+
+### En revisión, fuera de la carga automática
+
+| Persona | Vínculo | Nacimiento | Lugar natal | Muerte | Fuentes |
+|---|---|---|---|---|---|
+| Marie Anne | Madre de Francies Van Nevel | — | — | — | [M21](https://www.familysearch.org/ark:/61903/3:1:S7WX-9789-M9) |
+| Pieter Gyssels | Padre de Marie Thérèse Gyssels | — | — | — | [M21](https://www.familysearch.org/ark:/61903/3:1:S7WX-9789-M9) |
+| Marie Magdalena | Madre de Marie Thérèse Gyssels | — | — | — | [M21](https://www.familysearch.org/ark:/61903/3:1:S7WX-9789-M9) |
+
+## Textos para las fichas y notas de edición
+
+### Pedro Van de Voorde
+
+- **Biografía** · En Bélgica figura como Petrus Van de Voorde. Nació en Hansbeke el 5 de marzo de 1855. [P55](https://www.familysearch.org/ark:/61903/3:1:S7WF-96Y5-J9) [M82](https://www.familysearch.org/ark:/61903/3:1:33S7-8B2S-ZC)
+- **Biografía** · Se casó con Maria Mathildis D’haenens en Hansbeke el 27 de abril de 1882. Entonces vivía en Gante. [M82](https://www.familysearch.org/ark:/61903/3:1:33S7-8B2S-ZC) [F82](https://www.familysearch.org/ark:/61903/3:1:33SQ-GB2S-J3) [IND](https://www.familiekundedeinze.be/wp-content/uploads/2024/01/Huwelijken-fusie-Nevele-1796-1910.pdf)
+- **Biografía** · En Bélgica era guardabarreras del ferrocarril. En 1895 ya trabajaba como agricultor en Empedrado, Corrientes. [M82](https://www.familysearch.org/ark:/61903/3:1:33S7-8B2S-ZC) [A84](https://www.familysearch.org/ark:/61903/3:1:33S7-9P6M-9FP) [CE](https://www.familysearch.org/ark:/61903/3:1:S3HY-66TJ-P)
+- **Biografía** · Se conserva su firma en dos casamientos, el suyo en Hansbeke en 1882 y el de su hija Delfina en Resistencia en 1908. [F82](https://www.familysearch.org/ark:/61903/3:1:33SQ-GB2S-J3) [M3](https://www.familysearch.org/ark:/61903/3:1:3QHV-P3J3-X9Z3-N)
+
+*Edición* · El acta fue redactada el 6 y dice que nació el 5. Mantener el nombre de uso argentino y consignar el original en la ficha. [P55](https://www.familysearch.org/ark:/61903/3:1:S7WF-96Y5-J9) [M82](https://www.familysearch.org/ark:/61903/3:1:33S7-8B2S-ZC)
+
+### María Matilde D’haenens
+
+- **Biografía** · En el acta de 1882 figura como Maria Mathildis D’haenens y firmó como Mathilde. [M82](https://www.familysearch.org/ark:/61903/3:1:33S7-8B2S-ZC) [F82](https://www.familysearch.org/ark:/61903/3:1:33SQ-GB2S-J3)
+- **Biografía** · Confeccionaba ropa de mujer en Bélgica. Su hija Delfina también se declaró costurera al casarse en Resistencia. [M82](https://www.familysearch.org/ark:/61903/3:1:33S7-8B2S-ZC) [A84](https://www.familysearch.org/ark:/61903/3:1:33S7-9P6M-9FP) [M1](https://www.familysearch.org/ark:/61903/3:1:3QHV-P3J3-X9ZF-F)
+- **Inferencia** · Si los padres viajaron juntos, emigraron después del nacimiento de Alphonsus en Drongen en enero de 1884 y antes del de Delfina en Corrientes en julio de 1890. [A84](https://www.familysearch.org/ark:/61903/3:1:33S7-9P6M-9FP) [M1](https://www.familysearch.org/ark:/61903/3:1:3QHV-P3J3-X9ZF-F) [DE](https://www.familysearch.org/ark:/61903/3:1:3QHV-J3DX-93SP)
+
+*Edición* · El acta de matrimonio da enero de 1857. Lectura probable del día 30. Verificar el municipio y el día en la partida natal antes de completarlos. El apellido está confirmado. La mención de Hansbeke como residencia no demuestra que naciera allí. [M82](https://www.familysearch.org/ark:/61903/3:1:33S7-8B2S-ZC) [F82](https://www.familysearch.org/ark:/61903/3:1:33SQ-GB2S-J3)
+
+### Joannes Baptiste Van de Voorde
+
+- **Contexto** · Él y Virginie nacieron en el Reino Unido de los Países Bajos, antes de la revolución belga de 1830. [J23](https://www.familysearch.org/ark:/61903/3:1:S7WF-9X6P-P9) [V22](https://www.familysearch.org/ark:/61903/3:1:S7WF-9X61-G9) [HIS](https://www.belgium.be/sites/default/files/downloads/280410_monarchie_EN.pdf#page=12)
+- **Biografía** · Se casó con Virginie Van Nevel el 12 de mayo de 1852 en Hansbeke. [M52](https://www.familysearch.org/ark:/61903/3:1:SQWX-YYF3-9) [IND](https://www.familiekundedeinze.be/wp-content/uploads/2024/01/Huwelijken-fusie-Nevele-1796-1910.pdf)
+- **Inferencia** · En 1882 él y Virginie eran posaderos. Al año siguiente, un tabernero de su mismo nombre, edad y pueblo fue testigo del nacimiento de René. [M82](https://www.familysearch.org/ark:/61903/3:1:33S7-8B2S-ZC) [R83](https://www.familysearch.org/ark:/61903/3:1:33S7-9P6M-9K6)
+
+*Edición* · El original de nacimiento consigna 20 de julio. El matrimonio de 1852 parece indicar 21. Dar prioridad al original y guardar la discrepancia. [J23](https://www.familysearch.org/ark:/61903/3:1:S7WF-9X6P-P9) [M52](https://www.familysearch.org/ark:/61903/3:1:SQWX-YYF3-9)
+
+### Virginie Van Nevel
+
+- **Biografía** · Su padre, Francies, murió cuando ella tenía poco más de un año. [V22](https://www.familysearch.org/ark:/61903/3:1:S7WF-9X61-G9) [M52](https://www.familysearch.org/ark:/61903/3:1:SQWX-YYF3-9)
+- **Biografía** · En 1852 trabajaba como costurera. En 1882 ella y su marido figuraban como posaderos en Hansbeke. [M52](https://www.familysearch.org/ark:/61903/3:1:SQWX-YYF3-9) [M82](https://www.familysearch.org/ark:/61903/3:1:33S7-8B2S-ZC)
+
+*Edición* · Virginia en la partida natal y Virginie al casarse. Descartar Van Hesel o Van Hezel como grafías para mostrar. [V22](https://www.familysearch.org/ark:/61903/3:1:S7WF-9X61-G9) [M52](https://www.familysearch.org/ark:/61903/3:1:SQWX-YYF3-9)
+
+### Bruno D’haenens
+
+- **Biografía** · Al casarse María Matilde en 1882, se presentó un extracto de la defunción de su padre, ocurrida en 1871. [M82](https://www.familysearch.org/ark:/61903/3:1:33S7-8B2S-ZC)
+
+*Edición* · La fecha procede del casamiento de su hija, que cita el extracto de defunción. Confirmar la lectura del lugar, posiblemente Halluin, antes de asignar país o municipio de defunción. [M82](https://www.familysearch.org/ark:/61903/3:1:33S7-8B2S-ZC) [EL](https://www.familysearch.org/ark:/61903/3:1:3QHV-J36C-39WD-8)
+
+### Coleta Bultinck
+
+- **Biografía** · En 1882 vivía en Hansbeke y estuvo presente en la boda de su hija María Matilde. [M82](https://www.familysearch.org/ark:/61903/3:1:33S7-8B2S-ZC)
+
+*Edición* · Lectura del apellido en el matrimonio belga. Conservar también Bultynck para búsquedas. Omitir la edad como fecha de nacimiento. [M82](https://www.familysearch.org/ark:/61903/3:1:33S7-8B2S-ZC) [EL](https://www.familysearch.org/ark:/61903/3:1:3QHV-J36C-39WD-8)
+
+### Henricus Van de Voorde
+
+- **Biografía** · Era tejedor. Se casó con Marie De Weert en Hansbeke el 16 de enero de 1817. [M17](https://www.familysearch.org/ark:/61903/3:1:S7WF-9QX1-M9) [J23](https://www.familysearch.org/ark:/61903/3:1:S7WF-9X6P-P9)
+- **Biografía** · En 1823 declaró que no sabía escribir. En 1855 su hijo ya firmaba el acta de nacimiento de Petrus. [J23](https://www.familysearch.org/ark:/61903/3:1:S7WF-9X6P-P9) [P55](https://www.familysearch.org/ark:/61903/3:1:S7WF-96Y5-J9)
+
+*Edición* · Fecha leída en su matrimonio. Cotejar con el bautismo. El nombre también aparece como Hendrik. [M17](https://www.familysearch.org/ark:/61903/3:1:S7WF-9QX1-M9) [J23](https://www.familysearch.org/ark:/61903/3:1:S7WF-9X6P-P9)
+
+### Marie De Weert
+
+- **Biografía** · Nació en Ursel y trabajaba como hilandera en Hansbeke cuando se casó en 1817. [M17](https://www.familysearch.org/ark:/61903/3:1:S7WF-9QX1-M9)
+- **Contexto** · Vivió bajo el gobierno francés, el Reino Unido de los Países Bajos y la Bélgica independiente. [M17](https://www.familysearch.org/ark:/61903/3:1:S7WF-9QX1-M9) [M52](https://www.familysearch.org/ark:/61903/3:1:SQWX-YYF3-9) [HIS](https://www.belgium.be/sites/default/files/downloads/280410_monarchie_EN.pdf#page=12)
+
+*Edición* · Nacimiento según su matrimonio. Conservar las variantes De Weerdt y De Weerd. [M17](https://www.familysearch.org/ark:/61903/3:1:S7WF-9QX1-M9) [J23](https://www.familysearch.org/ark:/61903/3:1:S7WF-9X6P-P9)
+
+### Francies Van Nevel
+
+- **Biografía** · Era viudo de Marie Anne Claeys cuando se casó con Marie Thérèse Gyssels el 3 de septiembre de 1821. [M21](https://www.familysearch.org/ark:/61903/3:1:S7WX-9789-M9) [IND](https://www.familiekundedeinze.be/wp-content/uploads/2024/01/Huwelijken-fusie-Nevele-1796-1910.pdf)
+- **Biografía** · Era tejedor. Su firma se conserva en la partida de nacimiento de su hija Virginia de 1822. [V22](https://www.familysearch.org/ark:/61903/3:1:S7WF-9X61-G9)
+
+*Edición* · Año aproximado por edad al casarse y al declarar a su hija. Fallecimiento según el matrimonio de Virginie. Revisar en la defunción. [M21](https://www.familysearch.org/ark:/61903/3:1:S7WX-9789-M9) [V22](https://www.familysearch.org/ark:/61903/3:1:S7WF-9X61-G9)
+
+### Marie Thérèse Gyssels
+
+- **Biografía** · Figuraba como hilandera en 1821 y seguía figurando con ese oficio en la boda de su hija en 1852. [M21](https://www.familysearch.org/ark:/61903/3:1:S7WX-9789-M9) [M52](https://www.familysearch.org/ark:/61903/3:1:SQWX-YYF3-9)
+- **Contexto** · A mediados de la década de 1840 solo funcionaban 50 de los 200 telares de Hansbeke. El municipio repartió lino a las hilanderas. [TEX](https://www.landvannevele.com/upload/1/paginas/het%20klooster%20van%20hansbeke.pdf#page=7) [LOC](https://mijnplatteland.com/meetjesland/hansbeke/nl/wandeling.php)
+
+*Edición* · Año calculado a partir de su edad declarada en 1821. En otros documentos figura como Theresia. [M21](https://www.familysearch.org/ark:/61903/3:1:S7WX-9789-M9) [V22](https://www.familysearch.org/ark:/61903/3:1:S7WF-9X61-G9)
+
+### Benedictus Dominicus Van de Voorde
+
+- **Biografía** · El matrimonio de Henricus en 1817 lo identifica como su padre y menciona que había muerto en Hansbeke. [M17](https://www.familysearch.org/ark:/61903/3:1:S7WF-9QX1-M9)
+
+*Edición* · Ya había fallecido cuando se casó Henricus. La fecha parece ser el 2 de agosto de 1815 en Hansbeke. Confirmar en el registro de defunciones antes de cargarla. [M17](https://www.familysearch.org/ark:/61903/3:1:S7WF-9QX1-M9) [COL](https://dobbel-beker.be/GensdataWEBPubliek/indexpubliek000615.htm)
+
+### Theresia Teirlinck
+
+- **Biografía** · Era hilandera y asistió en 1817 al casamiento de su hijo Henricus con otra hilandera, Marie De Weert. [M17](https://www.familysearch.org/ark:/61903/3:1:S7WF-9QX1-M9)
+
+*Edición* · La grafía del apellido también aparece en la genealogía de dos posibles hermanas de Henricus. No crear esas fichas sin cotejar las partidas. [M17](https://www.familysearch.org/ark:/61903/3:1:S7WF-9QX1-M9) [COL](https://dobbel-beker.be/GensdataWEBPubliek/indexpubliek000615.htm)
+
+### Joannes De Weert
+
+- **Biografía** · Según el acta matrimonial de su hija Marie, murió en Ursel en 1805. [M17](https://www.familysearch.org/ark:/61903/3:1:S7WF-9QX1-M9)
+
+*Edición* · El matrimonio de su hija menciona su muerte en Ursel en mayo de 1805. Verificar el día en el original de defunción. [M17](https://www.familysearch.org/ark:/61903/3:1:S7WF-9QX1-M9)
+
+### Joanna Catharina Plets
+
+- **Biografía** · Era hilandera en Aalter, escrito Aeltre en el registro. Asistió al casamiento de Marie en 1817. [M17](https://www.familysearch.org/ark:/61903/3:1:S7WF-9QX1-M9)
+
+*Edición* · La grafía Plets se lee en el acta de 1817. Buscar también Plet(s) y Pl[e]ts en Ursel y Aalter. [M17](https://www.familysearch.org/ark:/61903/3:1:S7WF-9QX1-M9)
+
+### Herman Van Nevel
+
+*Edición* · El matrimonio de Francies dice que su padre murió en Nevele. Verificar la fecha en el registro local. [M21](https://www.familysearch.org/ark:/61903/3:1:S7WX-9789-M9)
+
+### Marie Anne
+
+- **Biografía** · El casamiento de su hijo fecha su muerte en Nevele en nivoso del año V de la República Francesa. [M21](https://www.familysearch.org/ark:/61903/3:1:S7WX-9789-M9) [CAL](https://www.senat.fr/connaitre-le-senat/lhistoire-du-senat/dossiers-dhistoire/le-senat-conservateur/tableau-de-concordance-entre-les-calendriers-republicain-et-gregorien.html) [HIS](https://www.belgium.be/sites/default/files/downloads/280410_monarchie_EN.pdf#page=12)
+
+*Edición* · Apellido en revisión. No completar con el de su esposo ni confundir con Marie Anne Claeys, primera esposa de Francies. [M21](https://www.familysearch.org/ark:/61903/3:1:S7WX-9789-M9)
+
+### Pieter Gyssels
+
+*Edición* · La lectura de Pieter es probable. Confirmar el nombre en el bautismo de Marie Thérèse antes de publicar. [M21](https://www.familysearch.org/ark:/61903/3:1:S7WX-9789-M9)
+
+### Marie Magdalena
+
+*Edición* · No completar el apellido hasta verificarlo en el bautismo o en el matrimonio de la pareja. [M21](https://www.familysearch.org/ark:/61903/3:1:S7WX-9789-M9)
+
+## Hermanos de Delfina fuera de la línea directa
+
+**René Vandevoorde** · Nació en Drongen el 4 de febrero de 1883 a las 22 y lo inscribieron al día siguiente. Muy probablemente es el Ireneo argentino por edad, padres y lugar natal, consignado como «Trongen» en Makallé. Guardar como hipótesis de identidad y evitar duplicarlo. [R83](https://www.familysearch.org/ark:/61903/3:1:33S7-9P6M-9K6) [CE](https://www.familysearch.org/ark:/61903/3:1:S3HY-66TJ-P) [IR](https://www.familysearch.org/ark:/61903/3:1:3QHV-23XQ-S2DS) [ID](https://www.familysearch.org/ark:/61903/3:1:3QHV-V3XQ-SBY2)
+
+**Alphonsus Vandevoorde** · Hijo de Petrus y Maria Mathildis, primer nacimiento anotado en Drongen en 1884. El día parece ser el 3 de enero, a las cinco de la mañana. No figura con ellos en el censo argentino de 1895. Se ignora si viajó. [A84](https://www.familysearch.org/ark:/61903/3:1:33S7-9P6M-9FP) [CE](https://www.familysearch.org/ark:/61903/3:1:S3HY-66TJ-P)
+
+## Fuentes y guía de lectura
+
+- [CE · Segundo Censo Nacional, 1895. Empedrado, primera sección rural, renglones 6–10](https://www.familysearch.org/ark:/61903/3:1:S3HY-66TJ-P)
+- [EL · Nacimiento de Elena, hermana de Delfina. Pedro declara la filiación de ambos padres y los nombres de los cuatro abuelos](https://www.familysearch.org/ark:/61903/3:1:3QHV-J36C-39WD-8)
+- [M1 · Registro Civil de Resistencia, 22 de febrero de 1908. Matrimonio Zampa–Van de Voorde, datos de los contrayentes, padres y consentimiento](https://www.familysearch.org/ark:/61903/3:1:3QHV-P3J3-X9ZF-F)
+- [M3 · Matrimonio, tercera página. Firmas de Santiago, Delfina y Pedro, antes del acta 8](https://www.familysearch.org/ark:/61903/3:1:3QHV-P3J3-X9Z3-N)
+- [DE · Defunción de Delfina Vandevoorde de Zampa, Resistencia, junio de 1981. Diferenciar fecha de muerte e inscripción](https://www.familysearch.org/ark:/61903/3:1:3QHV-J3DX-93SP)
+- [IR · Matrimonio de Ireneo Van de Voorde, Makallé, 15 de mayo de 1943](https://www.familysearch.org/ark:/61903/3:1:3QHV-23XQ-S2DS)
+- [ID · Defunción de Ireneo Van de Voorde, 1958](https://www.familysearch.org/ark:/61903/3:1:3QHV-V3XQ-SBY2)
+- [P55 · Hansbeke · Nacimiento de Petrus, 1855, n.º 10, arriba a la izquierda](https://www.familysearch.org/ark:/61903/3:1:S7WF-96Y5-J9)
+- [M82 · Hansbeke · Matrimonio de Petrus y Maria Mathildis, 27 de abril de 1882, n.º 4, abajo a la derecha](https://www.familysearch.org/ark:/61903/3:1:33S7-8B2S-ZC)
+- [F82 · Hansbeke · Continuación del matrimonio de 1882 y firmas, página izquierda](https://www.familysearch.org/ark:/61903/3:1:33SQ-GB2S-J3)
+- [R83 · Drongen · Nacimiento de René, 1883, n.º 10](https://www.familysearch.org/ark:/61903/3:1:33S7-9P6M-9K6)
+- [A84 · Drongen · Nacimiento de Alphonsus, enero de 1884, n.º 1](https://www.familysearch.org/ark:/61903/3:1:33S7-9P6M-9FP)
+- [J23 · Hansbeke · Nacimiento de Jan Baptiste, 1823, n.º 64, arriba a la izquierda](https://www.familysearch.org/ark:/61903/3:1:S7WF-9X6P-P9)
+- [V22 · Hansbeke · Nacimiento de Virginia, 1822, n.º 49, arriba a la derecha](https://www.familysearch.org/ark:/61903/3:1:S7WF-9X61-G9)
+- [M52 · Hansbeke · Matrimonio Van de Voorde y Van Nevel, 12 de mayo de 1852, n.º 6, página izquierda](https://www.familysearch.org/ark:/61903/3:1:SQWX-YYF3-9)
+- [M17 · Hansbeke · Matrimonio Vandevoorde y De Weert, 16 de enero de 1817, página izquierda](https://www.familysearch.org/ark:/61903/3:1:S7WF-9QX1-M9)
+- [M21 · Hansbeke · Matrimonio Van Nevel y Gyssels, 3 de septiembre de 1821, página derecha](https://www.familysearch.org/ark:/61903/3:1:S7WX-9789-M9)
+- [IND · Familiekunde Deinze · Índice de matrimonios de Nevele y sus localidades, 1796–1910. Buscar por los dos cónyuges](https://www.familiekundedeinze.be/wp-content/uploads/2024/01/Huwelijken-fusie-Nevele-1796-1910.pdf)
+- [TEX · Het Land van Nevele · Crisis textil, asistencia y actas del consejo municipal de 1844](https://www.landvannevele.com/upload/1/paginas/het%20klooster%20van%20hansbeke.pdf#page=7)
+- [LOC · Recorrido por Hansbeke · Telares, casa del alcalde Charles de Seille y edificios históricos](https://mijnplatteland.com/meetjesland/hansbeke/nl/wandeling.php)
+- [HIS · Bélgica · The Belgian Monarchy, ocupación francesa, Países Bajos y revolución de 1830](https://www.belgium.be/sites/default/files/downloads/280410_monarchie_EN.pdf#page=12)
+- [CAL · Senado francés · Correspondencia entre los calendarios republicano y gregoriano](https://www.senat.fr/connaitre-le-senat/lhistoire-du-senat/dossiers-dhistoire/le-senat-conservateur/tableau-de-concordance-entre-les-calendriers-republicain-et-gregorien.html)
+- [MIG · Alejandro Fernández · Estudio sobre emigración subvencionada. Apartado sobre la oficina de Bruselas, pp. 162–163](https://pdfs.semanticscholar.org/1633/14b4da5ec948344128792eb6e2ad88eb01b8.pdf#page=8)
+- [COL · Dobbel-Beker · Genealogía secundaria de Monica y Sophia, hijas de Benedictus Dominicus y Theresia Teirlinck. Pista para cotejar en la parroquia](https://dobbel-beker.be/GensdataWEBPubliek/indexpubliek000615.htm)
+- [RAIL · Inventario del patrimonio flamenco · Estación de Hansbeke y línea Gante–Brujas](https://inventaris.onroerenderfgoed.be/erfgoedobjecten/35215)
+
+
+INVESTIGACIÓN COMPLEMENTARIA — belgian-branch-research-2026-12-15.json
+{
+  "scope": "Complemento de la rama belga de Delfina Van de Voorde",
+  "snapshot_date": "2026-12-15",
+  "languages": [
+    "es",
+    "en"
+  ],
+  "rules": [
+    "Aplicar después de Silvia_Zampa.json. Reutilizar las claves de las seis fichas comunes. Si aún no se aplicó ese archivo, localizar por parentesco y variantes. Nunca duplicar personas. El vínculo delfina corresponde a Delfina Van de Voorde, esposa de Santiago Zampa.",
+    "Las nuevas fuentes belgas sustituyen el carácter provisional de D’haenens y las lecturas Van Hesel y Bultine. Reemplazar la estimación de Pedro por su fecha exacta y la de María Matilde por enero de 1857. Si la interfaz requiere día, mostrar solo el año y conservar el mes en una nota.",
+    "Conservar los facts argentinos anteriores, salvo los reemplazados aquí. En Pedro fusionar el dato de agricultor con el del ferrocarril. En Matilde reemplazar el intervalo migratorio 1883–1890 por enero de 1884 a julio de 1890 bajo la condición indicada.",
+    "Las fechas con día usan el calendario civil local. Los lugares de nacimiento usan la geografía actual. Conservar vacíos los campos sin respaldo. Las fichas review se reservan para cotejo y no se publican automáticamente. Los hechos contextuales describen el entorno."
+  ],
+  "people": [
+    {
+      "key": "pedro",
+      "match": "Pedro Van de Voorde",
+      "action": "update",
+      "child_key": "delfina",
+      "expected": {
+        "name": "Pedro Van de Voorde",
+        "birth": {
+          "year": 1855,
+          "approximate": true
+        },
+        "birthplace": {
+          "es": "Bélgica",
+          "en": "Belgium",
+          "country": "BE"
+        }
+      },
+      "set": {
+        "name": "Pedro Van de Voorde",
+        "parent_role": "father",
+        "birth": "1855-03-05",
+        "birthplace": {
+          "es": "Hansbeke, Flandes Oriental, Bélgica",
+          "en": "Hansbeke, East Flanders, Belgium",
+          "country": "BE"
+        }
+      },
+      "sources": [
+        "P55",
+        "M82",
+        "F82",
+        "R83",
+        "A84",
+        "CE",
+        "EL",
+        "M1",
+        "M3"
+      ],
+      "editor_note": "El acta fue redactada el 6 y dice que nació el 5. Mantener el nombre de uso argentino y consignar el original en la ficha.",
+      "search_variants": [
+        "Petrus Van de Voorde",
+        "Petrus Vandevoorde",
+        "Pedro Vandervorde"
+      ],
+      "facts": [
+        {
+          "kind": "biography",
+          "sources": [
+            "P55",
+            "M82"
+          ],
+          "es": "En Bélgica figura como Petrus Van de Voorde. Nació en Hansbeke el 5 de marzo de 1855.",
+          "en": "In Belgium he was recorded as Petrus Van de Voorde. He was born in Hansbeke on March 5, 1855."
+        },
+        {
+          "kind": "biography",
+          "sources": [
+            "M82",
+            "F82",
+            "IND"
+          ],
+          "es": "Se casó con Maria Mathildis D’haenens en Hansbeke el 27 de abril de 1882. Entonces vivía en Gante.",
+          "en": "He married Maria Mathildis D’haenens in Hansbeke on April 27, 1882. He was then living in Ghent."
+        },
+        {
+          "kind": "biography",
+          "sources": [
+            "M82",
+            "A84",
+            "CE"
+          ],
+          "es": "En Bélgica era guardabarreras del ferrocarril. En 1895 ya trabajaba como agricultor en Empedrado, Corrientes.",
+          "en": "He was a railway crossing keeper in Belgium. By 1895 he was farming in Empedrado, Corrientes."
+        },
+        {
+          "kind": "biography",
+          "sources": [
+            "F82",
+            "M3"
+          ],
+          "es": "Se conserva su firma en dos casamientos, el suyo en Hansbeke en 1882 y el de su hija Delfina en Resistencia en 1908.",
+          "en": "His signature survives on two marriage records, his own in Hansbeke in 1882 and his daughter Delfina’s in Resistencia in 1908."
+        }
+      ]
+    },
+    {
+      "key": "matilde",
+      "match": "María Matilde d’Haenens",
+      "action": "update",
+      "child_key": "delfina",
+      "expected": {
+        "name": "María Matilde d’Haenens",
+        "birth": {
+          "year": 1857,
+          "approximate": true
+        },
+        "birthplace": {
+          "es": "Bélgica",
+          "en": "Belgium",
+          "country": "BE"
+        }
+      },
+      "set": {
+        "name": "María Matilde D’haenens",
+        "parent_role": "mother",
+        "birth": {
+          "year": 1857,
+          "month": 1
+        }
+      },
+      "sources": [
+        "M82",
+        "F82",
+        "IND",
+        "R83",
+        "A84",
+        "EL",
+        "CE",
+        "M1"
+      ],
+      "editor_note": "El acta de matrimonio da enero de 1857. Lectura probable del día 30. Verificar el municipio y el día en la partida natal antes de completarlos. El apellido está confirmado. La mención de Hansbeke como residencia no demuestra que naciera allí.",
+      "search_variants": [
+        "Maria Mathildis D’haenens",
+        "Maria Mathilde D’haenens",
+        "Mathilde D’haenens",
+        "Dhaenens",
+        "María Matilde Domenero"
+      ],
+      "facts": [
+        {
+          "kind": "biography",
+          "sources": [
+            "M82",
+            "F82"
+          ],
+          "es": "En el acta de 1882 figura como Maria Mathildis D’haenens y firmó como Mathilde.",
+          "en": "Her 1882 marriage record names her Maria Mathildis D’haenens. She signed as Mathilde."
+        },
+        {
+          "kind": "biography",
+          "sources": [
+            "M82",
+            "A84",
+            "M1"
+          ],
+          "es": "Confeccionaba ropa de mujer en Bélgica. Su hija Delfina también se declaró costurera al casarse en Resistencia.",
+          "en": "She made women’s clothing in Belgium. Her daughter Delfina also gave her occupation as seamstress when she married in Resistencia."
+        },
+        {
+          "kind": "inference",
+          "sources": [
+            "A84",
+            "M1",
+            "DE"
+          ],
+          "es": "Si los padres viajaron juntos, emigraron después del nacimiento de Alphonsus en Drongen en enero de 1884 y antes del de Delfina en Corrientes en julio de 1890.",
+          "en": "If the parents traveled together, they emigrated after Alphonsus was born in Drongen in January 1884 and before Delfina was born in Corrientes in July 1890."
+        }
+      ]
+    },
+    {
+      "key": "juan",
+      "match": "Juan Bautista Van de Voorde",
+      "action": "update",
+      "child_key": "pedro",
+      "expected": {
+        "name": "Juan Bautista Van de Voorde",
+        "parent_role": "father"
+      },
+      "set": {
+        "name": "Joannes Baptiste Van de Voorde",
+        "parent_role": "father",
+        "birth": "1823-07-20",
+        "birthplace": {
+          "es": "Hansbeke, Flandes Oriental, Bélgica",
+          "en": "Hansbeke, East Flanders, Belgium",
+          "country": "BE"
+        }
+      },
+      "sources": [
+        "J23",
+        "M52",
+        "P55",
+        "M82",
+        "IND"
+      ],
+      "editor_note": "El original de nacimiento consigna 20 de julio. El matrimonio de 1852 parece indicar 21. Dar prioridad al original y guardar la discrepancia.",
+      "search_variants": [
+        "Jan Baptiste Van de Voorde",
+        "Juan Bautista Van de Voorde",
+        "Jean Baptiste Vandevoorde"
+      ],
+      "facts": [
+        {
+          "kind": "context",
+          "sources": [
+            "J23",
+            "V22",
+            "HIS"
+          ],
+          "es": "Él y Virginie nacieron en el Reino Unido de los Países Bajos, antes de la revolución belga de 1830.",
+          "en": "He and Virginie were born in the United Kingdom of the Netherlands before the Belgian Revolution of 1830."
+        },
+        {
+          "kind": "biography",
+          "sources": [
+            "M52",
+            "IND"
+          ],
+          "es": "Se casó con Virginie Van Nevel el 12 de mayo de 1852 en Hansbeke.",
+          "en": "He married Virginie Van Nevel in Hansbeke on May 12, 1852."
+        },
+        {
+          "kind": "inference",
+          "sources": [
+            "M82",
+            "R83"
+          ],
+          "es": "En 1882 él y Virginie eran posaderos. Al año siguiente, un tabernero de su mismo nombre, edad y pueblo fue testigo del nacimiento de René.",
+          "en": "In 1882 he and Virginie were innkeepers. The following year a publican matching his name, age and village witnessed René’s birth."
+        }
+      ]
+    },
+    {
+      "key": "virginia",
+      "match": "Virginia",
+      "action": "update",
+      "child_key": "pedro",
+      "expected": {
+        "name": "Virginia",
+        "parent_role": "mother"
+      },
+      "set": {
+        "name": "Virginie Van Nevel",
+        "parent_role": "mother",
+        "birth": "1822-07-29",
+        "birthplace": {
+          "es": "Hansbeke, Flandes Oriental, Bélgica",
+          "en": "Hansbeke, East Flanders, Belgium",
+          "country": "BE"
+        }
+      },
+      "sources": [
+        "V22",
+        "M52",
+        "M82",
+        "P55",
+        "EL"
+      ],
+      "editor_note": "Virginia en la partida natal y Virginie al casarse. Descartar Van Hesel o Van Hezel como grafías para mostrar.",
+      "search_variants": [
+        "Virginia Van Nevel",
+        "Virginia"
+      ],
+      "facts": [
+        {
+          "kind": "biography",
+          "sources": [
+            "V22",
+            "M52"
+          ],
+          "es": "Su padre, Francies, murió cuando ella tenía poco más de un año.",
+          "en": "Her father, Francies, died when she was just over a year old."
+        },
+        {
+          "kind": "biography",
+          "sources": [
+            "M52",
+            "M82"
+          ],
+          "es": "En 1852 trabajaba como costurera. En 1882 ella y su marido figuraban como posaderos en Hansbeke.",
+          "en": "In 1852 she was a seamstress. In 1882 she and her husband were listed as innkeepers in Hansbeke."
+        }
+      ]
+    },
+    {
+      "key": "bruno",
+      "match": "Bruno d’Haenens",
+      "action": "update",
+      "child_key": "matilde",
+      "expected": {
+        "name": "Bruno d’Haenens",
+        "parent_role": "father"
+      },
+      "set": {
+        "name": "Bruno D’haenens",
+        "parent_role": "father",
+        "death": "1871-12-01"
+      },
+      "sources": [
+        "M82",
+        "EL"
+      ],
+      "editor_note": "La fecha procede del casamiento de su hija, que cita el extracto de defunción. Confirmar la lectura del lugar, posiblemente Halluin, antes de asignar país o municipio de defunción.",
+      "search_variants": [
+        "Bruno Dhaenens",
+        "Bruno d’Haenens"
+      ],
+      "facts": [
+        {
+          "kind": "biography",
+          "sources": [
+            "M82"
+          ],
+          "es": "Al casarse María Matilde en 1882, se presentó un extracto de la defunción de su padre, ocurrida en 1871.",
+          "en": "When Maria Mathildis married in 1882, an extract of her father’s 1871 death record was presented."
+        }
+      ]
+    },
+    {
+      "key": "coleta",
+      "match": "Coleta",
+      "action": "update",
+      "child_key": "matilde",
+      "expected": {
+        "name": "Coleta",
+        "parent_role": "mother"
+      },
+      "set": {
+        "name": "Coleta Bultinck",
+        "parent_role": "mother"
+      },
+      "sources": [
+        "M82",
+        "EL"
+      ],
+      "editor_note": "Lectura del apellido en el matrimonio belga. Conservar también Bultynck para búsquedas. Omitir la edad como fecha de nacimiento.",
+      "search_variants": [
+        "Coleta Bultynck",
+        "Colette Bultinck",
+        "Coleta"
+      ],
+      "facts": [
+        {
+          "kind": "biography",
+          "sources": [
+            "M82"
+          ],
+          "es": "En 1882 vivía en Hansbeke y estuvo presente en la boda de su hija María Matilde.",
+          "en": "She lived in Hansbeke in 1882 and attended her daughter Maria Mathildis’s wedding."
+        }
+      ]
+    },
+    {
+      "key": "henricus",
+      "match": null,
+      "action": "add",
+      "child_key": "juan",
+      "expected": {},
+      "set": {
+        "name": "Henricus Van de Voorde",
+        "parent_role": "father",
+        "birth": "1793-11-17",
+        "birthplace": {
+          "es": "Hansbeke, Flandes Oriental, Bélgica",
+          "en": "Hansbeke, East Flanders, Belgium",
+          "country": "BE"
+        }
+      },
+      "sources": [
+        "M17",
+        "J23",
+        "M52"
+      ],
+      "editor_note": "Fecha leída en su matrimonio. Cotejar con el bautismo. El nombre también aparece como Hendrik.",
+      "search_variants": [
+        "Hendrik Van de Voorde",
+        "Henricus Vandevoorde"
+      ],
+      "facts": [
+        {
+          "kind": "biography",
+          "sources": [
+            "M17",
+            "J23"
+          ],
+          "es": "Era tejedor. Se casó con Marie De Weert en Hansbeke el 16 de enero de 1817.",
+          "en": "He was a weaver. He married Marie De Weert in Hansbeke on January 16, 1817."
+        },
+        {
+          "kind": "biography",
+          "sources": [
+            "J23",
+            "P55"
+          ],
+          "es": "En 1823 declaró que no sabía escribir. En 1855 su hijo ya firmaba el acta de nacimiento de Petrus.",
+          "en": "In 1823 he said he could not write. By 1855 his son signed Petrus’s birth record."
+        }
+      ]
+    },
+    {
+      "key": "marieweert",
+      "match": null,
+      "action": "add",
+      "child_key": "juan",
+      "expected": {},
+      "set": {
+        "name": "Marie De Weert",
+        "parent_role": "mother",
+        "birth": "1791-08-05",
+        "birthplace": {
+          "es": "Ursel, Flandes Oriental, Bélgica",
+          "en": "Ursel, East Flanders, Belgium",
+          "country": "BE"
+        }
+      },
+      "sources": [
+        "M17",
+        "J23",
+        "M52",
+        "IND"
+      ],
+      "editor_note": "Nacimiento según su matrimonio. Conservar las variantes De Weerdt y De Weerd.",
+      "search_variants": [
+        "Marie De Weerdt",
+        "Maria De Weert"
+      ],
+      "facts": [
+        {
+          "kind": "biography",
+          "sources": [
+            "M17"
+          ],
+          "es": "Nació en Ursel y trabajaba como hilandera en Hansbeke cuando se casó en 1817.",
+          "en": "She was born in Ursel and was a spinner living in Hansbeke when she married in 1817."
+        },
+        {
+          "kind": "context",
+          "sources": [
+            "M17",
+            "M52",
+            "HIS"
+          ],
+          "es": "Vivió bajo el gobierno francés, el Reino Unido de los Países Bajos y la Bélgica independiente.",
+          "en": "She lived under French rule, the United Kingdom of the Netherlands and independent Belgium."
+        }
+      ]
+    },
+    {
+      "key": "francies",
+      "match": null,
+      "action": "add",
+      "child_key": "virginia",
+      "expected": {},
+      "set": {
+        "name": "Francies Van Nevel",
+        "parent_role": "father",
+        "birth": {
+          "year": 1777,
+          "approximate": true
+        },
+        "birthplace": {
+          "es": "Nevele, Flandes Oriental, Bélgica",
+          "en": "Nevele, East Flanders, Belgium",
+          "country": "BE"
+        },
+        "death": "1823-09-19"
+      },
+      "sources": [
+        "M21",
+        "V22",
+        "M52",
+        "IND"
+      ],
+      "editor_note": "Año aproximado por edad al casarse y al declarar a su hija. Fallecimiento según el matrimonio de Virginie. Revisar en la defunción.",
+      "search_variants": [
+        "François Van Nevel",
+        "Francies Van Nevele"
+      ],
+      "facts": [
+        {
+          "kind": "biography",
+          "sources": [
+            "M21",
+            "IND"
+          ],
+          "es": "Era viudo de Marie Anne Claeys cuando se casó con Marie Thérèse Gyssels el 3 de septiembre de 1821.",
+          "en": "He was the widower of Marie Anne Claeys when he married Marie Thérèse Gyssels on September 3, 1821."
+        },
+        {
+          "kind": "biography",
+          "sources": [
+            "V22"
+          ],
+          "es": "Era tejedor. Su firma se conserva en la partida de nacimiento de su hija Virginia de 1822.",
+          "en": "He was a weaver. His signature survives on his daughter Virginia’s 1822 birth record."
+        }
+      ]
+    },
+    {
+      "key": "gyssels",
+      "match": null,
+      "action": "add",
+      "child_key": "virginia",
+      "expected": {},
+      "set": {
+        "name": "Marie Thérèse Gyssels",
+        "parent_role": "mother",
+        "birth": {
+          "year": 1786,
+          "approximate": true
+        },
+        "birthplace": {
+          "es": "Hansbeke, Flandes Oriental, Bélgica",
+          "en": "Hansbeke, East Flanders, Belgium",
+          "country": "BE"
+        }
+      },
+      "sources": [
+        "M21",
+        "V22",
+        "M52",
+        "IND"
+      ],
+      "editor_note": "Año calculado a partir de su edad declarada en 1821. En otros documentos figura como Theresia.",
+      "search_variants": [
+        "Theresia Gyssels",
+        "Maria Theresia Gysels"
+      ],
+      "facts": [
+        {
+          "kind": "biography",
+          "sources": [
+            "M21",
+            "M52"
+          ],
+          "es": "Figuraba como hilandera en 1821 y seguía figurando con ese oficio en la boda de su hija en 1852.",
+          "en": "She was listed as a spinner in 1821 and again at her daughter’s wedding in 1852."
+        },
+        {
+          "kind": "context",
+          "sources": [
+            "TEX",
+            "LOC"
+          ],
+          "es": "A mediados de la década de 1840 solo funcionaban 50 de los 200 telares de Hansbeke. El municipio repartió lino a las hilanderas.",
+          "en": "In the mid-1840s only 50 of Hansbeke’s 200 looms were working. The municipality supplied flax to spinners."
+        }
+      ]
+    },
+    {
+      "key": "benedictus",
+      "match": null,
+      "action": "add",
+      "child_key": "henricus",
+      "expected": {},
+      "set": {
+        "name": "Benedictus Dominicus Van de Voorde",
+        "parent_role": "father"
+      },
+      "sources": [
+        "M17",
+        "COL"
+      ],
+      "editor_note": "Ya había fallecido cuando se casó Henricus. La fecha parece ser el 2 de agosto de 1815 en Hansbeke. Confirmar en el registro de defunciones antes de cargarla.",
+      "search_variants": [],
+      "facts": [
+        {
+          "kind": "biography",
+          "sources": [
+            "M17"
+          ],
+          "es": "El matrimonio de Henricus en 1817 lo identifica como su padre y menciona que había muerto en Hansbeke.",
+          "en": "Henricus’s 1817 marriage record names him as his father and states that he had died in Hansbeke."
+        }
+      ]
+    },
+    {
+      "key": "teirlinck",
+      "match": null,
+      "action": "add",
+      "child_key": "henricus",
+      "expected": {},
+      "set": {
+        "name": "Theresia Teirlinck",
+        "parent_role": "mother"
+      },
+      "sources": [
+        "M17",
+        "COL"
+      ],
+      "editor_note": "La grafía del apellido también aparece en la genealogía de dos posibles hermanas de Henricus. No crear esas fichas sin cotejar las partidas.",
+      "search_variants": [],
+      "facts": [
+        {
+          "kind": "biography",
+          "sources": [
+            "M17"
+          ],
+          "es": "Era hilandera y asistió en 1817 al casamiento de su hijo Henricus con otra hilandera, Marie De Weert.",
+          "en": "She was a spinner and attended the 1817 marriage of her son Henricus to another spinner, Marie De Weert."
+        }
+      ]
+    },
+    {
+      "key": "jweert",
+      "match": null,
+      "action": "add",
+      "child_key": "marieweert",
+      "expected": {},
+      "set": {
+        "name": "Joannes De Weert",
+        "parent_role": "father"
+      },
+      "sources": [
+        "M17"
+      ],
+      "editor_note": "El matrimonio de su hija menciona su muerte en Ursel en mayo de 1805. Verificar el día en el original de defunción.",
+      "search_variants": [],
+      "facts": [
+        {
+          "kind": "biography",
+          "sources": [
+            "M17"
+          ],
+          "es": "Según el acta matrimonial de su hija Marie, murió en Ursel en 1805.",
+          "en": "His daughter Marie’s marriage record says he died in Ursel in 1805."
+        }
+      ]
+    },
+    {
+      "key": "plets",
+      "match": null,
+      "action": "add",
+      "child_key": "marieweert",
+      "expected": {},
+      "set": {
+        "name": "Joanna Catharina Plets",
+        "parent_role": "mother"
+      },
+      "sources": [
+        "M17"
+      ],
+      "editor_note": "La grafía Plets se lee en el acta de 1817. Buscar también Plet(s) y Pl[e]ts en Ursel y Aalter.",
+      "search_variants": [],
+      "facts": [
+        {
+          "kind": "biography",
+          "sources": [
+            "M17"
+          ],
+          "es": "Era hilandera en Aalter, escrito Aeltre en el registro. Asistió al casamiento de Marie en 1817.",
+          "en": "She was a spinner in Aalter, written Aeltre in the record. She attended Marie’s wedding in 1817."
+        }
+      ]
+    },
+    {
+      "key": "herman",
+      "match": null,
+      "action": "add",
+      "child_key": "francies",
+      "expected": {},
+      "set": {
+        "name": "Herman Van Nevel",
+        "parent_role": "father"
+      },
+      "sources": [
+        "M21"
+      ],
+      "editor_note": "El matrimonio de Francies dice que su padre murió en Nevele. Verificar la fecha en el registro local.",
+      "search_variants": [],
+      "facts": []
+    },
+    {
+      "key": "mgv",
+      "match": null,
+      "action": "review",
+      "child_key": "francies",
+      "expected": {},
+      "set": {
+        "name": "Marie Anne",
+        "parent_role": "mother"
+      },
+      "sources": [
+        "M21"
+      ],
+      "editor_note": "Apellido en revisión. No completar con el de su esposo ni confundir con Marie Anne Claeys, primera esposa de Francies.",
+      "search_variants": [],
+      "facts": [
+        {
+          "kind": "biography",
+          "sources": [
+            "M21",
+            "CAL",
+            "HIS"
+          ],
+          "es": "El casamiento de su hijo fecha su muerte en Nevele en nivoso del año V de la República Francesa.",
+          "en": "Her son’s marriage record dates her death in Nevele to Nivôse in Year V of the French Republic."
+        }
+      ]
+    },
+    {
+      "key": "pgyssels",
+      "match": null,
+      "action": "review",
+      "child_key": "gyssels",
+      "expected": {},
+      "set": {
+        "name": "Pieter Gyssels",
+        "parent_role": "father"
+      },
+      "sources": [
+        "M21"
+      ],
+      "editor_note": "La lectura de Pieter es probable. Confirmar el nombre en el bautismo de Marie Thérèse antes de publicar.",
+      "search_variants": [
+        "Peeter Gyssels",
+        "Pieter Gysels"
+      ],
+      "facts": []
+    },
+    {
+      "key": "mmg",
+      "match": null,
+      "action": "review",
+      "child_key": "gyssels",
+      "expected": {},
+      "set": {
+        "name": "Marie Magdalena",
+        "parent_role": "mother"
+      },
+      "sources": [
+        "M21"
+      ],
+      "editor_note": "No completar el apellido hasta verificarlo en el bautismo o en el matrimonio de la pareja.",
+      "search_variants": [],
+      "facts": []
+    }
+  ],
+  "collateral_notes": [
+    {
+      "name": "René Vandevoorde",
+      "sources": [
+        "R83",
+        "CE",
+        "IR",
+        "ID"
+      ],
+      "es": "Nació en Drongen el 4 de febrero de 1883 a las 22 y lo inscribieron al día siguiente. Muy probablemente es el Ireneo argentino por edad, padres y lugar natal, consignado como «Trongen» en Makallé. Guardar como hipótesis de identidad y evitar duplicarlo.",
+      "en": "Born in Drongen at 10 p.m. on February 4, 1883, registered the next day. Age, parents and birthplace strongly suggest he was the Ireneo recorded in Argentina. Keep this identification provisional."
+    },
+    {
+      "name": "Alphonsus Vandevoorde",
+      "sources": [
+        "A84",
+        "CE"
+      ],
+      "es": "Hijo de Petrus y Maria Mathildis, primer nacimiento anotado en Drongen en 1884. El día parece ser el 3 de enero, a las cinco de la mañana. No figura con ellos en el censo argentino de 1895. Se ignora si viajó.",
+      "en": "Son of Petrus and Maria Mathildis. His was the first birth registered in Drongen in 1884, apparently on January 3 at 5 a.m. He is absent from the household in the 1895 Argentine census. Whether he traveled is unknown."
+    }
+  ],
+  "research_notes": [
+    {
+      "title": "Dos firmas a ambos lados del Atlántico",
+      "text": "En la página de 1882 se distinguen las firmas de Petrus, Mathilde y J. B. Van de Voorde. En 1908 Pedro vuelve a firmar, esta vez como padre de la novia. Son un lindo par de imágenes para mostrar juntas, sin hacer una pericia de identidad por caligrafía.",
+      "sources": [
+        "F82",
+        "M3"
+      ]
+    },
+    {
+      "title": "Del telar al tren",
+      "text": "Henricus y Francies eran tejedores. Marie y Marie Thérèse eran hilanderas. Los hijos de ambas familias se casaron en 1852. La crisis del tejido manual está documentada en el pueblo. El estudio que cita actas municipales sitúa los 50 telares en funcionamiento ya en 1844 y una reseña local da la misma cifra para 1846. Evitar deducir que una persona concreta recibió asistencia.",
+      "sources": [
+        "M17",
+        "J23",
+        "M21",
+        "V22",
+        "M52",
+        "TEX",
+        "LOC"
+      ]
+    },
+    {
+      "title": "Un alcalde con dirección conocida",
+      "text": "Charles de Seille aparece como alcalde en las partidas de Virginie y Joannes. Una historia local lo sitúa entre 1819 y 1831 en el castillo de Sel, Voordestraat 7, Hansbeke. Era la residencia del funcionario, no la de la familia.",
+      "sources": [
+        "V22",
+        "J23",
+        "LOC"
+      ]
+    },
+    {
+      "title": "Antes de que existiera Bélgica",
+      "text": "En el matrimonio de Francies se lee una fecha en el calendario francés para su madre. En 1822 y 1823, al nacer Virginie y Joannes, Hansbeke formaba parte del Reino Unido de los Países Bajos. En 1852 se casaron en la Bélgica independiente.",
+      "sources": [
+        "M21",
+        "CAL",
+        "V22",
+        "J23",
+        "M52",
+        "HIS"
+      ]
+    },
+    {
+      "title": "La pista argentina",
+      "text": "La campaña de Darío Beccar ofreció pasajes en Flandes Oriental. El primer embarque subsidiado desde Amberes fue en septiembre de 1888. Priorizar 1888 y 1889 al buscar listas. No hay prueba individual de subsidio, barco, puerto o fecha de llegada.",
+      "sources": [
+        "MIG",
+        "CE",
+        "A84",
+        "M1",
+        "DE"
+      ]
+    },
+    {
+      "title": "Qué queda por verificar",
+      "text": "Buscar el nacimiento de Maria Mathildis en enero de 1857, con Nevele como pista a contrastar. Para Bruno, comprobar Halluin, departamento del Norte de Francia, el 1 de diciembre de 1871. El nombre está partido entre dos líneas. No asignar estos lugares como ciertos. Revisar las bajas del registro de población de Drongen y las defunciones locales para encontrar el destino de Alphonsus.",
+      "sources": [
+        "M82",
+        "A84"
+      ]
+    }
+  ],
+  "sources": {
+    "CE": {
+      "title": "Segundo Censo Nacional, 1895. Empedrado, primera sección rural, renglones 6–10",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:S3HY-66TJ-P"
+    },
+    "EL": {
+      "title": "Nacimiento de Elena, hermana de Delfina. Pedro declara la filiación de ambos padres y los nombres de los cuatro abuelos",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3QHV-J36C-39WD-8"
+    },
+    "M1": {
+      "title": "Registro Civil de Resistencia, 22 de febrero de 1908. Matrimonio Zampa–Van de Voorde, datos de los contrayentes, padres y consentimiento",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3QHV-P3J3-X9ZF-F"
+    },
+    "M3": {
+      "title": "Matrimonio, tercera página. Firmas de Santiago, Delfina y Pedro, antes del acta 8",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3QHV-P3J3-X9Z3-N"
+    },
+    "DE": {
+      "title": "Defunción de Delfina Vandevoorde de Zampa, Resistencia, junio de 1981. Diferenciar fecha de muerte e inscripción",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3QHV-J3DX-93SP"
+    },
+    "IR": {
+      "title": "Matrimonio de Ireneo Van de Voorde, Makallé, 15 de mayo de 1943",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3QHV-23XQ-S2DS"
+    },
+    "ID": {
+      "title": "Defunción de Ireneo Van de Voorde, 1958",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3QHV-V3XQ-SBY2"
+    },
+    "P55": {
+      "title": "Hansbeke · Nacimiento de Petrus, 1855, n.º 10, arriba a la izquierda",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:S7WF-96Y5-J9"
+    },
+    "M82": {
+      "title": "Hansbeke · Matrimonio de Petrus y Maria Mathildis, 27 de abril de 1882, n.º 4, abajo a la derecha",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:33S7-8B2S-ZC"
+    },
+    "F82": {
+      "title": "Hansbeke · Continuación del matrimonio de 1882 y firmas, página izquierda",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:33SQ-GB2S-J3"
+    },
+    "R83": {
+      "title": "Drongen · Nacimiento de René, 1883, n.º 10",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:33S7-9P6M-9K6"
+    },
+    "A84": {
+      "title": "Drongen · Nacimiento de Alphonsus, enero de 1884, n.º 1",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:33S7-9P6M-9FP"
+    },
+    "J23": {
+      "title": "Hansbeke · Nacimiento de Jan Baptiste, 1823, n.º 64, arriba a la izquierda",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:S7WF-9X6P-P9"
+    },
+    "V22": {
+      "title": "Hansbeke · Nacimiento de Virginia, 1822, n.º 49, arriba a la derecha",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:S7WF-9X61-G9"
+    },
+    "M52": {
+      "title": "Hansbeke · Matrimonio Van de Voorde y Van Nevel, 12 de mayo de 1852, n.º 6, página izquierda",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:SQWX-YYF3-9"
+    },
+    "M17": {
+      "title": "Hansbeke · Matrimonio Vandevoorde y De Weert, 16 de enero de 1817, página izquierda",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:S7WF-9QX1-M9"
+    },
+    "M21": {
+      "title": "Hansbeke · Matrimonio Van Nevel y Gyssels, 3 de septiembre de 1821, página derecha",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:S7WX-9789-M9"
+    },
+    "IND": {
+      "title": "Familiekunde Deinze · Índice de matrimonios de Nevele y sus localidades, 1796–1910. Buscar por los dos cónyuges",
+      "url": "https://www.familiekundedeinze.be/wp-content/uploads/2024/01/Huwelijken-fusie-Nevele-1796-1910.pdf"
+    },
+    "TEX": {
+      "title": "Het Land van Nevele · Crisis textil, asistencia y actas del consejo municipal de 1844",
+      "url": "https://www.landvannevele.com/upload/1/paginas/het%20klooster%20van%20hansbeke.pdf#page=7"
+    },
+    "LOC": {
+      "title": "Recorrido por Hansbeke · Telares, casa del alcalde Charles de Seille y edificios históricos",
+      "url": "https://mijnplatteland.com/meetjesland/hansbeke/nl/wandeling.php"
+    },
+    "HIS": {
+      "title": "Bélgica · The Belgian Monarchy, ocupación francesa, Países Bajos y revolución de 1830",
+      "url": "https://www.belgium.be/sites/default/files/downloads/280410_monarchie_EN.pdf#page=12"
+    },
+    "CAL": {
+      "title": "Senado francés · Correspondencia entre los calendarios republicano y gregoriano",
+      "url": "https://www.senat.fr/connaitre-le-senat/lhistoire-du-senat/dossiers-dhistoire/le-senat-conservateur/tableau-de-concordance-entre-les-calendriers-republicain-et-gregorien.html"
+    },
+    "MIG": {
+      "title": "Alejandro Fernández · Estudio sobre emigración subvencionada. Apartado sobre la oficina de Bruselas, pp. 162–163",
+      "url": "https://pdfs.semanticscholar.org/1633/14b4da5ec948344128792eb6e2ad88eb01b8.pdf#page=8"
+    },
+    "COL": {
+      "title": "Dobbel-Beker · Genealogía secundaria de Monica y Sophia, hijas de Benedictus Dominicus y Theresia Teirlinck. Pista para cotejar en la parroquia",
+      "url": "https://dobbel-beker.be/GensdataWEBPubliek/indexpubliek000615.htm"
+    },
+    "RAIL": {
+      "title": "Inventario del patrimonio flamenco · Estación de Hansbeke y línea Gante–Brujas",
+      "url": "https://inventaris.onroerenderfgoed.be/erfgoedobjecten/35215"
+    }
+  }
+}
+
 
 ÁRBOL SELECCIONADO PARA LA PÁGINA
 Cada sangría representa una generación.
@@ -104,22 +2853,82 @@ Silvia Zampa
             Perfil: https://www.familysearch.org/en/tree/person/details/GQ51-14S
 
     Madre: Delfina Van de Voorde
-      Nacimiento: 1890
-      Defunción: 1950
-      Lugar de nacimiento: Laguna Blanca, Chaco, Argentina
+      Nacimiento: 20/07/1890
+      Defunción: 20/06/1981
+      Lugar de nacimiento: Empedrado, Corrientes, Argentina
       Perfil: https://www.familysearch.org/en/tree/person/details/LCZC-NHK
 
-      Padre: Pedro Vandervorde
-        Nacimiento: ?
+      Padre: Pedro Van de Voorde
+        Nacimiento: 05/03/1855
         Defunción: ?
-        Lugar de nacimiento: Italia
+        Lugar de nacimiento: Hansbeke, Flandes Oriental, Bélgica
         Perfil: https://www.familysearch.org/en/tree/person/details/PM1G-BCG
 
-      Madre: María Matilde Domenero
-        Nacimiento: ?
+        Padre: Joannes Baptiste Van de Voorde
+          Nacimiento: 20/07/1823
+          Defunción: ?
+          Lugar de nacimiento: Hansbeke, Flandes Oriental, Bélgica
+
+          Padre: Henricus Van de Voorde
+            Nacimiento: 17/11/1793
+            Defunción: ?
+            Lugar de nacimiento: Hansbeke, Flandes Oriental, Bélgica
+
+            Padre: Benedictus Dominicus Van de Voorde
+              Nacimiento: ?
+              Defunción: ?
+              Lugar de nacimiento: Bélgica
+
+            Madre: Theresia Teirlinck
+              Nacimiento: ?
+              Defunción: ?
+              Lugar de nacimiento: Bélgica
+
+          Madre: Marie De Weert
+            Nacimiento: 05/08/1791
+            Defunción: ?
+            Lugar de nacimiento: Ursel, Flandes Oriental, Bélgica
+
+            Padre: Joannes De Weert
+              Nacimiento: ?
+              Defunción: ?
+              Lugar de nacimiento: Bélgica
+
+            Madre: Joanna Catharina Plets
+              Nacimiento: ?
+              Defunción: ?
+              Lugar de nacimiento: Bélgica
+
+        Madre: Virginie Van Nevel
+          Nacimiento: 29/07/1822
+          Defunción: ?
+          Lugar de nacimiento: Hansbeke, Flandes Oriental, Bélgica
+
+          Padre: Francies Van Nevel
+            Nacimiento: ?
+            Defunción: 19/09/1823
+            Lugar de nacimiento: Nevele, Flandes Oriental, Bélgica
+
+          Madre: Marie Thérèse Gyssels
+            Nacimiento: ?
+            Defunción: ?
+            Lugar de nacimiento: Hansbeke, Flandes Oriental, Bélgica
+
+      Madre: María Matilde D’haenens
+        Nacimiento: 01/1857
         Defunción: ?
-        Lugar de nacimiento: Italia
+        Lugar de nacimiento: Bélgica
         Perfil: https://www.familysearch.org/en/tree/person/details/PM1P-N7K
+
+        Padre: Bruno D’haenens
+          Nacimiento: ?
+          Defunción: 01/12/1871
+          Lugar de nacimiento: Bélgica
+
+        Madre: Coleta Bultinck
+          Nacimiento: ?
+          Defunción: ?
+          Lugar de nacimiento: Bélgica
 
   Madre: Cecilia Josefina Bravo
     Nacimiento: ?
@@ -407,6 +3216,205 @@ Omar Hugo Lentati
           Defunción: ?
           Lugar de nacimiento: Uruguay
           Perfil: https://www.familysearch.org/en/tree/person/details/LTLB-1FV
+
+NOTAS PERSONALES DE FABRIZIO
+Se conservan aparte de la transcripción de FamilySearch.
+
+Silvia Zampa [silvia]
+Inferencia: Tres familias de las que desciende figuran en la nómina de 1878 de Resistencia. Allí aparecen como Zampa, Bravo y Chilisi.
+
+Su abuela paterna, Delfina, nació en Corrientes y era hija de dos inmigrantes belgas.
+
+Francisco Teodoro Zampa [francisco-teodoro]
+Su padre era un agricultor de Pagnacco y su madre, una costurera correntina de padres belgas.
+
+Santiago Zampa [santiago-zampa]
+Luis Bravo nació en Fontanabona y Santiago Zampa en Pagnacco, a unos 3 km entre sí, aunque no conocemos una relación de sangre entre ellos.
+
+En Pagnacco fue registrado como Giacomo Zampa. En su acta de casamiento argentina firmó Santiago Zampa.
+
+Inferencia: Todo indica que José era su mellizo. Ambos figuran con los mismos padres y nacieron en Pagnacco el 1 de agosto de 1873.
+
+Tenía cuatro años cuando llegó a Resistencia en 1878 con sus padres y sus hermanos Catalina y José.
+
+Quince años después de emigrar, él y José aún figuraban en las listas de reclutamiento de Udine de 1893.
+
+En 1908 trabajaba como agricultor y se casó con Delfina Van de Voorde en Resistencia.
+
+En 1967 apenas recordaba el desembarco, pero sí cómo las primeras chozas de Resistencia dieron paso a casas y edificios.
+
+En su cumpleaños 94, en Colonia San Miguel, brindó por su salud y prometió asistir al 90.º aniversario de Resistencia.
+
+Antonio Zampa [antonio-zampa]
+Contexto: Cuando nació en 1835, la zona de Udine pertenecía al Reino Lombardo-Véneto, bajo dominio austríaco.
+
+Llegó a Resistencia en 1878 con Dominga Franzolini y sus tres hijos, Catalina, Santiago y José.
+
+Doménica Franzolini [domenica-franzolini]
+Contexto: Nació en 1837, casi treinta años antes de que Udine se incorporara al Reino de Italia en 1866.
+
+En los registros de sus hijos en Italia figura como Domenica y en los documentos argentinos como Dominga.
+
+Su madre, Anna, y su esposo, Antonio, compartían el apellido Zampa.
+
+Delfina Van de Voorde [delfina]
+A los cuatro años vivía en la zona rural de Empedrado con sus padres y su hermano Ireneo, los tres nacidos en Bélgica.
+
+Era costurera. Se casó con Santiago Zampa en Resistencia el 22 de febrero de 1908, a los 17 años.
+
+El acta de casamiento conserva su firma junto a las de Santiago y su padre, Pedro.
+
+Murió en el Sanatorio Centenario de Resistencia, un mes antes de cumplir 91 años.
+
+Cecilia Josefina Bravo [cecilia-josefina]
+Inferencia: Sus abuelos paternos, Luis Bravo y María Chilese, aparecen de chicos en la misma nómina de colonos de 1878.
+
+José Bravo [jose-bravo]
+Nació en El Palmar, Chaco. Sus padres, Luis Bravo y María Chilese, habían nacido en Italia.
+
+Luis Bravo [luis-bravo]
+Luis Bravo nació en Fontanabona y Santiago Zampa en Pagnacco, a unos 3 km entre sí, aunque no conocemos una relación de sangre entre ellos.
+
+Contexto: Nació en 1862 en Pagnacco, bajo dominio austríaco. Tenía cuatro años cuando la región se incorporó a Italia.
+
+Tenía 15 años cuando llegó a Resistencia. En la nómina de 1878 figura junto a sus hermanos Florencio y Lola.
+
+Inferencia: Él y su futura esposa, María Chilese, figuran con sus respectivas familias en la misma lista de inmigrantes de 1878.
+
+Santiago Bravo [santiago-bravo]
+En la nómina de 1878 figura con Anita y tres hijos, Luis, Florencio y Lola.
+
+Anna Peressutti [anna-peressutti]
+El acta de defunción de Luis Bravo, de 1924, la nombra como su madre.
+
+María Chilese Peruzzi [maria-chilese]
+Inferencia: En la nómina de 1878, su familia aparece como Chilisi. María figura con sus hermanos Catalina, Ángel, Moisés y Antonio.
+
+Se casó con Luis Bravo y lo sobrevivió por más de treinta años.
+
+Giuseppe Chilese [giuseppe-chilese]
+Inferencia: La nómina de 1878 lo identifica como José Chilisi y registra a Mónica y sus cinco hijos.
+
+Mónica Peruzzi [monica-peruzzi]
+Contexto: En 1836, cuando nació, Castelgomberto pertenecía al Reino Lombardo-Véneto, gobernado por Austria.
+
+Inferencia: Aparece en la lista de 1878 junto a José y sus hijos Catalina, María, Ángel, Moisés y Antonio.
+
+Contexto: En Castelgomberto, su pueblo natal, los Peruzzi aparecen ya en el censo de 1452. Diez personas compartían la misma casa.
+
+Julia Codutti [julia-codutti]
+Nació en Colonia Benítez el 12 de septiembre de 1899 y, según el árbol, murió el día de su cumpleaños número 74.
+
+Luigi Codutti [luigi-codutti]
+Contexto: Nació en Moruzzo hacia 1858, cuando el pueblo aún estaba bajo dominio austríaco.
+
+Contexto: En 2023 se presentó en su pueblo natal un libro sobre la historia de los Codutti en el Friul, escrito por Stefano N. Codutti.
+
+Cecilia Pegoraro Degnani [cecilia-pegoraro]
+Contexto: Nació en Fagagna en 1873, siete años después de que la zona de Udine se incorporara al Reino de Italia.
+
+Pedro Van de Voorde [fs-pm1g-bcg]
+En Bélgica era guardabarreras del ferrocarril. En 1895 ya trabajaba como agricultor en Empedrado, Corrientes.
+
+En 1908 dio su consentimiento para que su hija Delfina, de 17 años, se casara y firmó el acta con los novios.
+
+Al registrar a su hija Elena dejó por escrito los nombres de los cuatro abuelos de la niña.
+
+En Bélgica figura como Petrus Van de Voorde. Nació en Hansbeke el 5 de marzo de 1855.
+
+Se casó con Maria Mathildis D’haenens en Hansbeke el 27 de abril de 1882. Entonces vivía en Gante.
+
+Se conserva su firma en dos casamientos, el suyo en Hansbeke en 1882 y el de su hija Delfina en Resistencia en 1908.
+
+María Matilde D’haenens [fs-pm1p-n7k]
+Su hijo Ireneo nació en Bélgica y su hija Delfina en Empedrado, Corrientes.
+
+En 1895 declaró cuatro hijos y trece años de matrimonio con Pedro.
+
+Inferencia: Si los padres viajaron juntos, emigraron después del nacimiento de Alphonsus en Drongen en enero de 1884 y antes del de Delfina en Corrientes en julio de 1890.
+
+En el acta de 1882 figura como Maria Mathildis D’haenens y firmó como Mathilde.
+
+Confeccionaba ropa de mujer en Bélgica. Su hija Delfina también se declaró costurera al casarse en Resistencia.
+
+Doménico Franzolini [fs-gf2s-45m]
+Contexto: En el transcurso de su vida, su Friul natal pasó del dominio austríaco al napoleónico, volvió a Austria y se incorporó a Italia.
+
+Contexto: Su pueblo natal, Zampis, se llama Çampis en friulano. Allí es especialmente frecuente el apellido de su esposa, Zampa.
+
+Anna Zampa [fs-gf2s-96t]
+Contexto: Nació en Pagnacco en octubre de 1806, el mismo año en que el Friul pasó al Reino de Italia de Napoleón.
+
+Contexto: En su municipio, Pagnacco, el apellido Zampa ya aparece en una referencia a un testamento de 1468.
+
+Pietro Peruzzi [fs-g1r1-9ff]
+Contexto: Nació en Castelgomberto en 1811, cuando el Véneto formaba parte del Reino de Italia de Napoleón.
+
+Contexto: En 1444, un Peruzzi de su pueblo, Giampietro, representó a Castelgomberto ante el obispo de Vicenza por una cuestión de diezmos.
+
+Antonia Franceschi [fs-gjxh-fqn]
+Contexto: Nació en 1816, un año después de que Austria creara el Reino Lombardo-Véneto, que incluía a Castelgomberto.
+
+Bernardino Zampa [fs-gq51-ym8]
+En el índice del nacimiento de su hija Anna, en 1806, su nombre figura como Bernardo.
+
+Doménica Bon [fs-gq51-14s]
+Contexto: Hacia 1790, cuando se estima que nació, su pueblo de Plaino todavía pertenecía a la República de Venecia.
+
+Francesco Peruzzi [fs-g1r1-6sy]
+Contexto: En 1609, un homónimo suyo fue uno de seis hombres detenidos en dos posadas por no embargar los bienes de un deudor en Castelgomberto.
+
+Contexto: Durante la peste de 1630, Castelgomberto nombró a un homónimo suyo, Francesco Peruzzi, entre sus tres responsables de sanidad.
+
+Joannes Baptiste Van de Voorde [joannes-baptiste-van-de-voorde]
+Contexto: Él y Virginie nacieron en el Reino Unido de los Países Bajos, antes de la revolución belga de 1830.
+
+Se casó con Virginie Van Nevel el 12 de mayo de 1852 en Hansbeke.
+
+Inferencia: En 1882 él y Virginie eran posaderos. Al año siguiente, un tabernero de su mismo nombre, edad y pueblo fue testigo del nacimiento de René.
+
+Virginie Van Nevel [virginie-van-nevel]
+Su padre, Francies, murió cuando ella tenía poco más de un año.
+
+En 1852 trabajaba como costurera. En 1882 ella y su marido figuraban como posaderos en Hansbeke.
+
+Bruno D’haenens [bruno-dhaenens]
+Al casarse María Matilde en 1882, se presentó un extracto de la defunción de su padre, ocurrida en 1871.
+
+Coleta Bultinck [coleta-bultinck]
+En 1882 vivía en Hansbeke y estuvo presente en la boda de su hija María Matilde.
+
+Henricus Van de Voorde [henricus-van-de-voorde]
+Era tejedor. Se casó con Marie De Weert en Hansbeke el 16 de enero de 1817.
+
+En 1823 declaró que no sabía escribir. En 1855 su hijo ya firmaba el acta de nacimiento de Petrus.
+
+Marie De Weert [marie-de-weert]
+Nació en Ursel y trabajaba como hilandera en Hansbeke cuando se casó en 1817.
+
+Contexto: Vivió bajo el gobierno francés, el Reino Unido de los Países Bajos y la Bélgica independiente.
+
+Francies Van Nevel [francies-van-nevel]
+Era viudo de Marie Anne Claeys cuando se casó con Marie Thérèse Gyssels el 3 de septiembre de 1821.
+
+Era tejedor. Su firma se conserva en la partida de nacimiento de su hija Virginia de 1822.
+
+Marie Thérèse Gyssels [marie-therese-gyssels]
+Figuraba como hilandera en 1821 y seguía figurando con ese oficio en la boda de su hija en 1852.
+
+Contexto: A mediados de la década de 1840 solo funcionaban 50 de los 200 telares de Hansbeke. El municipio repartió lino a las hilanderas.
+
+Benedictus Dominicus Van de Voorde [benedictus-dominicus-van-de-voorde]
+El matrimonio de Henricus en 1817 lo identifica como su padre y menciona que había muerto en Hansbeke.
+
+Theresia Teirlinck [theresia-teirlinck]
+Era hilandera y asistió en 1817 al casamiento de su hijo Henricus con otra hilandera, Marie De Weert.
+
+Joannes De Weert [joannes-de-weert]
+Según el acta matrimonial de su hija Marie, murió en Ursel en 1805.
+
+Joanna Catharina Plets [joanna-catharina-plets]
+Era hilandera en Aalter, escrito Aeltre en el registro. Asistió al casamiento de Marie en 1817.
 
 DATOS FAMILIARES ANTERIORES A ESTA REVISIÓN
 Copia íntegra: conserva también los valores que difieren de FamilySearch.
@@ -3192,7 +6200,7 @@ Estado en la página: incluido como Doménica Franzolini.
 
 Pedro Vandervorde [PM1G-BCG]
 https://www.familysearch.org/en/tree/person/details/PM1G-BCG
-Estado en la página: incluido como Pedro Vandervorde.
+Estado en la página: incluido como Pedro Van de Voorde.
 {
   "id": "PM1G-BCG",
   "url": "https://www.familysearch.org/en/tree/person/details/PM1G-BCG",
@@ -3255,7 +6263,7 @@ Estado en la página: incluido como Pedro Vandervorde.
 
 Maria Matilde Domenero [PM1P-N7K]
 https://www.familysearch.org/en/tree/person/details/PM1P-N7K
-Estado en la página: incluido como María Matilde Domenero.
+Estado en la página: incluido como María Matilde D’haenens.
 {
   "id": "PM1P-N7K",
   "url": "https://www.familysearch.org/en/tree/person/details/PM1P-N7K",

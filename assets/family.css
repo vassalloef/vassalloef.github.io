@@ -58,6 +58,19 @@ h1>span{color:var(--gold)}
 .birthplace-tooltip{position:fixed;z-index:10;max-width:min(320px,calc(100vw - 24px));padding:13px 17px;border:1px solid #f3e2ad;border-radius:17px;background:var(--ink);color:white;box-shadow:0 8px 24px #17385826;font-size:16px;line-height:1.5;overflow-wrap:anywhere}
 .birthplace-tooltip>span{display:block;color:var(--gold-soft);margin-bottom:3px}
 .birthplace-tooltip>strong{display:block;font-weight:700}
+.person.has-note{cursor:help}
+.person.has-note:hover,.person[data-note-open=true]{border-color:var(--gold);box-shadow:0 0 0 2px #b78a2c1a,0 5px 13px #17385808}
+.person-note-panel{position:fixed;z-index:1100;width:350px;max-width:calc(100vw - 24px);max-height:calc(100dvh - 24px);border:1px solid #dcc78b;border-radius:20px;background:#fffdf6;color:var(--ink);box-shadow:0 12px 36px #17385824;overflow:hidden}
+.person-note-header{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;padding:17px 18px 12px;border-bottom:1px solid #e8ddbf}
+.person-note-header span{display:block;font-size:12px;font-weight:800;letter-spacing:.35px;color:#806020;margin-bottom:5px}
+.person-note-header h2{font-size:18px;line-height:1.25;font-weight:800;letter-spacing:-.3px}
+.person-note-close{flex:none;width:30px;height:30px;display:grid;place-content:center;padding:0;border:0;border-radius:9px;background:transparent;font-size:25px;line-height:1;font-weight:400}
+.person-note-close:hover{background:var(--gold-soft)}
+.person-note-body{padding:15px 18px 18px;max-height:min(280px,calc(100dvh - 135px));overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#bdab7a #f5edda;font-size:15px;line-height:1.65;white-space:pre-line}
+.person-note-body p+p{margin-top:12px}
+.person-note-body:focus-visible{outline-offset:-4px}
+.family-sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+@media print{.person-note-panel{display:none!important}}
 @media print{.birthplace-tooltip{display:none!important}}
 .person h2{font-size:20px;font-weight:800;letter-spacing:-.4px;line-height:1.2;overflow-wrap:anywhere}
 .person-dates,.person-age{color:var(--muted);font-variant-numeric:tabular-nums;margin-top:10px;line-height:1.3}
@@ -71,6 +84,51 @@ h1>span{color:var(--gold)}
 .tree-caption{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:17px 24px;border-top:1px solid var(--line);color:var(--muted);background:#fff9}
 .tree-hint{display:flex;gap:10px;align-items:center;flex-shrink:0}
 .tree-hint svg{color:var(--blue);flex:none}
+.family-maps{margin-top:52px}
+.maps-intro{margin:0 6px 22px}
+.maps-intro h2{font-size:30px;line-height:1.2;font-weight:800;letter-spacing:-.8px}
+.maps-intro p{margin-top:8px;font-size:18px;color:var(--muted)}
+.birth-maps-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.birth-map-card{overflow:hidden;border:1px solid var(--line);border-radius:25px;background:#f8fcfe;box-shadow:0 10px 30px #17385804}
+.map-card-header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:19px 22px;border-bottom:1px solid var(--line);background:#ffffffb3}
+.map-card-header h3{font-size:19px;margin:0;letter-spacing:-.3px}
+.map-card-header p{margin-top:3px;font-size:14px;color:var(--muted)}
+.map-reset{display:flex;align-items:center;justify-content:center;gap:6px;min-height:40px;padding:8px 11px;border:1px solid var(--line);border-radius:13px;background:white;font-size:14px;white-space:nowrap}
+.map-reset:hover{background:var(--gold-soft)}
+.birth-map{position:relative;height:440px;background:#e5edf0;font:400 14px/1.45 var(--font);isolation:isolate}
+.birth-map .leaflet-tile-pane{filter:grayscale(.95) saturate(.25) brightness(1.06) contrast(.87)}
+.birth-map .leaflet-control-zoom{margin:16px;border:1px solid #bcd0da;border-radius:13px;overflow:hidden;box-shadow:0 3px 12px #17385812}
+.birth-map .leaflet-control-zoom a{width:36px;height:36px;line-height:35px;color:var(--ink);background:#ffffffed;font-weight:500;font-size:23px;border-color:var(--line)}
+.birth-map .leaflet-control-zoom a:hover{background:var(--gold-soft)}
+.birth-map .leaflet-control-attribution{font:11px/1.5 var(--font);background:#ffffffd9;color:var(--muted);padding:1px 6px}
+.birth-map .leaflet-control-attribution a{color:var(--ink);text-decoration:none}
+.map-status{position:absolute;inset:0;display:grid;place-content:center;text-align:center;padding:30px;color:var(--muted);z-index:800;pointer-events:none;background:#edf6fbe6}
+.map-location,.map-cluster{border:0;background:transparent;cursor:pointer}
+.map-location:focus-visible,.map-cluster:focus-visible{border-radius:50%;outline-offset:2px}
+.map-location-dot{position:absolute;left:10px;top:10px;width:12px;height:12px;border:2px solid white;border-radius:50%;background:var(--ink);box-shadow:0 0 0 1px #17385855,0 2px 5px #17385826}
+.map-location:hover .map-location-dot,.map-location:focus-visible .map-location-dot{background:var(--gold);box-shadow:0 0 0 4px #b78a2c33}
+.map-location-label{position:absolute;top:3px;max-width:230px;white-space:nowrap;padding:2px 5px;border-radius:5px;background:#f8fcfee6;color:var(--ink);font:750 13px/1.5 var(--font);box-shadow:0 1px 4px #17385808;pointer-events:auto}
+.map-location-label.label-right{left:26px}
+.map-location-label.label-left{right:26px}
+.map-cluster-count{position:absolute;inset:-2px;display:grid;place-content:center;border-radius:50%;border:2px solid #fff;background:var(--ink);box-shadow:0 0 0 5px #17385818,0 2px 6px #17385826;color:white;font:800 14px/1 var(--font);font-variant-numeric:tabular-nums}
+.map-cluster:hover .map-cluster-count,.map-cluster:focus-visible .map-cluster-count{background:var(--blue);box-shadow:0 0 0 6px #b78a2c44}
+.birth-map .family-map-tooltip{width:max-content;min-width:200px;max-width:min(310px,calc(100vw - 50px));max-height:280px;overflow:auto;overscroll-behavior:contain;white-space:normal;padding:12px 16px;border:1px solid var(--gold-soft);border-radius:15px;box-shadow:0 6px 20px #17385826;background:var(--ink);color:white;font:400 14px/1.45 var(--font)}
+.birth-map .family-map-tooltip.leaflet-tooltip-top:before{border-top-color:var(--ink)}
+.birth-map .family-map-tooltip.leaflet-tooltip-bottom:before{border-bottom-color:var(--ink)}
+.map-relatives strong{display:block;font-size:15px;font-weight:800}
+.map-relatives ul{margin:5px 0 13px;padding-left:17px}
+.map-relatives ul:last-child{margin-bottom:0}
+.birth-map .family-map-popup .leaflet-popup-content-wrapper{border-radius:16px;font:400 14px/1.5 var(--font);color:var(--ink);box-shadow:0 6px 20px #17385820}
+.birth-map .family-map-popup .leaflet-popup-close-button{font-size:24px;padding-top:4px}
+.maps-hint{margin:17px 6px 0;color:var(--muted);font-size:14px;line-height:1.6}
+.map-directory{margin:13px 6px 0;font-size:14px;color:var(--muted)}
+.map-directory summary{cursor:pointer;width:fit-content;text-decoration:underline;text-underline-offset:3px}
+.map-directory-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:22px;padding:24px;border:1px solid var(--line);border-radius:20px;background:#ffffff8c}
+.map-directory-grid h3{margin:0 0 5px;color:var(--ink);font-size:16px}
+.map-directory-grid ul{margin:0;padding-left:18px}
+@media(max-width:900px){.birth-maps-grid{grid-template-columns:1fr}.birth-map{height:410px}.map-directory-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.family-maps{margin-top:36px}.maps-intro h2{font-size:27px}.maps-intro p{font-size:16px}.birth-maps-grid{gap:20px}.map-card-header{padding:16px}.map-card-header h3{font-size:18px}.map-reset span{display:none}.map-reset{width:38px;padding:7px}.birth-map{height:370px}.map-directory-grid{grid-template-columns:1fr;padding:18px}.maps-hint{font-size:13px}}
+@media print{.family-maps .birth-maps-grid,.maps-hint{display:none}.map-directory-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.map-directory>summary{display:none}}
 .family-footer{padding-top:21px;display:flex;gap:10px;align-items:center;justify-content:center;color:var(--muted)}
 .footer-sprout{color:var(--gold);font-size:20px}
 .family-skip{position:fixed;top:12px;left:12px;z-index:5;transform:translateY(-150%);padding:12px 18px;background:var(--ink);color:#fff;border-radius:20px}

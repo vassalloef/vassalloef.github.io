@@ -139,7 +139,7 @@
   // Touch uses native scrolling. Mouse dragging supplements scrollbars/trackpads.
   let drag = null;
   viewport.addEventListener('pointerdown', event => {
-    if (event.pointerType !== 'mouse' || event.button !== 0 || event.target.closest('button, a')) return;
+    if (event.pointerType !== 'mouse' || event.button !== 0 || event.target.closest('button, a, .person[data-note]')) return;
     viewport.focus({preventScroll: true});
     drag = {x: event.clientX, y: event.clientY, left: viewport.scrollLeft, top: viewport.scrollTop};
     viewport.setPointerCapture(event.pointerId);
@@ -202,6 +202,7 @@
   }
 
   function showPlace(flag) {
+    hidePersonNote();
     clearTimeout(placeTimer);
     if (placeFlag !== flag) { hidePlace(); placeFlag = flag; }
     flag.setAttribute('aria-expanded', 'true');
@@ -236,6 +237,114 @@
   document.addEventListener('keydown', event => { if (event.key === 'Escape') hidePlace(); });
   document.addEventListener('scroll', positionPlace, true);
   window.addEventListener('resize', hidePlace);
+
+  // Personal notes belong to the card surface; date and flag controls keep their own details.
+  const notePanel = document.querySelector('.person-note-panel');
+  const noteBody = notePanel.querySelector('.person-note-body');
+  let noteCard = null;
+  let notePinned = false;
+  let noteTimer;
+  let restoringNoteFocus = false;
+
+  function hidePersonNote(restoreFocus = false) {
+    clearTimeout(noteTimer);
+    const card = noteCard;
+    if (card) delete card.dataset.noteOpen;
+    notePanel.hidden = true;
+    noteCard = null;
+    notePinned = false;
+    if (restoreFocus && card) {
+      restoringNoteFocus = true;
+      card.focus({preventScroll: true});
+      restoringNoteFocus = false;
+    }
+  }
+
+  function positionPersonNote() {
+    if (!noteCard) return;
+    const anchor = noteCard.getBoundingClientRect();
+    const frame = viewport.getBoundingClientRect();
+    if (noteCard.closest('.ancestor-branch').hidden || anchor.bottom < Math.max(0, frame.top) || anchor.top > Math.min(window.innerHeight, frame.bottom) || anchor.right < frame.left || anchor.left > frame.right) {
+      hidePersonNote();
+      return;
+    }
+    const box = notePanel.getBoundingClientRect();
+    let left = anchor.right + 12;
+    if (left + box.width > window.innerWidth - 12) left = anchor.left - box.width - 12;
+    left = Math.max(12, Math.min(window.innerWidth - box.width - 12, left));
+    const top = Math.max(12, Math.min(window.innerHeight - box.height - 12, anchor.top));
+    notePanel.style.left = `${left}px`;
+    notePanel.style.top = `${top}px`;
+  }
+
+  function showPersonNote(card, focusPanel = false) {
+    clearTimeout(noteTimer);
+    hidePlace();
+    if (card !== noteCard) {
+      hidePersonNote();
+      noteCard = card;
+      card.dataset.noteOpen = 'true';
+      notePanel.querySelector('#person-note-name').textContent = card.querySelector('h2').textContent;
+      noteBody.replaceChildren(...card.dataset.note.split(/\n\s*\n/).map(text => {
+        const paragraph = document.createElement('p');
+        paragraph.textContent = text;
+        return paragraph;
+      }));
+      noteBody.scrollTop = 0;
+    }
+    notePanel.hidden = false;
+    positionPersonNote();
+    if (focusPanel && noteCard) notePanel.focus({preventScroll: true});
+  }
+
+  function scheduleNoteHide() {
+    clearTimeout(noteTimer);
+    if (!notePinned && document.activeElement !== noteCard && !notePanel.contains(document.activeElement)) noteTimer = setTimeout(hidePersonNote, 180);
+  }
+
+  const isNoteControl = target => target.closest('button, a, .person-dates');
+  document.querySelectorAll('.person[data-note]').forEach(card => {
+    const hover = event => {
+      if (event.pointerType !== 'mouse' || drag) return;
+      if (isNoteControl(event.target)) { if (noteCard === card) hidePersonNote(); return; }
+      showPersonNote(card);
+    };
+    card.addEventListener('pointerover', hover);
+    card.addEventListener('pointermove', hover);
+    card.addEventListener('pointerleave', scheduleNoteHide);
+    card.addEventListener('focus', () => { if (!restoringNoteFocus) showPersonNote(card); });
+    card.addEventListener('blur', event => {
+      if (notePanel.contains(event.relatedTarget)) return;
+      if (isNoteControl(event.relatedTarget || document.body)) hidePersonNote();
+      else scheduleNoteHide();
+    });
+    card.addEventListener('click', event => {
+      if (isNoteControl(event.target)) return;
+      if (noteCard === card && notePinned) { hidePersonNote(); return; }
+      showPersonNote(card);
+      notePinned = true;
+    });
+    card.addEventListener('keydown', event => {
+      if (event.target !== card || !['Enter', ' '].includes(event.key)) return;
+      event.preventDefault();
+      showPersonNote(card, true);
+      notePinned = true;
+    });
+  });
+  notePanel.addEventListener('pointerenter', () => clearTimeout(noteTimer));
+  notePanel.addEventListener('pointerleave', scheduleNoteHide);
+  notePanel.addEventListener('focusout', event => { if (!notePanel.contains(event.relatedTarget)) scheduleNoteHide(); });
+  notePanel.querySelector('.person-note-close').addEventListener('click', () => hidePersonNote(true));
+  document.addEventListener('pointerdown', event => {
+    if (noteCard && !noteCard.contains(event.target) && !notePanel.contains(event.target)) hidePersonNote();
+  });
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && noteCard) hidePersonNote(notePanel.contains(document.activeElement));
+  });
+  document.addEventListener('scroll', event => { if (!notePanel.contains(event.target)) positionPersonNote(); }, true);
+  branchButtons.forEach(button => button.addEventListener('click', () => hidePersonNote()));
+  [zoomIn, zoomOut, document.querySelector('.fit-tree')].forEach(button => button.addEventListener('click', () => hidePersonNote()));
+  window.addEventListener('resize', () => hidePersonNote());
 
   document.querySelector('.tree-toolbar').hidden = false;
   document.querySelector('.tree-hint').hidden = false;

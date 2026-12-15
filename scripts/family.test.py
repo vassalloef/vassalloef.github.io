@@ -2,7 +2,7 @@
 """Regression checks for dates transcribed in several languages and deep trees."""
 import unittest
 import json
-from check_family import validate_family
+from check_family import validate_family, validate_regions
 from import_familysearch import EDITS, exact_date, curate_people
 import import_maternal_familysearch as maternal
 from family_research import raw_archive
@@ -117,11 +117,12 @@ class MaternalResearch(unittest.TestCase):
         self.assertNotIn('birthDate', self.people['fs-g2b5-ky9'])
         self.assertNotIn('birthDate', self.people['fs-gf29-1df'])
         self.assertEqual(self.people['fs-g7yp-d33']['birthCountry'], 'IT')
-        self.assertEqual(self.people['fs-pm1g-bcg']['birthCountry'], 'IT')
+        self.assertEqual(self.people['fs-pm1g-bcg']['birthCountry'], 'BE')
         for key in ['fs-gh43-vrz', 'fs-g8s5-wxk', 'fs-g8s5-717']:
             self.assertEqual(self.people[key]['birthCountry'], 'ES')
         self.assertNotIn('birthPlace', self.people['fs-g7yp-d33'])
-        self.assertNotIn('birthPlace', self.people['fs-pm1g-bcg'])
+        self.assertEqual(self.people['fs-pm1g-bcg']['birthPlace'], 'Hansbeke, Flandes Oriental')
+        self.assertEqual(self.profiles['PM1G-BCG']['birth']['place'], '')
         self.assertEqual(self.profiles['G7YP-D33']['birth']['place'], '')
         archive = raw_archive(self.profiles, self.people)
         for profile in self.profiles.values():
@@ -129,6 +130,83 @@ class MaternalResearch(unittest.TestCase):
         self.assertIn('aproximadamente 1780', archive)
         self.assertIn('la Cruz Verón', archive)
         self.assertIn('GQGG-7MQ', archive)
+
+    def test_documentary_supplement_overrides_snapshot_without_inventing_dates_or_parents(self):
+        delfina = self.people['delfina']
+        self.assertEqual(delfina['birthDate'], '1890-07-20')
+        self.assertEqual(delfina['deathDate'], '1981-06-20')
+        self.assertEqual(delfina['birthPlace'], 'Empedrado, Corrientes')
+        for key, name in [('fs-pm1g-bcg', 'Pedro Van de Voorde'), ('fs-pm1p-n7k', 'María Matilde D’haenens')]:
+            person = self.people[key]
+            self.assertEqual(person['name'], name)
+            self.assertEqual(person['birthCountry'], 'BE')
+        self.assertEqual(self.profiles['LCZC-NHK']['death']['date'], '1950')
+        self.assertEqual(maternal.prepare({'root': self.family['root'], 'people': self.people}, self.profiles, self.original, self.edits), self.people)
+
+    def test_supplement_notes_preserve_identity_context_and_previous_personal_notes(self):
+        supplement = json.loads((maternal.DOCS / 'silvia-zampa-research-2026-12-15.json').read_text())
+        notes = json.loads((maternal.ROOT / 'data/family_notes.json').read_text())
+        labels = {'es': {'biography': '', 'context': 'Contexto: ', 'inference': 'Inferencia: '}, 'en': {'biography': '', 'context': 'Context: ', 'inference': 'Inference: '}}
+        for record in supplement['people']:
+            if record['action'] == 'add':
+                continue
+            key = self.edits['supplementLocalIds'][record['key']]
+            if record['child_key']:
+                child = self.people[self.edits['supplementLocalIds'][record['child_key']]]
+                self.assertIn(key, [child.get('father'), child.get('mother')])
+            for fact in record['facts']:
+                if record['facts'].index(fact) in self.edits['supersededSupplementFacts']['silvia-zampa-research-2026-12-15.json'].get(record['key'], []):
+                    for lang in ('es', 'en'):
+                        self.assertNotIn(labels[lang][fact['kind']] + fact[lang], notes[key][lang])
+                    continue
+                for lang in ('es', 'en'):
+                    text = labels[lang][fact['kind']] + fact[lang]
+                    self.assertEqual(notes[key][lang].count(text), 1)
+        for key in ('luis-bravo', 'santiago-zampa'):
+            self.assertIn('a unos 3 km entre sí', notes[key]['es'])
+        self.assertIn('desertó en 1814', notes['fs-g451-7d6']['es'])
+
+    def test_country_regions_only_include_relatives_whose_town_is_unknown(self):
+        _, mapped = validate_regions(self.family)
+        unknown = {'fs-pm1p-n7k', 'bruno-dhaenens', 'coleta-bultinck', 'benedictus-dominicus-van-de-voorde', 'theresia-teirlinck', 'joannes-de-weert', 'joanna-catharina-plets'}
+        self.assertEqual(mapped, dict.fromkeys(unknown, 'country-be'))
+        # A future known town must leave the country-only group automatically.
+        family = json.loads(json.dumps(self.family))
+        family['people']['fs-pm1p-n7k']['birthPlace'] = 'Documented town'
+        _, mapped = validate_regions(family)
+        self.assertEqual(mapped, dict.fromkeys(unknown - {'fs-pm1p-n7k'}, 'country-be'))
+
+    def test_belgian_records_extend_complete_couples_and_preserve_date_precision(self):
+        ids = self.edits['belgianSupplementLocalIds']
+        p = self.people
+        self.assertEqual(p[ids['pedro']]['birthDate'], '1855-03-05')
+        self.assertEqual(p[ids['matilde']]['birthDate'], '1857-01')
+        self.assertNotIn('birthPlace', p[ids['matilde']])
+        self.assertEqual(p[ids['juan']]['birthDate'], '1823-07-20')
+        self.assertEqual(p[ids['bruno']]['deathDate'], '1871-12-01')
+        self.assertEqual(p[ids['henricus']]['birthDate'], '1793-11-17')
+        self.assertEqual(p[ids['marieweert']]['birthDate'], '1791-08-05')
+        for key in ('francies', 'gyssels'):
+            self.assertNotIn('birthDate', p[ids[key]])
+            self.assertNotIn('birthYear', p[ids[key]])
+            self.assertNotIn('father', p[ids[key]])
+            self.assertNotIn('mother', p[ids[key]])
+        for key in ('bruno', 'coleta', 'benedictus', 'teirlinck', 'jweert', 'plets'):
+            self.assertEqual(p[ids[key]]['birthCountry'], 'BE')
+            self.assertNotIn('birthPlace', p[ids[key]])
+        self.assertEqual(len(self.edits['additionalPeople']), 12)
+        for child, father, mother in [('pedro', 'juan', 'virginia'), ('matilde', 'bruno', 'coleta'), ('juan', 'henricus', 'marieweert'), ('virginia', 'francies', 'gyssels'), ('henricus', 'benedictus', 'teirlinck'), ('marieweert', 'jweert', 'plets')]:
+            self.assertEqual(p[ids[child]]['father'], ids[father])
+            self.assertEqual(p[ids[child]]['mother'], ids[mother])
+        supplement = json.loads((maternal.DOCS / 'belgian-branch-research-2026-12-15.json').read_text())
+        notes = json.loads((maternal.ROOT / 'data/family_notes.json').read_text())
+        for record in supplement['people']:
+            if record['key'] not in ids:
+                self.assertFalse(any(person['name'] == record['set']['name'] for person in p.values()))
+                continue
+            for fact in record['facts']:
+                for lang in ('es', 'en'):
+                    self.assertEqual(notes[ids[record['key']]][lang].count(fact[lang]), 1)
 
 
 if __name__ == '__main__':

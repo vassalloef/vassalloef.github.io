@@ -1,0 +1,1280 @@
+{
+  "scope": "Silvia Zampa y sus antepasados directos",
+  "snapshot_date": "2026-12-15",
+  "languages": [
+    "es",
+    "en"
+  ],
+  "rules": [
+    "Aplicar solo a Silvia Zampa y sus antepasados directos. Las claves del documento son locales. Resolver cada ficha por nombre y vínculo con el hijo indicado. Conservar los identificadores y enlaces existentes, incluso si cambia el apellido.",
+    "Modificar únicamente los campos de set. expected identifica el valor visible al revisar la web. Si ya coincide con el propuesto, no repetir la operación. Si aparece un tercer valor, conservarlo hasta cotejar la fuente. Un campo ausente se conserva en una ficha existente y queda vacío en una nueva.",
+    "Usar fechas civiles sin conversión de zona horaria. Mostrar los años estimados con «c.» o «hacia». Si la interfaz solo admite fechas exactas, dejar el año estimado en una nota. No inventar el 1 de enero. Las banderas indican geografía actual. Los cambios de soberanía van en los textos.",
+    "Para las altas, comprobar primero si ya hay un padre o una madre compatible. child_key señala a la persona de la que el registro es progenitor. El rol de parentesco no acredita un matrimonio. No deducir apellidos, países ni fechas por los datos de los hijos.",
+    "Agregar cada fact una sola vez en su idioma. Las referencias y notas de edición son internas. No reemplazar textos que el agente ya haya incorporado. Conservar los matices de las inferencias y presentar el contexto del apellido como tal. No mostrar el contexto de homónimos como biografía.",
+    "Los nombres de búsqueda son para cotejo interno. No crear personas nuevas por traducciones, errores de transcripción o variantes de un apellido. En particular, la forma antigua Domenero se conserva solo para identificar la ficha."
+  ],
+  "people": [
+    {
+      "key": "silvia",
+      "match": "Silvia Zampa",
+      "action": "facts",
+      "child_key": null,
+      "expected": {},
+      "set": {},
+      "sources": [],
+      "editor_note": "",
+      "search_variants": [],
+      "facts": [
+        {
+          "kind": "inference",
+          "sources": [
+            "WEB",
+            "NO",
+            "M1",
+            "CH"
+          ],
+          "es": "Tres familias de las que desciende figuran en la nómina de 1878 de Resistencia. Allí aparecen como Zampa, Bravo y Chilisi.",
+          "en": "Three of her ancestral families appear on the 1878 Resistencia roster under the names Zampa, Bravo and Chilisi."
+        },
+        {
+          "kind": "biography",
+          "sources": [
+            "WEB",
+            "CE",
+            "M1"
+          ],
+          "es": "Su abuela paterna, Delfina, nació en Corrientes y era hija de dos inmigrantes belgas.",
+          "en": "Her paternal grandmother, Delfina, was born in Corrientes to two Belgian immigrants."
+        }
+      ]
+    },
+    {
+      "key": "francisco",
+      "match": "Francisco Teodoro Zampa",
+      "action": "facts",
+      "child_key": "silvia",
+      "expected": {},
+      "set": {},
+      "sources": [],
+      "editor_note": "",
+      "search_variants": [],
+      "facts": [
+        {
+          "kind": "biography",
+          "sources": [
+            "WEB",
+            "M1"
+          ],
+          "es": "Su padre era un agricultor de Pagnacco y su madre, una costurera correntina de padres belgas.",
+          "en": "His father was a farmer from Pagnacco. His mother was a seamstress from Corrientes whose parents came from Belgium."
+        }
+      ]
+    },
+    {
+      "key": "delfina",
+      "match": "Delfina Van de Voorde",
+      "action": "update",
+      "child_key": "francisco",
+      "expected": {
+        "birth": "1890",
+        "death": "1950",
+        "birthplace": "Laguna Blanca, Chaco, Argentina"
+      },
+      "set": {
+        "birth": "1890-07-20",
+        "death": "1981-06-20",
+        "birthplace": {
+          "es": "Empedrado, Corrientes, Argentina",
+          "en": "Empedrado, Corrientes, Argentina",
+          "country": "AR"
+        }
+      },
+      "sources": [
+        "M1",
+        "DE",
+        "CE",
+        "M3"
+      ],
+      "editor_note": "Conservar el nombre y la bandera argentina. El día y mes de nacimiento proceden de la defunción, el lugar del matrimonio. No se localizó la partida natal. La muerte se inscribió el 22 de junio. El 20 es la fecha del fallecimiento.",
+      "search_variants": [
+        "Delfina Vandevoorde de Zampa"
+      ],
+      "facts": [
+        {
+          "kind": "biography",
+          "sources": [
+            "CE"
+          ],
+          "es": "A los cuatro años vivía en la zona rural de Empedrado con sus padres y su hermano Ireneo, los tres nacidos en Bélgica.",
+          "en": "At four, she lived in rural Empedrado with her parents and her brother Ireneo, all three born in Belgium."
+        },
+        {
+          "kind": "biography",
+          "sources": [
+            "M1",
+            "M2"
+          ],
+          "es": "Era costurera. Se casó con Santiago Zampa en Resistencia el 22 de febrero de 1908, a los 17 años.",
+          "en": "She was a seamstress. She married Santiago Zampa in Resistencia on February 22, 1908, at age 17."
+        },
+        {
+          "kind": "biography",
+          "sources": [
+            "M3"
+          ],
+          "es": "El acta de casamiento conserva su firma junto a las de Santiago y su padre, Pedro.",
+          "en": "Her marriage record preserves her signature alongside those of Santiago and her father, Pedro."
+        },
+        {
+          "kind": "biography",
+          "sources": [
+            "DE"
+          ],
+          "es": "Murió en el Sanatorio Centenario de Resistencia, un mes antes de cumplir 91 años.",
+          "en": "She died at Sanatorio Centenario in Resistencia, one month before her 91st birthday."
+        }
+      ]
+    },
+    {
+      "key": "pedro",
+      "match": "Pedro Vandervorde",
+      "action": "update",
+      "child_key": "delfina",
+      "expected": {
+        "name": "Pedro Vandervorde",
+        "birthplace": "Italy"
+      },
+      "set": {
+        "name": "Pedro Van de Voorde",
+        "birth": {
+          "year": 1855,
+          "approximate": true
+        },
+        "birthplace": {
+          "es": "Bélgica",
+          "en": "Belgium",
+          "country": "BE"
+        }
+      },
+      "sources": [
+        "CE",
+        "M1",
+        "EL",
+        "M3"
+      ],
+      "editor_note": "Año estimado por edad en el censo de 1895 y en el acta de Elena. Usar solo la bandera belga. La firma de 1908 apoya la grafía separada.",
+      "search_variants": [
+        "Pedro Vandervorde",
+        "Pedro Vandevoorde"
+      ],
+      "facts": [
+        {
+          "kind": "biography",
+          "sources": [
+            "CE"
+          ],
+          "es": "En 1895 trabajaba como agricultor en la zona rural de Empedrado, Corrientes.",
+          "en": "In 1895 he farmed in rural Empedrado, Corrientes."
+        },
+        {
+          "kind": "biography",
+          "sources": [
+            "M1",
+            "M2",
+            "M3"
+          ],
+          "es": "En 1908 dio su consentimiento para que su hija Delfina, de 17 años, se casara y firmó el acta con los novios.",
+          "en": "In 1908 he consented to the marriage of his 17-year-old daughter Delfina and signed the record with the couple."
+        },
+        {
+          "kind": "biography",
+          "sources": [
+            "EL"
+          ],
+          "es": "Al registrar a su hija Elena dejó por escrito los nombres de los cuatro abuelos de la niña.",
+          "en": "When he registered his daughter Elena’s birth, he gave the names of all four grandparents."
+        }
+      ]
+    },
+    {
+      "key": "matilde",
+      "match": "María Matilde Domenero",
+      "action": "update",
+      "child_key": "delfina",
+      "expected": {
+        "name": "María Matilde Domenero",
+        "birthplace": "Italy"
+      },
+      "set": {
+        "name": "María Matilde d’Haenens",
+        "birth": {
+          "year": 1857,
+          "approximate": true
+        },
+        "birthplace": {
+          "es": "Bélgica",
+          "en": "Belgium",
+          "country": "BE"
+        }
+      },
+      "sources": [
+        "CE",
+        "M1",
+        "EL",
+        "DE"
+      ],
+      "editor_note": "Año estimado por edad en el censo de 1895 y en el acta de Elena. Usar solo la bandera belga. Grafía de trabajo tomada del acta de Elena. La forma legal belga y el uso de mayúsculas siguen pendientes. No publicar Domenero como apellido alternativo acreditado.",
+      "search_variants": [
+        "María Matilde Domenero",
+        "María Matilde Dehaenns",
+        "María Matilde D’Haenens"
+      ],
+      "facts": [
+        {
+          "kind": "biography",
+          "sources": [
+            "CE",
+            "M1"
+          ],
+          "es": "Su hijo Ireneo nació en Bélgica y su hija Delfina en Empedrado, Corrientes.",
+          "en": "Her son Ireneo was born in Belgium and her daughter Delfina in Empedrado, Corrientes."
+        },
+        {
+          "kind": "biography",
+          "sources": [
+            "CE"
+          ],
+          "es": "En 1895 declaró cuatro hijos y trece años de matrimonio con Pedro.",
+          "en": "In the 1895 census she reported four children and thirteen years of marriage."
+        },
+        {
+          "kind": "inference",
+          "sources": [
+            "CE",
+            "IR",
+            "ID",
+            "DE",
+            "M1"
+          ],
+          "es": "Si la familia viajó junta, habría emigrado entre el nacimiento de Ireneo en Bélgica, hacia 1883, y el de Delfina en Corrientes, en 1890.",
+          "en": "If the family traveled together, they likely migrated between Ireneo’s birth in Belgium around 1883 and Delfina’s in Corrientes in 1890."
+        }
+      ]
+    },
+    {
+      "key": "juan",
+      "match": null,
+      "action": "add",
+      "child_key": "pedro",
+      "expected": {},
+      "set": {
+        "name": "Juan Bautista Van de Voorde",
+        "parent_role": "father"
+      },
+      "sources": [
+        "EL"
+      ],
+      "editor_note": "Nombre en castellano según el documento argentino. Sin fechas ni lugar de nacimiento documentados. Identificar por la relación, nunca solo por el nombre.",
+      "search_variants": [],
+      "facts": []
+    },
+    {
+      "key": "virginia",
+      "match": null,
+      "action": "add",
+      "child_key": "pedro",
+      "expected": {},
+      "set": {
+        "name": "Virginia",
+        "parent_role": "mother"
+      },
+      "sources": [
+        "EL"
+      ],
+      "editor_note": "Solo el nombre. Posible lectura del apellido «Van Hesel» o «Van Hezel», pendiente. Sin fechas ni lugar de nacimiento documentados. Identificar por la relación, nunca solo por el nombre.",
+      "search_variants": [],
+      "facts": []
+    },
+    {
+      "key": "bruno",
+      "match": null,
+      "action": "add",
+      "child_key": "matilde",
+      "expected": {},
+      "set": {
+        "name": "Bruno d’Haenens",
+        "parent_role": "father"
+      },
+      "sources": [
+        "EL"
+      ],
+      "editor_note": "Misma grafía provisional que para su hija. Sin fechas ni lugar de nacimiento documentados. Identificar por la relación, nunca solo por el nombre.",
+      "search_variants": [],
+      "facts": []
+    },
+    {
+      "key": "coleta",
+      "match": null,
+      "action": "add",
+      "child_key": "matilde",
+      "expected": {},
+      "set": {
+        "name": "Coleta",
+        "parent_role": "mother"
+      },
+      "sources": [
+        "EL"
+      ],
+      "editor_note": "Solo el nombre. La lectura «Bultine» no está confirmada. Sin fechas ni lugar de nacimiento documentados. Identificar por la relación, nunca solo por el nombre.",
+      "search_variants": [],
+      "facts": []
+    },
+    {
+      "key": "santiago",
+      "match": "Santiago Zampa",
+      "action": "facts",
+      "child_key": "francisco",
+      "expected": {},
+      "set": {},
+      "sources": [
+        "GI",
+        "GN",
+        "F67",
+        "M1",
+        "WEB"
+      ],
+      "editor_note": "Conservar 1873-08-01 y 1969-07-11. La fecha de muerte es la del árbol. El nombre italiano sirve para buscar registros. La crónica de 1967 le atribuye 93 años y el acta de 1908, 32. Del nacimiento se deducen 94 y 34 respectivamente.",
+      "search_variants": [
+        "Giacomo Zampa"
+      ],
+      "facts": [
+        {
+          "kind": "biography",
+          "sources": [
+            "GN",
+            "GI",
+            "M3"
+          ],
+          "es": "En Pagnacco fue registrado como Giacomo Zampa. En su acta de casamiento argentina firmó Santiago Zampa.",
+          "en": "He was recorded as Giacomo Zampa in Pagnacco. On his Argentine marriage record he signed Santiago Zampa."
+        },
+        {
+          "kind": "inference",
+          "sources": [
+            "GI",
+            "GP",
+            "NO"
+          ],
+          "es": "Todo indica que José era su mellizo. Ambos figuran con los mismos padres y nacieron en Pagnacco el 1 de agosto de 1873.",
+          "en": "José appears to have been his twin. Both records name the same parents and give the same birth date and place, August 1, 1873, in Pagnacco."
+        },
+        {
+          "kind": "biography",
+          "sources": [
+            "GI",
+            "NO"
+          ],
+          "es": "Tenía cuatro años cuando llegó a Resistencia en 1878 con sus padres y sus hermanos Catalina y José.",
+          "en": "He was four when he arrived in Resistencia in 1878 with his parents and siblings Catalina and José."
+        },
+        {
+          "kind": "biography",
+          "sources": [
+            "GI",
+            "GP",
+            "NO"
+          ],
+          "es": "Quince años después de emigrar, él y José aún figuraban en las listas de reclutamiento de Udine de 1893.",
+          "en": "Fifteen years after emigrating, he and José still appeared on the 1893 conscription lists in Udine."
+        },
+        {
+          "kind": "biography",
+          "sources": [
+            "M1"
+          ],
+          "es": "En 1908 trabajaba como agricultor y se casó con Delfina Van de Voorde en Resistencia.",
+          "en": "In 1908 he worked as a farmer and married Delfina Van de Voorde in Resistencia."
+        },
+        {
+          "kind": "biography",
+          "sources": [
+            "F67"
+          ],
+          "es": "En 1967 apenas recordaba el desembarco, pero sí cómo las primeras chozas de Resistencia dieron paso a casas y edificios.",
+          "en": "In 1967 he barely remembered landing, but vividly recalled houses and larger buildings replacing Resistencia’s first huts."
+        },
+        {
+          "kind": "biography",
+          "sources": [
+            "F67",
+            "GI"
+          ],
+          "es": "En su cumpleaños 94, en Colonia San Miguel, brindó por su salud y prometió asistir al 90.º aniversario de Resistencia.",
+          "en": "On his 94th birthday in Colonia San Miguel, he raised a glass to his own health and promised to attend Resistencia’s 90th anniversary."
+        }
+      ]
+    },
+    {
+      "key": "antonio",
+      "match": "Antonio Zampa",
+      "action": "facts",
+      "child_key": "santiago",
+      "expected": {},
+      "set": {},
+      "sources": [],
+      "editor_note": "Mantener el lugar con la precisión actual. Pagnacco es el lugar de nacimiento de sus hijos. La nota de 1969 no es prueba de su defunción.",
+      "search_variants": [],
+      "facts": [
+        {
+          "kind": "context",
+          "sources": [
+            "WEB",
+            "UD"
+          ],
+          "es": "Cuando nació en 1835, la zona de Udine pertenecía al Reino Lombardo-Véneto, bajo dominio austríaco.",
+          "en": "When he was born in 1835, the Udine area was part of the Austrian-ruled Kingdom of Lombardy–Venetia."
+        },
+        {
+          "kind": "biography",
+          "sources": [
+            "NO"
+          ],
+          "es": "Llegó a Resistencia en 1878 con Dominga Franzolini y sus tres hijos, Catalina, Santiago y José.",
+          "en": "He arrived in Resistencia in 1878 with Dominga Franzolini and their three children, Catalina, Santiago and José."
+        }
+      ]
+    },
+    {
+      "key": "domenica",
+      "match": "Doménica Franzolini",
+      "action": "facts",
+      "child_key": "santiago",
+      "expected": {},
+      "set": {},
+      "sources": [],
+      "editor_note": "",
+      "search_variants": [
+        "Domenica Franzolini",
+        "Dominga Franzolini"
+      ],
+      "facts": [
+        {
+          "kind": "context",
+          "sources": [
+            "WEB",
+            "UD"
+          ],
+          "es": "Nació en 1837, casi treinta años antes de que Udine se incorporara al Reino de Italia en 1866.",
+          "en": "She was born in 1837, nearly thirty years before Udine joined the Kingdom of Italy in 1866."
+        },
+        {
+          "kind": "biography",
+          "sources": [
+            "GI",
+            "GP",
+            "NO",
+            "M1"
+          ],
+          "es": "En los registros de sus hijos en Italia figura como Domenica y en los documentos argentinos como Dominga.",
+          "en": "Her children’s Italian records call her Domenica. Argentine records call her Dominga."
+        },
+        {
+          "kind": "biography",
+          "sources": [
+            "WEB",
+            "DO"
+          ],
+          "es": "Su madre, Anna, y su esposo, Antonio, compartían el apellido Zampa.",
+          "en": "Her mother, Anna, and her husband, Antonio, shared the surname Zampa."
+        }
+      ]
+    },
+    {
+      "key": "anna",
+      "match": "Anna Zampa",
+      "action": "facts",
+      "child_key": "domenica",
+      "expected": {},
+      "set": {},
+      "sources": [],
+      "editor_note": "Conservar su vínculo con Doménico Franzolini. Mantener separada de la Anna Zampa que aparece en la ficha militar de Luigi Bravo.",
+      "search_variants": [],
+      "facts": [
+        {
+          "kind": "context",
+          "sources": [
+            "AN",
+            "UD",
+            "UN"
+          ],
+          "es": "Nació en Pagnacco en octubre de 1806, el mismo año en que el Friul pasó al Reino de Italia de Napoleón.",
+          "en": "She was born in Pagnacco in October 1806, the year Friuli became part of Napoleon’s Kingdom of Italy."
+        },
+        {
+          "kind": "context",
+          "sources": [
+            "AN",
+            "ZA"
+          ],
+          "es": "En su municipio, Pagnacco, el apellido Zampa ya aparece en una referencia a un testamento de 1468.",
+          "en": "In her home municipality of Pagnacco, a reference to a 1468 will already records the surname Zampa."
+        }
+      ]
+    },
+    {
+      "key": "domenico",
+      "match": "Doménico Franzolini",
+      "action": "facts",
+      "child_key": "domenica",
+      "expected": {},
+      "set": {},
+      "sources": [],
+      "editor_note": "Conservar el año estimado de 1804. El índice de defunción lo identifica por su esposa y sus padres.",
+      "search_variants": [
+        "Domenico Franzolini"
+      ],
+      "facts": [
+        {
+          "kind": "context",
+          "sources": [
+            "WEB",
+            "DO",
+            "UN",
+            "UD"
+          ],
+          "es": "En el transcurso de su vida, su Friul natal pasó del dominio austríaco al napoleónico, volvió a Austria y se incorporó a Italia.",
+          "en": "During his lifetime, his part of Friuli passed from Austrian to Napoleonic rule, returned to Austria and became part of Italy."
+        },
+        {
+          "kind": "context",
+          "sources": [
+            "WEB",
+            "ZA"
+          ],
+          "es": "Su pueblo natal, Zampis, se llama Çampis en friulano. Allí es especialmente frecuente el apellido de su esposa, Zampa.",
+          "en": "His birthplace, Zampis, is called Çampis in Friulian. His wife’s surname, Zampa, is particularly common there."
+        }
+      ]
+    },
+    {
+      "key": "bernardino",
+      "match": "Bernardino Zampa",
+      "action": "facts",
+      "child_key": "anna",
+      "expected": {},
+      "set": {},
+      "sources": [
+        "AN",
+        "MA"
+      ],
+      "editor_note": "No cambiar el nombre ni crear otro padre. El índice de Anna dice Bernardo y el de Marianna dice Bernardino. Verificar los originales antes de unificar las dos familias.",
+      "search_variants": [
+        "Bernardo Zampa"
+      ],
+      "facts": [
+        {
+          "kind": "biography",
+          "sources": [
+            "AN"
+          ],
+          "es": "En el índice del nacimiento de su hija Anna, en 1806, su nombre figura como Bernardo.",
+          "en": "The index of his daughter Anna’s 1806 birth lists his name as Bernardo."
+        }
+      ]
+    },
+    {
+      "key": "bon",
+      "match": "Doménica Bon",
+      "action": "facts",
+      "child_key": "anna",
+      "expected": {},
+      "set": {},
+      "sources": [],
+      "editor_note": "",
+      "search_variants": [
+        "Domenica Bon"
+      ],
+      "facts": [
+        {
+          "kind": "context",
+          "sources": [
+            "WEB",
+            "UN",
+            "UD"
+          ],
+          "es": "Hacia 1790, cuando se estima que nació, su pueblo de Plaino todavía pertenecía a la República de Venecia.",
+          "en": "Around 1790, her estimated year of birth, Plaino was still part of the Republic of Venice."
+        }
+      ]
+    },
+    {
+      "key": "rosa",
+      "match": "Rosa Fabris",
+      "action": "keep",
+      "child_key": "domenico",
+      "expected": {},
+      "set": {},
+      "sources": [
+        "DO"
+      ],
+      "editor_note": "El índice de defunción de su hijo confirma su nombre. No precisar más su lugar de nacimiento.",
+      "search_variants": [],
+      "facts": []
+    },
+    {
+      "key": "gfr",
+      "match": "Giuseppe Franzolini",
+      "action": "keep",
+      "child_key": "domenico",
+      "expected": {},
+      "set": {},
+      "sources": [
+        "DO"
+      ],
+      "editor_note": "El índice de defunción de su hijo confirma su nombre.",
+      "search_variants": [],
+      "facts": []
+    },
+    {
+      "key": "cecilia",
+      "match": "Cecilia Josefina Bravo",
+      "action": "facts",
+      "child_key": "silvia",
+      "expected": {},
+      "set": {},
+      "sources": [],
+      "editor_note": "",
+      "search_variants": [],
+      "facts": [
+        {
+          "kind": "inference",
+          "sources": [
+            "WEB",
+            "NO",
+            "CH"
+          ],
+          "es": "Sus abuelos paternos, Luis Bravo y María Chilese, aparecen de chicos en la misma nómina de colonos de 1878.",
+          "en": "Her paternal grandparents, Luis Bravo and María Chilese, appear as children on the same 1878 settlers’ roster."
+        }
+      ]
+    },
+    {
+      "key": "jose",
+      "match": "José Bravo",
+      "action": "facts",
+      "child_key": "cecilia",
+      "expected": {},
+      "set": {},
+      "sources": [],
+      "editor_note": "",
+      "search_variants": [],
+      "facts": [
+        {
+          "kind": "biography",
+          "sources": [
+            "WEB",
+            "LB",
+            "CH"
+          ],
+          "es": "Nació en El Palmar, Chaco. Sus padres, Luis Bravo y María Chilese, habían nacido en Italia.",
+          "en": "He was born in El Palmar, Chaco. Both of his parents, Luis Bravo and María Chilese, were born in Italy."
+        }
+      ]
+    },
+    {
+      "key": "luis",
+      "match": "Luis Bravo",
+      "action": "facts",
+      "child_key": "jose",
+      "expected": {},
+      "set": {},
+      "sources": [
+        "LB",
+        "LU",
+        "TB",
+        "UA"
+      ],
+      "editor_note": "Conservar Fontanabona como dato del árbol. El registro militar corrobora Pagnacco. Mantener por ahora a Anna Peressutti, consignada en su defunción, y la duda en notas internas.",
+      "search_variants": [
+        "Luigi Bravo"
+      ],
+      "facts": [
+        {
+          "kind": "context",
+          "sources": [
+            "WEB",
+            "LU",
+            "UD"
+          ],
+          "es": "Nació en 1862 en Pagnacco, bajo dominio austríaco. Tenía cuatro años cuando la región se incorporó a Italia.",
+          "en": "He was born in Austrian-ruled Pagnacco in 1862. He was four when the region became part of Italy."
+        },
+        {
+          "kind": "biography",
+          "sources": [
+            "NO",
+            "LU"
+          ],
+          "es": "Tenía 15 años cuando llegó a Resistencia. En la nómina de 1878 figura junto a sus hermanos Florencio y Lola.",
+          "en": "He was 15 when he arrived in Resistencia. The 1878 roster lists him alongside his siblings Florencio and Lola."
+        },
+        {
+          "kind": "inference",
+          "sources": [
+            "NO",
+            "CH",
+            "LB"
+          ],
+          "es": "Él y su futura esposa, María Chilese, figuran con sus respectivas familias en la misma lista de inmigrantes de 1878.",
+          "en": "He and his future wife, María Chilese, appear with their respective families on the same 1878 immigrant roster."
+        }
+      ]
+    },
+    {
+      "key": "sbravo",
+      "match": "Santiago Bravo",
+      "action": "facts",
+      "child_key": "luis",
+      "expected": {},
+      "set": {},
+      "sources": [],
+      "editor_note": "",
+      "search_variants": [
+        "Giacomo Bravo"
+      ],
+      "facts": [
+        {
+          "kind": "biography",
+          "sources": [
+            "NO",
+            "LB",
+            "LU"
+          ],
+          "es": "En la nómina de 1878 figura con Anita y tres hijos, Luis, Florencio y Lola.",
+          "en": "The 1878 roster lists him with Anita and three children, Luis, Florencio and Lola."
+        }
+      ]
+    },
+    {
+      "key": "peressutti",
+      "match": "Anna Peressutti",
+      "action": "facts",
+      "child_key": "luis",
+      "expected": {},
+      "set": {},
+      "sources": [
+        "LB",
+        "LU"
+      ],
+      "editor_note": "Conflicto de filiación pendiente. No presentar «Anita» como prueba independiente del apellido.",
+      "search_variants": [
+        "Ana Peresutti"
+      ],
+      "facts": [
+        {
+          "kind": "biography",
+          "sources": [
+            "LB"
+          ],
+          "es": "El acta de defunción de Luis Bravo, de 1924, la nombra como su madre.",
+          "en": "Luis Bravo’s 1924 death record names her as his mother."
+        }
+      ]
+    },
+    {
+      "key": "maria",
+      "match": "María Chilese Peruzzi",
+      "action": "facts",
+      "child_key": "jose",
+      "expected": {},
+      "set": {},
+      "sources": [],
+      "editor_note": "Conservar Chilese. Chilisi es una grafía de la nómina. No inferir Castelgomberto como lugar de nacimiento de María por ser el de su madre.",
+      "search_variants": [],
+      "facts": [
+        {
+          "kind": "inference",
+          "sources": [
+            "NO",
+            "CH"
+          ],
+          "es": "En la nómina de 1878, su familia aparece como Chilisi. María figura con sus hermanos Catalina, Ángel, Moisés y Antonio.",
+          "en": "The 1878 roster spells her family name Chilisi. María appears with her siblings Catalina, Ángel, Moisés and Antonio."
+        },
+        {
+          "kind": "biography",
+          "sources": [
+            "CH",
+            "LB",
+            "WEB"
+          ],
+          "es": "Se casó con Luis Bravo y lo sobrevivió por más de treinta años.",
+          "en": "She married Luis Bravo and outlived him by more than thirty years."
+        }
+      ]
+    },
+    {
+      "key": "chilese",
+      "match": "Giuseppe Chilese",
+      "action": "facts",
+      "child_key": "maria",
+      "expected": {},
+      "set": {},
+      "sources": [],
+      "editor_note": "",
+      "search_variants": [
+        "José Chilese",
+        "José Chilisi"
+      ],
+      "facts": [
+        {
+          "kind": "inference",
+          "sources": [
+            "NO",
+            "CH"
+          ],
+          "es": "La nómina de 1878 lo identifica como José Chilisi y registra a Mónica y sus cinco hijos.",
+          "en": "The 1878 roster lists him as José Chilisi, alongside Mónica and their five children."
+        }
+      ]
+    },
+    {
+      "key": "monica",
+      "match": "Mónica Peruzzi",
+      "action": "facts",
+      "child_key": "maria",
+      "expected": {},
+      "set": {},
+      "sources": [],
+      "editor_note": "",
+      "search_variants": [],
+      "facts": [
+        {
+          "kind": "context",
+          "sources": [
+            "WEB",
+            "VI"
+          ],
+          "es": "En 1836, cuando nació, Castelgomberto pertenecía al Reino Lombardo-Véneto, gobernado por Austria.",
+          "en": "In 1836, when she was born, Castelgomberto was part of the Austrian-ruled Kingdom of Lombardy–Venetia."
+        },
+        {
+          "kind": "inference",
+          "sources": [
+            "NO",
+            "CH"
+          ],
+          "es": "Aparece en la lista de 1878 junto a José y sus hijos Catalina, María, Ángel, Moisés y Antonio.",
+          "en": "She appears on the 1878 roster with José and their children Catalina, María, Ángel, Moisés and Antonio."
+        },
+        {
+          "kind": "context",
+          "sources": [
+            "WEB",
+            "PE"
+          ],
+          "es": "En Castelgomberto, su pueblo natal, los Peruzzi aparecen ya en el censo de 1452. Diez personas compartían la misma casa.",
+          "en": "In her hometown of Castelgomberto, the Peruzzi surname dates back to the 15th century. The 1452 census records a Peruzzi household of ten."
+        }
+      ]
+    },
+    {
+      "key": "pietro",
+      "match": "Pietro Peruzzi",
+      "action": "facts",
+      "child_key": "monica",
+      "expected": {},
+      "set": {},
+      "sources": [],
+      "editor_note": "",
+      "search_variants": [],
+      "facts": [
+        {
+          "kind": "context",
+          "sources": [
+            "WEB",
+            "VI"
+          ],
+          "es": "Nació en Castelgomberto en 1811, cuando el Véneto formaba parte del Reino de Italia de Napoleón.",
+          "en": "He was born in Castelgomberto in 1811, when Veneto was part of Napoleon’s Kingdom of Italy."
+        },
+        {
+          "kind": "context",
+          "sources": [
+            "WEB",
+            "PE"
+          ],
+          "es": "En 1444, un Peruzzi de su pueblo, Giampietro, representó a Castelgomberto ante el obispo de Vicenza por una cuestión de diezmos.",
+          "en": "In 1444 Giampietro Peruzzi, from the same town, represented Castelgomberto before the bishop of Vicenza on a matter of tithes."
+        }
+      ]
+    },
+    {
+      "key": "antonia",
+      "match": "Antonia Franceschi",
+      "action": "facts",
+      "child_key": "monica",
+      "expected": {},
+      "set": {},
+      "sources": [],
+      "editor_note": "",
+      "search_variants": [],
+      "facts": [
+        {
+          "kind": "context",
+          "sources": [
+            "WEB",
+            "VI"
+          ],
+          "es": "Nació en 1816, un año después de que Austria creara el Reino Lombardo-Véneto, que incluía a Castelgomberto.",
+          "en": "She was born in 1816, a year after Austria established the Kingdom of Lombardy–Venetia, which included Castelgomberto."
+        }
+      ]
+    },
+    {
+      "key": "francesco",
+      "match": "Francesco Peruzzi",
+      "action": "facts",
+      "child_key": "pietro",
+      "expected": {},
+      "set": {},
+      "sources": [],
+      "editor_note": "Ambas notas son sobre homónimos de la localidad de su hijo. Si la interfaz no permite distinguir contexto de biografía, omitirlas. Conservar solo Italia para su nacimiento.",
+      "search_variants": [],
+      "facts": [
+        {
+          "kind": "context",
+          "sources": [
+            "WEB",
+            "PE"
+          ],
+          "es": "En 1609, un homónimo suyo fue uno de seis hombres detenidos en dos posadas por no embargar los bienes de un deudor en Castelgomberto.",
+          "en": "In 1609, a namesake was one of six men detained in two inns for failing to seize a debtor’s property in Castelgomberto."
+        },
+        {
+          "kind": "context",
+          "sources": [
+            "WEB",
+            "PE"
+          ],
+          "es": "Durante la peste de 1630, Castelgomberto nombró a un homónimo suyo, Francesco Peruzzi, entre sus tres responsables de sanidad.",
+          "en": "During the 1630 plague, one of Castelgomberto’s three health officials was also named Francesco Peruzzi."
+        }
+      ]
+    },
+    {
+      "key": "angela",
+      "match": "Ángela Fin",
+      "action": "keep",
+      "child_key": "pietro",
+      "expected": {},
+      "set": {},
+      "sources": [],
+      "editor_note": "",
+      "search_variants": [],
+      "facts": []
+    },
+    {
+      "key": "julia",
+      "match": "Julia Codutti",
+      "action": "facts",
+      "child_key": "cecilia",
+      "expected": {},
+      "set": {},
+      "sources": [],
+      "editor_note": "El fact solo usa fechas del árbol. Verificar la coincidencia de día y mes antes de publicar si las fechas aún son provisionales.",
+      "search_variants": [],
+      "facts": [
+        {
+          "kind": "biography",
+          "sources": [
+            "WEB"
+          ],
+          "es": "Nació en Colonia Benítez el 12 de septiembre de 1899 y, según el árbol, murió el día de su cumpleaños número 74.",
+          "en": "She was born in Colonia Benítez on September 12, 1899. According to the tree, she died on her 74th birthday."
+        }
+      ]
+    },
+    {
+      "key": "luigi",
+      "match": "Luigi Codutti",
+      "action": "facts",
+      "child_key": "julia",
+      "expected": {},
+      "set": {},
+      "sources": [],
+      "editor_note": "No enlazar con otro Luigi Codutti de la misma época sin confirmar padres o cónyuge.",
+      "search_variants": [],
+      "facts": [
+        {
+          "kind": "context",
+          "sources": [
+            "WEB",
+            "UD"
+          ],
+          "es": "Nació en Moruzzo hacia 1858, cuando el pueblo aún estaba bajo dominio austríaco.",
+          "en": "He was born in Moruzzo around 1858, while the village was still under Austrian rule."
+        },
+        {
+          "kind": "context",
+          "sources": [
+            "WEB",
+            "CO"
+          ],
+          "es": "En 2023 se presentó en su pueblo natal un libro sobre la historia de los Codutti en el Friul, escrito por Stefano N. Codutti.",
+          "en": "In 2023 his hometown hosted the launch of Stefano N. Codutti’s book about the history of the Codutti family in Friuli."
+        }
+      ]
+    },
+    {
+      "key": "pegoraro",
+      "match": "Cecilia Pegoraro Degnani",
+      "action": "facts",
+      "child_key": "julia",
+      "expected": {},
+      "set": {},
+      "sources": [],
+      "editor_note": "",
+      "search_variants": [],
+      "facts": [
+        {
+          "kind": "context",
+          "sources": [
+            "WEB",
+            "UD"
+          ],
+          "es": "Nació en Fagagna en 1873, siete años después de que la zona de Udine se incorporara al Reino de Italia.",
+          "en": "She was born in Fagagna in 1873, seven years after the Udine area joined the Kingdom of Italy."
+        }
+      ]
+    },
+    {
+      "key": "lpeg",
+      "match": "Luigi Pegoraro",
+      "action": "keep",
+      "child_key": "pegoraro",
+      "expected": {},
+      "set": {},
+      "sources": [],
+      "editor_note": "",
+      "search_variants": [],
+      "facts": []
+    },
+    {
+      "key": "deldo",
+      "match": "Rosa Del Do",
+      "action": "keep",
+      "child_key": "pegoraro",
+      "expected": {},
+      "set": {},
+      "sources": [],
+      "editor_note": "",
+      "search_variants": [],
+      "facts": []
+    }
+  ],
+  "editorial_holds": [
+    {
+      "subject": "Luis Bravo",
+      "note": "La defunción argentina dice Ana Peresutti y la lista italiana, Anna Zampa. Mantener a Anna Peressutti como figura en el árbol, con aviso interno. Buscar el bautismo del 12 de abril de 1862 en la parroquia correspondiente a Fontanabona o en el duplicado diocesano. Tobia Bravo es una pista, no un hermano confirmado.",
+      "sources": [
+        "LB",
+        "LU",
+        "TB",
+        "UA"
+      ]
+    },
+    {
+      "subject": "Santiago Zampa",
+      "note": "No atribuirle la foto contigua a la crónica de 1967, un idioma habitual, asistencia efectiva en 1968 ni el título de último sobreviviente. El artículo de 1969 nombra a Antonio y la edad tampoco encaja. La lista militar no demuestra servicio, regreso a Italia ni evasión.",
+      "sources": [
+        "F67",
+        "F69",
+        "GI",
+        "GP"
+      ]
+    },
+    {
+      "subject": "Matrimonio de Pedro y María Matilde",
+      "note": "Hacia 1882 es una estimación a partir de trece años de casados en 1895. No se documentó el lugar ni el día. La localidad de nacimiento de Ireneo parece decir Drongen, pero no asignarla a sus padres. No consta un barco ni una fecha de viaje.",
+      "sources": [
+        "CE",
+        "IR",
+        "ID"
+      ]
+    },
+    {
+      "subject": "Hermanos fuera de la línea directa",
+      "note": "Mencionar a Giuseppe/José y Catalina como hermanos de Santiago, y a Ireneo y Elena como hermanos de Delfina. No sumarlos como antepasados. No completar fechas para Elena por aproximación.",
+      "sources": [
+        "NO",
+        "GI",
+        "GP",
+        "CE",
+        "IR",
+        "EL"
+      ]
+    },
+    {
+      "subject": "Zampa y Franzolini",
+      "note": "No convertir a Pietro Zampa, citado en 1468, en ancestro comprobado. Tampoco inferir parentesco entre Antonio y su suegra Anna por compartir apellido. No conectar a Bernardino con otros hijos a partir de un índice sin examinar las partidas.",
+      "sources": [
+        "ZA",
+        "AN",
+        "MA",
+        "DO"
+      ]
+    },
+    {
+      "subject": "Peruzzi y Codutti",
+      "note": "La referencia del siglo XV y las historias de 1609 y 1630 describen a vecinos de Castelgomberto. No se probó que fueran antepasados, ni que los dos Francesco históricos fueran la misma persona. No añadir siglos al linaje Codutti por el libro de Moruzzo.",
+      "sources": [
+        "PE",
+        "CO"
+      ]
+    },
+    {
+      "subject": "Llegada a Resistencia",
+      "note": "La nómina transcrita está encabezada con el 27 de enero de 1878. La conmemoración del 2 de febrero es otro dato. Mostrar solo 1878 en los relatos de llegada. No afirmar que viajaron en un mismo barco, que se conocieron en viaje o que fundaron la provincia.",
+      "sources": [
+        "NO",
+        "F67"
+      ]
+    },
+    {
+      "subject": "Julia Codutti y las fechas heredadas",
+      "note": "La coincidencia de cumpleaños y muerte de Julia se calcula con los datos existentes. Si las fechas son tentativas, omitir el texto hasta confirmar. Los datos del árbol que se conservan no fueron todos verificados de nuevo con actas.",
+      "sources": [
+        "WEB"
+      ]
+    }
+  ],
+  "checks": [
+    "Comprobar Delfina en ambas versiones. Debe mostrar 1890–1981, los días 20 de julio y 20 de junio al desplegar las fechas y Empedrado en el lugar natal. No debe quedar otra Delfina en Laguna Blanca.",
+    "El padre y la madre de Delfina deben conservar sus vínculos y tener bandera belga. Sus cuatro abuelos deben quedar en las parejas de progenitores correctas. No dar banderas a los cuatro por inferencia.",
+    "Partiendo de los 94 antepasados que mostraba la página, si se agregan las cuatro fichas y nada más cambia, el total será 98. Recalcular a partir de los datos. No fijar el número en el código.",
+    "Verificar el filtro materno y los textos en ES y EN. No mezclar Santiago Bravo con Santiago Zampa, ni Anna Peressutti con Anna Zampa. Una segunda aplicación no debe duplicar fichas, fuentes ni facts."
+  ],
+  "sources": {
+    "WEB": {
+      "title": "Árbol de Fabrizio Vassallo. Base para nombres, vínculos y fechas que se conservan",
+      "url": "https://vassalloef.com/family/"
+    },
+    "WEBES": {
+      "title": "Árbol en español",
+      "url": "https://vassalloef.com/es/family/"
+    },
+    "M1": {
+      "title": "Registro Civil de Resistencia, 22 de febrero de 1908. Matrimonio Zampa–Van de Voorde, datos de los contrayentes, padres y consentimiento",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3QHV-P3J3-X9ZF-F"
+    },
+    "M2": {
+      "title": "Matrimonio, segunda página. Continuación del consentimiento y ceremonia",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3QHV-P3J3-X9ZP-B"
+    },
+    "M3": {
+      "title": "Matrimonio, tercera página. Firmas de Santiago, Delfina y Pedro, antes del acta 8",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3QHV-P3J3-X9Z3-N"
+    },
+    "CE": {
+      "title": "Segundo Censo Nacional, 1895. Empedrado, primera sección rural, renglones 6–10",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:S3HY-66TJ-P"
+    },
+    "DE": {
+      "title": "Defunción de Delfina Vandevoorde de Zampa, Resistencia, junio de 1981. Diferenciar fecha de muerte e inscripción",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3QHV-J3DX-93SP"
+    },
+    "EL": {
+      "title": "Nacimiento de Elena, hermana de Delfina. Pedro declara la filiación de ambos padres y los nombres de los cuatro abuelos",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3QHV-J36C-39WD-8"
+    },
+    "IR": {
+      "title": "Matrimonio de Ireneo Van de Voorde, Makallé, 15 de mayo de 1943",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3QHV-23XQ-S2DS"
+    },
+    "ID": {
+      "title": "Defunción de Ireneo Van de Voorde, 1958",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3QHV-V3XQ-SBY2"
+    },
+    "GI": {
+      "title": "Archivio di Stato di Udine, Friuli in prin. Giacomo Zampa, lista de 1893, volumen 228, n.º 614",
+      "url": "https://friulinprin.cultura.gov.it/act/144883"
+    },
+    "GP": {
+      "title": "Misma serie. Giuseppe Zampa, n.º 688",
+      "url": "https://friulinprin.cultura.gov.it/act/144946"
+    },
+    "GN": {
+      "title": "Índice de nacimientos de Udine, Giacomo Zampa, 1873",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:CJPW-7KN2"
+    },
+    "NO": {
+      "title": "Nómina publicada del primer contingente de agricultores italianos de 1878. Buscar ZAMPA, BRAVO y CHILISI",
+      "url": "https://www.famiglietrentine.org/la-llegada-de-los-inmigrantes-italianos-al-chaco-argentina/"
+    },
+    "F67": {
+      "title": "Friuli nel Mondo, noviembre de 1967, p. 7, «Un pioniere di Resistencia», columna izquierda",
+      "url": "https://www.friulinelmondo.com/wp-content/uploads/assets/files/anni_60/168-11-1967.pdf#page=7"
+    },
+    "F69": {
+      "title": "Friuli nel Mondo, julio de 1969, p. 9, «L’ultimo pioniere di Resistencia». Identidad discutida",
+      "url": "https://www.friulinelmondo.com/wp-content/uploads/assets/files/anni_60/185-07-1969.pdf#page=9"
+    },
+    "AN": {
+      "title": "Índice del registro civil de Udine. Nacimiento de Anna Zampa, 1806",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:QGRV-VY7C"
+    },
+    "MA": {
+      "title": "Índice de Udine. Marianna Zampa, hija de Bernardino Zampa y Domenica Bon. Comparación de nombres",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:QGRV-Z7YH"
+    },
+    "DO": {
+      "title": "Índice del registro civil de Udine. Defunción de Domenico Franzolini, 1888",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:QGRV-78GL"
+    },
+    "ZA": {
+      "title": "La Patrie dal Friûl, noviembre de 2016, p. 3, entrada ZAMPA. Referencia al testamento de 1468",
+      "url": "https://arlef.it/app/uploads/stampa-friulana/patrie.novembar-2016_cerce.pdf#page=3"
+    },
+    "LU": {
+      "title": "Friuli in prin. Luigi Bravo, Pagnacco, 12 de abril de 1862, lista de 1882, n.º 248",
+      "url": "https://friulinprin.cultura.gov.it/act/135478"
+    },
+    "LB": {
+      "title": "Registro Civil del Chaco. Defunción de Luis Bravo, septiembre de 1924",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3QHV-N3ZL-H9JH-G"
+    },
+    "TB": {
+      "title": "Friuli in prin. Tobia Bravo, 1869. Pista para cotejo, sin vínculo probado con Luis",
+      "url": "https://friulinprin.cultura.gov.it/person/207178"
+    },
+    "CH": {
+      "title": "Registro Civil del Chaco. Defunción de María Chilese, 1955. Esposo y padres",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3QHV-V36C-Q9GK-L"
+    },
+    "UD": {
+      "title": "Archivio di Stato di Udine, inventario de la anagrafe de Udine. Cronología de 1806 a 1866",
+      "url": "https://archiviodistatoudine.cultura.gov.it/fileadmin/risorse/img_patrimonio/inventari/comune_udine_anagrafe_inventario.pdf#page=1"
+    },
+    "UN": {
+      "title": "Archivio di Stato di Udine, archivo municipal napoleónico, cronología inicial",
+      "url": "https://archiviodistatoudine.cultura.gov.it/fileadmin/risorse/img_patrimonio/inventari/comune_udine_pn_inventario.pdf#page=6"
+    },
+    "UA": {
+      "title": "Archivio di Stato di Udine. Registros parroquiales austríacos y duplicados diocesanos",
+      "url": "https://archiviodistatoudine.cultura.gov.it/home/friuli-in-prin/ricerca-dei-documenti-anagrafici"
+    },
+    "VI": {
+      "title": "Archivio di Stato di Vicenza. Fondos napoleónicos y austríacos de Vicenza",
+      "url": "https://archiviodistatovicenza.cultura.gov.it/patrimonio/archivi/"
+    },
+    "PE": {
+      "title": "Silvano Fornasa, «L’uomo, la terra e l’anima», Castelgomberto, 1999, pp. 111–369. Buscar «de Peruciis», «350 ducati» y «deputati alla sanità»",
+      "url": "https://www.academia.edu/36777974/L_uomo_la_terra_e_l_anima_Storia_di_famiglie_vita_economica_e_dimensione_religiosa_a_Castelgomberto_in_et%C3%A0_Moderna_in_Castelgomberto_Storia_di_una_comunit%C3%A0_rurale_dal_Medioevo_all_Ottocento_a_cura_di_Silvano_Fornasa_e_Sergio_Zamperetti_Vicenza_1999_pp_111_369"
+    },
+    "CO": {
+      "title": "Moruzzo, 17 de febrero de 2023. Presentación del libro de Stefano N. Codutti, I Codutti, antica famiglia del Friuli",
+      "url": "https://www.vivimoruzzo.it/it/attivita-culturali-iniziative-varie-e-altro/archivio-eventi/dettaglio-news/article/presentazione-del-volume-i-codutti/"
+    }
+  }
+}

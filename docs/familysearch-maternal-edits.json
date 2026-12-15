@@ -92,18 +92,203 @@
     "Las fechas aproximadamente 1837 de Luigi Pegoraro y aproximadamente 1780 de Giuseppe Franzolini y Rosa Fabris permanecen en el texto, sin convertirse en años exactos en la página.",
     "No se confunden otros eventos con hechos vitales: por ejemplo, la inscripción de defunción de José Athos Sassari del 11/09/1960 no se usa como fecha de defunción.",
     "Las ramas admisibles terminan en fichas sin más padres cargados. Los nacimientos exactos más antiguos añadidos son los de Bernardino Zampa y Doménica Bon, ambos de 1790; no se encontró una continuación materna hasta el siglo XVII en estos vínculos.",
-    "Indicación posterior de la familia sobre los antepasados nuevos sin país de nacimiento: España para Tereza Fernández, José Blanco y Juana López, de las ramas gallegas; Italia para Ramón Villalba, Leona Villalba, Pedro Vandervorde, María Matilde Domenero, Rosa Del Do, Francesco Peruzzi y Ángela Fin. Estos países son aportes familiares, no datos de FamilySearch; las localidades siguen vacías."
+    "Indicación posterior de la familia sobre los antepasados nuevos sin país de nacimiento: España para Tereza Fernández, José Blanco y Juana López, de las ramas gallegas; Italia para Ramón Villalba, Leona Villalba, Pedro Vandervorde, María Matilde Domenero, Rosa Del Do, Francesco Peruzzi y Ángela Fin. Estos países son aportes familiares, no datos de FamilySearch; las localidades siguen vacías.",
+    "Revisión documental aportada el 15/12/2026: Delfina nació el 20/07/1890 en Empedrado, Corrientes, y murió el 20/06/1981. El 22/06 es la inscripción. Se sustituyen los datos anteriores de Laguna Blanca y 1950; se preservan en las transcripciones originales. Fuentes M1, DE, CE y M3 del suplemento.",
+    "Pedro Van de Voorde y María Matilde d’Haenens eran belgas. Se reemplaza la indicación familiar previa de Italia. La grafía d’Haenens es provisional según el acta de Elena; Domenero queda como transcripción anterior, sin acreditarse como apellido alternativo.",
+    "Pedro nació hacia 1855 y María Matilde hacia 1857, estimaciones por edad. Se conservan en esta investigación, sin fecha exacta en las tarjetas.",
+    "El acta de Elena identifica como padres de Pedro a Juan Bautista Van de Voorde y Virginia, y como padres de María Matilde a Bruno d’Haenens y Coleta. Los apellidos de Virginia (posiblemente Van Hesel / Van Hezel) y Coleta (lectura Bultine no confirmada) siguen pendientes. Por la regla familiar de parejas completas, las dos parejas y sus antepasados se archivan sin mostrarse. No se infieren sus países.",
+    "Se incorporan 53 notas bilingües conservando las notas personales anteriores. Las inferencias y el contexto histórico llevan etiquetas explícitas; los homónimos Peruzzi no se convierten en antepasados. Las fuentes y dudas editoriales quedan íntegramente en los suplementos.",
+    "Complemento belga del 15/12/2026: las actas de Hansbeke confirman los apellidos D’haenens, Van Nevel y Bultinck. Se reemplaza la provisionalidad anotada en el suplemento anterior, preservado íntegro como historial. Se mantienen los IDs existentes de Pedro y María Matilde y se agregan 12 antepasados de parejas completas.",
+    "Pedro/Petrus Van de Voorde nació el 05/03/1855 en Hansbeke; el 6 corresponde al acta. María Matilde nació en enero de 1857; no se carga el día 30 ni Nevele, que siguen como lecturas a confirmar. El nacimiento de Joannes Baptiste se fija en 20/07/1823 según el original frente al 21 aparente del matrimonio.",
+    "Se agregan las localidades natales documentadas Hansbeke, Ursel y Nevele, con geografía actual, sin confundir residencia, matrimonio o defunción con nacimiento. Bruno, Coleta, Benedictus, Theresia, Joannes De Weert y Joanna Plets no reciben país natal por inferencia.",
+    "Los años aproximados de Francies Van Nevel (hacia 1777) y Marie Thérèse Gyssels (hacia 1786) quedan en la investigación. La fecha de defunción de Bruno es 01/12/1871; Halluin es solo una pista y no se asigna como lugar. Se conservan vacíos los datos sin respaldo.",
+    "La madre de Francies, Marie Anne, tiene el apellido sin resolver. Por la regla de parejas completas tampoco se publica a su esposo Herman Van Nevel. Pieter Gyssels y Marie Magdalena siguen en revisión y fuera del árbol. Los cuatro quedan completos en el suplemento, sin crear antepasados por coincidencia de nombres.",
+    "De los 27 textos del complemento belga se muestran 26; el de Marie Anne queda archivado con su filiación en revisión. Se reemplaza la nota de agricultor de Pedro por la del guardabarreras y agricultor; la inferencia migratoria de María Matilde pasa a enero de 1884–julio de 1890, solo si los padres viajaron juntos. No se deduce barco ni subsidio.",
+    "René/Ireneo y Alphonsus se conservan como investigación colateral, sin agregarlos como antepasados ni dar por probada la identidad de René e Ireneo. Las notas internas, discrepancias, variantes y fuentes se conservan íntegramente.",
+    "Corrección posterior de la familia: se asigna la bandera de Bélgica a Bruno D’haenens, Coleta Bultinck, Benedictus Dominicus Van de Voorde, Theresia Teirlinck, Joannes De Weert y Joanna Catharina Plets. El país es una indicación familiar; no se completan sus localidades natales. Se retira el sombreado de Bélgica del mapa: los casos sin localidad se conservan en el listado, y el mapa usa únicamente puntos de localidades documentadas."
   ],
   "birthCountryOverrides": {
     "G7YP-D33": "IT",
     "G7Y6-585": "IT",
-    "PM1G-BCG": "IT",
-    "PM1P-N7K": "IT",
+    "PM1G-BCG": "BE",
+    "PM1P-N7K": "BE",
     "GD26-R7B": "IT",
     "GH43-VRZ": "ES",
     "G8S5-WXK": "ES",
     "G8S5-717": "ES",
     "G1R1-6SY": "IT",
     "G1R1-5J6": "IT"
+  },
+  "personOverrides": {
+    "delfina": {
+      "birthDate": "1890-07-20",
+      "deathDate": "1981-06-20",
+      "birthCountry": "AR",
+      "birthPlace": "Empedrado, Corrientes",
+      "father": "fs-pm1g-bcg",
+      "mother": "fs-pm1p-n7k"
+    },
+    "fs-pm1g-bcg": {
+      "name": "Pedro Van de Voorde",
+      "birthCountry": "BE",
+      "birthDate": "1855-03-05",
+      "birthPlace": "Hansbeke, Flandes Oriental",
+      "father": "joannes-baptiste-van-de-voorde",
+      "mother": "virginie-van-nevel"
+    },
+    "fs-pm1p-n7k": {
+      "name": "María Matilde D’haenens",
+      "birthCountry": "BE",
+      "birthDate": "1857-01",
+      "father": "bruno-dhaenens",
+      "mother": "coleta-bultinck"
+    }
+  },
+  "researchSupplements": [
+    "silvia-zampa-research-2026-12-15.md",
+    "silvia-zampa-research-2026-12-15.json",
+    "belgian-branch-research-2026-12-15.md",
+    "belgian-branch-research-2026-12-15.json"
+  ],
+  "supplementLocalIds": {
+    "silvia": "silvia",
+    "francisco": "francisco-teodoro",
+    "delfina": "delfina",
+    "pedro": "fs-pm1g-bcg",
+    "matilde": "fs-pm1p-n7k",
+    "santiago": "santiago-zampa",
+    "antonio": "antonio-zampa",
+    "domenica": "domenica-franzolini",
+    "anna": "fs-gf2s-96t",
+    "domenico": "fs-gf2s-45m",
+    "bernardino": "fs-gq51-ym8",
+    "bon": "fs-gq51-14s",
+    "rosa": "fs-gf2s-wzn",
+    "gfr": "fs-gf29-1df",
+    "cecilia": "cecilia-josefina",
+    "jose": "jose-bravo",
+    "luis": "luis-bravo",
+    "sbravo": "santiago-bravo",
+    "peressutti": "anna-peressutti",
+    "maria": "maria-chilese",
+    "chilese": "giuseppe-chilese",
+    "monica": "monica-peruzzi",
+    "pietro": "fs-g1r1-9ff",
+    "antonia": "fs-gjxh-fqn",
+    "francesco": "fs-g1r1-6sy",
+    "angela": "fs-g1r1-5j6",
+    "julia": "julia-codutti",
+    "luigi": "luigi-codutti",
+    "pegoraro": "cecilia-pegoraro",
+    "lpeg": "fs-g2b5-ky9",
+    "deldo": "fs-gd26-r7b"
+  },
+  "additionalPeople": {
+    "joannes-baptiste-van-de-voorde": {
+      "name": "Joannes Baptiste Van de Voorde",
+      "birthDate": "1823-07-20",
+      "birthCountry": "BE",
+      "birthPlace": "Hansbeke, Flandes Oriental",
+      "deceased": true,
+      "father": "henricus-van-de-voorde",
+      "mother": "marie-de-weert"
+    },
+    "virginie-van-nevel": {
+      "name": "Virginie Van Nevel",
+      "birthDate": "1822-07-29",
+      "birthCountry": "BE",
+      "birthPlace": "Hansbeke, Flandes Oriental",
+      "deceased": true,
+      "father": "francies-van-nevel",
+      "mother": "marie-therese-gyssels"
+    },
+    "bruno-dhaenens": {
+      "name": "Bruno D’haenens",
+      "deathDate": "1871-12-01",
+      "deceased": true,
+      "birthCountry": "BE"
+    },
+    "coleta-bultinck": {
+      "name": "Coleta Bultinck",
+      "deceased": true,
+      "birthCountry": "BE"
+    },
+    "henricus-van-de-voorde": {
+      "name": "Henricus Van de Voorde",
+      "birthDate": "1793-11-17",
+      "birthCountry": "BE",
+      "birthPlace": "Hansbeke, Flandes Oriental",
+      "deceased": true,
+      "father": "benedictus-dominicus-van-de-voorde",
+      "mother": "theresia-teirlinck"
+    },
+    "marie-de-weert": {
+      "name": "Marie De Weert",
+      "birthDate": "1791-08-05",
+      "birthCountry": "BE",
+      "birthPlace": "Ursel, Flandes Oriental",
+      "deceased": true,
+      "father": "joannes-de-weert",
+      "mother": "joanna-catharina-plets"
+    },
+    "francies-van-nevel": {
+      "name": "Francies Van Nevel",
+      "deathDate": "1823-09-19",
+      "birthCountry": "BE",
+      "birthPlace": "Nevele, Flandes Oriental",
+      "deceased": true
+    },
+    "marie-therese-gyssels": {
+      "name": "Marie Thérèse Gyssels",
+      "birthCountry": "BE",
+      "birthPlace": "Hansbeke, Flandes Oriental",
+      "deceased": true
+    },
+    "benedictus-dominicus-van-de-voorde": {
+      "name": "Benedictus Dominicus Van de Voorde",
+      "deceased": true,
+      "birthCountry": "BE"
+    },
+    "theresia-teirlinck": {
+      "name": "Theresia Teirlinck",
+      "deceased": true,
+      "birthCountry": "BE"
+    },
+    "joannes-de-weert": {
+      "name": "Joannes De Weert",
+      "deceased": true,
+      "birthCountry": "BE"
+    },
+    "joanna-catharina-plets": {
+      "name": "Joanna Catharina Plets",
+      "deceased": true,
+      "birthCountry": "BE"
+    }
+  },
+  "belgianSupplementLocalIds": {
+    "pedro": "fs-pm1g-bcg",
+    "matilde": "fs-pm1p-n7k",
+    "juan": "joannes-baptiste-van-de-voorde",
+    "virginia": "virginie-van-nevel",
+    "bruno": "bruno-dhaenens",
+    "coleta": "coleta-bultinck",
+    "henricus": "henricus-van-de-voorde",
+    "marieweert": "marie-de-weert",
+    "francies": "francies-van-nevel",
+    "gyssels": "marie-therese-gyssels",
+    "benedictus": "benedictus-dominicus-van-de-voorde",
+    "teirlinck": "theresia-teirlinck",
+    "jweert": "joannes-de-weert",
+    "plets": "joanna-catharina-plets"
+  },
+  "supersededSupplementFacts": {
+    "silvia-zampa-research-2026-12-15.json": {
+      "pedro": [
+        0
+      ],
+      "matilde": [
+        2
+      ]
+    }
   }
 }

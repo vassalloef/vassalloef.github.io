@@ -1,0 +1,931 @@
+{
+  "scope": "Complemento de la rama belga de Delfina Van de Voorde",
+  "snapshot_date": "2026-12-15",
+  "languages": [
+    "es",
+    "en"
+  ],
+  "rules": [
+    "Aplicar después de Silvia_Zampa.json. Reutilizar las claves de las seis fichas comunes. Si aún no se aplicó ese archivo, localizar por parentesco y variantes. Nunca duplicar personas. El vínculo delfina corresponde a Delfina Van de Voorde, esposa de Santiago Zampa.",
+    "Las nuevas fuentes belgas sustituyen el carácter provisional de D’haenens y las lecturas Van Hesel y Bultine. Reemplazar la estimación de Pedro por su fecha exacta y la de María Matilde por enero de 1857. Si la interfaz requiere día, mostrar solo el año y conservar el mes en una nota.",
+    "Conservar los facts argentinos anteriores, salvo los reemplazados aquí. En Pedro fusionar el dato de agricultor con el del ferrocarril. En Matilde reemplazar el intervalo migratorio 1883–1890 por enero de 1884 a julio de 1890 bajo la condición indicada.",
+    "Las fechas con día usan el calendario civil local. Los lugares de nacimiento usan la geografía actual. Conservar vacíos los campos sin respaldo. Las fichas review se reservan para cotejo y no se publican automáticamente. Los hechos contextuales describen el entorno."
+  ],
+  "people": [
+    {
+      "key": "pedro",
+      "match": "Pedro Van de Voorde",
+      "action": "update",
+      "child_key": "delfina",
+      "expected": {
+        "name": "Pedro Van de Voorde",
+        "birth": {
+          "year": 1855,
+          "approximate": true
+        },
+        "birthplace": {
+          "es": "Bélgica",
+          "en": "Belgium",
+          "country": "BE"
+        }
+      },
+      "set": {
+        "name": "Pedro Van de Voorde",
+        "parent_role": "father",
+        "birth": "1855-03-05",
+        "birthplace": {
+          "es": "Hansbeke, Flandes Oriental, Bélgica",
+          "en": "Hansbeke, East Flanders, Belgium",
+          "country": "BE"
+        }
+      },
+      "sources": [
+        "P55",
+        "M82",
+        "F82",
+        "R83",
+        "A84",
+        "CE",
+        "EL",
+        "M1",
+        "M3"
+      ],
+      "editor_note": "El acta fue redactada el 6 y dice que nació el 5. Mantener el nombre de uso argentino y consignar el original en la ficha.",
+      "search_variants": [
+        "Petrus Van de Voorde",
+        "Petrus Vandevoorde",
+        "Pedro Vandervorde"
+      ],
+      "facts": [
+        {
+          "kind": "biography",
+          "sources": [
+            "P55",
+            "M82"
+          ],
+          "es": "En Bélgica figura como Petrus Van de Voorde. Nació en Hansbeke el 5 de marzo de 1855.",
+          "en": "In Belgium he was recorded as Petrus Van de Voorde. He was born in Hansbeke on March 5, 1855."
+        },
+        {
+          "kind": "biography",
+          "sources": [
+            "M82",
+            "F82",
+            "IND"
+          ],
+          "es": "Se casó con Maria Mathildis D’haenens en Hansbeke el 27 de abril de 1882. Entonces vivía en Gante.",
+          "en": "He married Maria Mathildis D’haenens in Hansbeke on April 27, 1882. He was then living in Ghent."
+        },
+        {
+          "kind": "biography",
+          "sources": [
+            "M82",
+            "A84",
+            "CE"
+          ],
+          "es": "En Bélgica era guardabarreras del ferrocarril. En 1895 ya trabajaba como agricultor en Empedrado, Corrientes.",
+          "en": "He was a railway crossing keeper in Belgium. By 1895 he was farming in Empedrado, Corrientes."
+        },
+        {
+          "kind": "biography",
+          "sources": [
+            "F82",
+            "M3"
+          ],
+          "es": "Se conserva su firma en dos casamientos, el suyo en Hansbeke en 1882 y el de su hija Delfina en Resistencia en 1908.",
+          "en": "His signature survives on two marriage records, his own in Hansbeke in 1882 and his daughter Delfina’s in Resistencia in 1908."
+        }
+      ]
+    },
+    {
+      "key": "matilde",
+      "match": "María Matilde d’Haenens",
+      "action": "update",
+      "child_key": "delfina",
+      "expected": {
+        "name": "María Matilde d’Haenens",
+        "birth": {
+          "year": 1857,
+          "approximate": true
+        },
+        "birthplace": {
+          "es": "Bélgica",
+          "en": "Belgium",
+          "country": "BE"
+        }
+      },
+      "set": {
+        "name": "María Matilde D’haenens",
+        "parent_role": "mother",
+        "birth": {
+          "year": 1857,
+          "month": 1
+        }
+      },
+      "sources": [
+        "M82",
+        "F82",
+        "IND",
+        "R83",
+        "A84",
+        "EL",
+        "CE",
+        "M1"
+      ],
+      "editor_note": "El acta de matrimonio da enero de 1857. Lectura probable del día 30. Verificar el municipio y el día en la partida natal antes de completarlos. El apellido está confirmado. La mención de Hansbeke como residencia no demuestra que naciera allí.",
+      "search_variants": [
+        "Maria Mathildis D’haenens",
+        "Maria Mathilde D’haenens",
+        "Mathilde D’haenens",
+        "Dhaenens",
+        "María Matilde Domenero"
+      ],
+      "facts": [
+        {
+          "kind": "biography",
+          "sources": [
+            "M82",
+            "F82"
+          ],
+          "es": "En el acta de 1882 figura como Maria Mathildis D’haenens y firmó como Mathilde.",
+          "en": "Her 1882 marriage record names her Maria Mathildis D’haenens. She signed as Mathilde."
+        },
+        {
+          "kind": "biography",
+          "sources": [
+            "M82",
+            "A84",
+            "M1"
+          ],
+          "es": "Confeccionaba ropa de mujer en Bélgica. Su hija Delfina también se declaró costurera al casarse en Resistencia.",
+          "en": "She made women’s clothing in Belgium. Her daughter Delfina also gave her occupation as seamstress when she married in Resistencia."
+        },
+        {
+          "kind": "inference",
+          "sources": [
+            "A84",
+            "M1",
+            "DE"
+          ],
+          "es": "Si los padres viajaron juntos, emigraron después del nacimiento de Alphonsus en Drongen en enero de 1884 y antes del de Delfina en Corrientes en julio de 1890.",
+          "en": "If the parents traveled together, they emigrated after Alphonsus was born in Drongen in January 1884 and before Delfina was born in Corrientes in July 1890."
+        }
+      ]
+    },
+    {
+      "key": "juan",
+      "match": "Juan Bautista Van de Voorde",
+      "action": "update",
+      "child_key": "pedro",
+      "expected": {
+        "name": "Juan Bautista Van de Voorde",
+        "parent_role": "father"
+      },
+      "set": {
+        "name": "Joannes Baptiste Van de Voorde",
+        "parent_role": "father",
+        "birth": "1823-07-20",
+        "birthplace": {
+          "es": "Hansbeke, Flandes Oriental, Bélgica",
+          "en": "Hansbeke, East Flanders, Belgium",
+          "country": "BE"
+        }
+      },
+      "sources": [
+        "J23",
+        "M52",
+        "P55",
+        "M82",
+        "IND"
+      ],
+      "editor_note": "El original de nacimiento consigna 20 de julio. El matrimonio de 1852 parece indicar 21. Dar prioridad al original y guardar la discrepancia.",
+      "search_variants": [
+        "Jan Baptiste Van de Voorde",
+        "Juan Bautista Van de Voorde",
+        "Jean Baptiste Vandevoorde"
+      ],
+      "facts": [
+        {
+          "kind": "context",
+          "sources": [
+            "J23",
+            "V22",
+            "HIS"
+          ],
+          "es": "Él y Virginie nacieron en el Reino Unido de los Países Bajos, antes de la revolución belga de 1830.",
+          "en": "He and Virginie were born in the United Kingdom of the Netherlands before the Belgian Revolution of 1830."
+        },
+        {
+          "kind": "biography",
+          "sources": [
+            "M52",
+            "IND"
+          ],
+          "es": "Se casó con Virginie Van Nevel el 12 de mayo de 1852 en Hansbeke.",
+          "en": "He married Virginie Van Nevel in Hansbeke on May 12, 1852."
+        },
+        {
+          "kind": "inference",
+          "sources": [
+            "M82",
+            "R83"
+          ],
+          "es": "En 1882 él y Virginie eran posaderos. Al año siguiente, un tabernero de su mismo nombre, edad y pueblo fue testigo del nacimiento de René.",
+          "en": "In 1882 he and Virginie were innkeepers. The following year a publican matching his name, age and village witnessed René’s birth."
+        }
+      ]
+    },
+    {
+      "key": "virginia",
+      "match": "Virginia",
+      "action": "update",
+      "child_key": "pedro",
+      "expected": {
+        "name": "Virginia",
+        "parent_role": "mother"
+      },
+      "set": {
+        "name": "Virginie Van Nevel",
+        "parent_role": "mother",
+        "birth": "1822-07-29",
+        "birthplace": {
+          "es": "Hansbeke, Flandes Oriental, Bélgica",
+          "en": "Hansbeke, East Flanders, Belgium",
+          "country": "BE"
+        }
+      },
+      "sources": [
+        "V22",
+        "M52",
+        "M82",
+        "P55",
+        "EL"
+      ],
+      "editor_note": "Virginia en la partida natal y Virginie al casarse. Descartar Van Hesel o Van Hezel como grafías para mostrar.",
+      "search_variants": [
+        "Virginia Van Nevel",
+        "Virginia"
+      ],
+      "facts": [
+        {
+          "kind": "biography",
+          "sources": [
+            "V22",
+            "M52"
+          ],
+          "es": "Su padre, Francies, murió cuando ella tenía poco más de un año.",
+          "en": "Her father, Francies, died when she was just over a year old."
+        },
+        {
+          "kind": "biography",
+          "sources": [
+            "M52",
+            "M82"
+          ],
+          "es": "En 1852 trabajaba como costurera. En 1882 ella y su marido figuraban como posaderos en Hansbeke.",
+          "en": "In 1852 she was a seamstress. In 1882 she and her husband were listed as innkeepers in Hansbeke."
+        }
+      ]
+    },
+    {
+      "key": "bruno",
+      "match": "Bruno d’Haenens",
+      "action": "update",
+      "child_key": "matilde",
+      "expected": {
+        "name": "Bruno d’Haenens",
+        "parent_role": "father"
+      },
+      "set": {
+        "name": "Bruno D’haenens",
+        "parent_role": "father",
+        "death": "1871-12-01"
+      },
+      "sources": [
+        "M82",
+        "EL"
+      ],
+      "editor_note": "La fecha procede del casamiento de su hija, que cita el extracto de defunción. Confirmar la lectura del lugar, posiblemente Halluin, antes de asignar país o municipio de defunción.",
+      "search_variants": [
+        "Bruno Dhaenens",
+        "Bruno d’Haenens"
+      ],
+      "facts": [
+        {
+          "kind": "biography",
+          "sources": [
+            "M82"
+          ],
+          "es": "Al casarse María Matilde en 1882, se presentó un extracto de la defunción de su padre, ocurrida en 1871.",
+          "en": "When Maria Mathildis married in 1882, an extract of her father’s 1871 death record was presented."
+        }
+      ]
+    },
+    {
+      "key": "coleta",
+      "match": "Coleta",
+      "action": "update",
+      "child_key": "matilde",
+      "expected": {
+        "name": "Coleta",
+        "parent_role": "mother"
+      },
+      "set": {
+        "name": "Coleta Bultinck",
+        "parent_role": "mother"
+      },
+      "sources": [
+        "M82",
+        "EL"
+      ],
+      "editor_note": "Lectura del apellido en el matrimonio belga. Conservar también Bultynck para búsquedas. Omitir la edad como fecha de nacimiento.",
+      "search_variants": [
+        "Coleta Bultynck",
+        "Colette Bultinck",
+        "Coleta"
+      ],
+      "facts": [
+        {
+          "kind": "biography",
+          "sources": [
+            "M82"
+          ],
+          "es": "En 1882 vivía en Hansbeke y estuvo presente en la boda de su hija María Matilde.",
+          "en": "She lived in Hansbeke in 1882 and attended her daughter Maria Mathildis’s wedding."
+        }
+      ]
+    },
+    {
+      "key": "henricus",
+      "match": null,
+      "action": "add",
+      "child_key": "juan",
+      "expected": {},
+      "set": {
+        "name": "Henricus Van de Voorde",
+        "parent_role": "father",
+        "birth": "1793-11-17",
+        "birthplace": {
+          "es": "Hansbeke, Flandes Oriental, Bélgica",
+          "en": "Hansbeke, East Flanders, Belgium",
+          "country": "BE"
+        }
+      },
+      "sources": [
+        "M17",
+        "J23",
+        "M52"
+      ],
+      "editor_note": "Fecha leída en su matrimonio. Cotejar con el bautismo. El nombre también aparece como Hendrik.",
+      "search_variants": [
+        "Hendrik Van de Voorde",
+        "Henricus Vandevoorde"
+      ],
+      "facts": [
+        {
+          "kind": "biography",
+          "sources": [
+            "M17",
+            "J23"
+          ],
+          "es": "Era tejedor. Se casó con Marie De Weert en Hansbeke el 16 de enero de 1817.",
+          "en": "He was a weaver. He married Marie De Weert in Hansbeke on January 16, 1817."
+        },
+        {
+          "kind": "biography",
+          "sources": [
+            "J23",
+            "P55"
+          ],
+          "es": "En 1823 declaró que no sabía escribir. En 1855 su hijo ya firmaba el acta de nacimiento de Petrus.",
+          "en": "In 1823 he said he could not write. By 1855 his son signed Petrus’s birth record."
+        }
+      ]
+    },
+    {
+      "key": "marieweert",
+      "match": null,
+      "action": "add",
+      "child_key": "juan",
+      "expected": {},
+      "set": {
+        "name": "Marie De Weert",
+        "parent_role": "mother",
+        "birth": "1791-08-05",
+        "birthplace": {
+          "es": "Ursel, Flandes Oriental, Bélgica",
+          "en": "Ursel, East Flanders, Belgium",
+          "country": "BE"
+        }
+      },
+      "sources": [
+        "M17",
+        "J23",
+        "M52",
+        "IND"
+      ],
+      "editor_note": "Nacimiento según su matrimonio. Conservar las variantes De Weerdt y De Weerd.",
+      "search_variants": [
+        "Marie De Weerdt",
+        "Maria De Weert"
+      ],
+      "facts": [
+        {
+          "kind": "biography",
+          "sources": [
+            "M17"
+          ],
+          "es": "Nació en Ursel y trabajaba como hilandera en Hansbeke cuando se casó en 1817.",
+          "en": "She was born in Ursel and was a spinner living in Hansbeke when she married in 1817."
+        },
+        {
+          "kind": "context",
+          "sources": [
+            "M17",
+            "M52",
+            "HIS"
+          ],
+          "es": "Vivió bajo el gobierno francés, el Reino Unido de los Países Bajos y la Bélgica independiente.",
+          "en": "She lived under French rule, the United Kingdom of the Netherlands and independent Belgium."
+        }
+      ]
+    },
+    {
+      "key": "francies",
+      "match": null,
+      "action": "add",
+      "child_key": "virginia",
+      "expected": {},
+      "set": {
+        "name": "Francies Van Nevel",
+        "parent_role": "father",
+        "birth": {
+          "year": 1777,
+          "approximate": true
+        },
+        "birthplace": {
+          "es": "Nevele, Flandes Oriental, Bélgica",
+          "en": "Nevele, East Flanders, Belgium",
+          "country": "BE"
+        },
+        "death": "1823-09-19"
+      },
+      "sources": [
+        "M21",
+        "V22",
+        "M52",
+        "IND"
+      ],
+      "editor_note": "Año aproximado por edad al casarse y al declarar a su hija. Fallecimiento según el matrimonio de Virginie. Revisar en la defunción.",
+      "search_variants": [
+        "François Van Nevel",
+        "Francies Van Nevele"
+      ],
+      "facts": [
+        {
+          "kind": "biography",
+          "sources": [
+            "M21",
+            "IND"
+          ],
+          "es": "Era viudo de Marie Anne Claeys cuando se casó con Marie Thérèse Gyssels el 3 de septiembre de 1821.",
+          "en": "He was the widower of Marie Anne Claeys when he married Marie Thérèse Gyssels on September 3, 1821."
+        },
+        {
+          "kind": "biography",
+          "sources": [
+            "V22"
+          ],
+          "es": "Era tejedor. Su firma se conserva en la partida de nacimiento de su hija Virginia de 1822.",
+          "en": "He was a weaver. His signature survives on his daughter Virginia’s 1822 birth record."
+        }
+      ]
+    },
+    {
+      "key": "gyssels",
+      "match": null,
+      "action": "add",
+      "child_key": "virginia",
+      "expected": {},
+      "set": {
+        "name": "Marie Thérèse Gyssels",
+        "parent_role": "mother",
+        "birth": {
+          "year": 1786,
+          "approximate": true
+        },
+        "birthplace": {
+          "es": "Hansbeke, Flandes Oriental, Bélgica",
+          "en": "Hansbeke, East Flanders, Belgium",
+          "country": "BE"
+        }
+      },
+      "sources": [
+        "M21",
+        "V22",
+        "M52",
+        "IND"
+      ],
+      "editor_note": "Año calculado a partir de su edad declarada en 1821. En otros documentos figura como Theresia.",
+      "search_variants": [
+        "Theresia Gyssels",
+        "Maria Theresia Gysels"
+      ],
+      "facts": [
+        {
+          "kind": "biography",
+          "sources": [
+            "M21",
+            "M52"
+          ],
+          "es": "Figuraba como hilandera en 1821 y seguía figurando con ese oficio en la boda de su hija en 1852.",
+          "en": "She was listed as a spinner in 1821 and again at her daughter’s wedding in 1852."
+        },
+        {
+          "kind": "context",
+          "sources": [
+            "TEX",
+            "LOC"
+          ],
+          "es": "A mediados de la década de 1840 solo funcionaban 50 de los 200 telares de Hansbeke. El municipio repartió lino a las hilanderas.",
+          "en": "In the mid-1840s only 50 of Hansbeke’s 200 looms were working. The municipality supplied flax to spinners."
+        }
+      ]
+    },
+    {
+      "key": "benedictus",
+      "match": null,
+      "action": "add",
+      "child_key": "henricus",
+      "expected": {},
+      "set": {
+        "name": "Benedictus Dominicus Van de Voorde",
+        "parent_role": "father"
+      },
+      "sources": [
+        "M17",
+        "COL"
+      ],
+      "editor_note": "Ya había fallecido cuando se casó Henricus. La fecha parece ser el 2 de agosto de 1815 en Hansbeke. Confirmar en el registro de defunciones antes de cargarla.",
+      "search_variants": [],
+      "facts": [
+        {
+          "kind": "biography",
+          "sources": [
+            "M17"
+          ],
+          "es": "El matrimonio de Henricus en 1817 lo identifica como su padre y menciona que había muerto en Hansbeke.",
+          "en": "Henricus’s 1817 marriage record names him as his father and states that he had died in Hansbeke."
+        }
+      ]
+    },
+    {
+      "key": "teirlinck",
+      "match": null,
+      "action": "add",
+      "child_key": "henricus",
+      "expected": {},
+      "set": {
+        "name": "Theresia Teirlinck",
+        "parent_role": "mother"
+      },
+      "sources": [
+        "M17",
+        "COL"
+      ],
+      "editor_note": "La grafía del apellido también aparece en la genealogía de dos posibles hermanas de Henricus. No crear esas fichas sin cotejar las partidas.",
+      "search_variants": [],
+      "facts": [
+        {
+          "kind": "biography",
+          "sources": [
+            "M17"
+          ],
+          "es": "Era hilandera y asistió en 1817 al casamiento de su hijo Henricus con otra hilandera, Marie De Weert.",
+          "en": "She was a spinner and attended the 1817 marriage of her son Henricus to another spinner, Marie De Weert."
+        }
+      ]
+    },
+    {
+      "key": "jweert",
+      "match": null,
+      "action": "add",
+      "child_key": "marieweert",
+      "expected": {},
+      "set": {
+        "name": "Joannes De Weert",
+        "parent_role": "father"
+      },
+      "sources": [
+        "M17"
+      ],
+      "editor_note": "El matrimonio de su hija menciona su muerte en Ursel en mayo de 1805. Verificar el día en el original de defunción.",
+      "search_variants": [],
+      "facts": [
+        {
+          "kind": "biography",
+          "sources": [
+            "M17"
+          ],
+          "es": "Según el acta matrimonial de su hija Marie, murió en Ursel en 1805.",
+          "en": "His daughter Marie’s marriage record says he died in Ursel in 1805."
+        }
+      ]
+    },
+    {
+      "key": "plets",
+      "match": null,
+      "action": "add",
+      "child_key": "marieweert",
+      "expected": {},
+      "set": {
+        "name": "Joanna Catharina Plets",
+        "parent_role": "mother"
+      },
+      "sources": [
+        "M17"
+      ],
+      "editor_note": "La grafía Plets se lee en el acta de 1817. Buscar también Plet(s) y Pl[e]ts en Ursel y Aalter.",
+      "search_variants": [],
+      "facts": [
+        {
+          "kind": "biography",
+          "sources": [
+            "M17"
+          ],
+          "es": "Era hilandera en Aalter, escrito Aeltre en el registro. Asistió al casamiento de Marie en 1817.",
+          "en": "She was a spinner in Aalter, written Aeltre in the record. She attended Marie’s wedding in 1817."
+        }
+      ]
+    },
+    {
+      "key": "herman",
+      "match": null,
+      "action": "add",
+      "child_key": "francies",
+      "expected": {},
+      "set": {
+        "name": "Herman Van Nevel",
+        "parent_role": "father"
+      },
+      "sources": [
+        "M21"
+      ],
+      "editor_note": "El matrimonio de Francies dice que su padre murió en Nevele. Verificar la fecha en el registro local.",
+      "search_variants": [],
+      "facts": []
+    },
+    {
+      "key": "mgv",
+      "match": null,
+      "action": "review",
+      "child_key": "francies",
+      "expected": {},
+      "set": {
+        "name": "Marie Anne",
+        "parent_role": "mother"
+      },
+      "sources": [
+        "M21"
+      ],
+      "editor_note": "Apellido en revisión. No completar con el de su esposo ni confundir con Marie Anne Claeys, primera esposa de Francies.",
+      "search_variants": [],
+      "facts": [
+        {
+          "kind": "biography",
+          "sources": [
+            "M21",
+            "CAL",
+            "HIS"
+          ],
+          "es": "El casamiento de su hijo fecha su muerte en Nevele en nivoso del año V de la República Francesa.",
+          "en": "Her son’s marriage record dates her death in Nevele to Nivôse in Year V of the French Republic."
+        }
+      ]
+    },
+    {
+      "key": "pgyssels",
+      "match": null,
+      "action": "review",
+      "child_key": "gyssels",
+      "expected": {},
+      "set": {
+        "name": "Pieter Gyssels",
+        "parent_role": "father"
+      },
+      "sources": [
+        "M21"
+      ],
+      "editor_note": "La lectura de Pieter es probable. Confirmar el nombre en el bautismo de Marie Thérèse antes de publicar.",
+      "search_variants": [
+        "Peeter Gyssels",
+        "Pieter Gysels"
+      ],
+      "facts": []
+    },
+    {
+      "key": "mmg",
+      "match": null,
+      "action": "review",
+      "child_key": "gyssels",
+      "expected": {},
+      "set": {
+        "name": "Marie Magdalena",
+        "parent_role": "mother"
+      },
+      "sources": [
+        "M21"
+      ],
+      "editor_note": "No completar el apellido hasta verificarlo en el bautismo o en el matrimonio de la pareja.",
+      "search_variants": [],
+      "facts": []
+    }
+  ],
+  "collateral_notes": [
+    {
+      "name": "René Vandevoorde",
+      "sources": [
+        "R83",
+        "CE",
+        "IR",
+        "ID"
+      ],
+      "es": "Nació en Drongen el 4 de febrero de 1883 a las 22 y lo inscribieron al día siguiente. Muy probablemente es el Ireneo argentino por edad, padres y lugar natal, consignado como «Trongen» en Makallé. Guardar como hipótesis de identidad y evitar duplicarlo.",
+      "en": "Born in Drongen at 10 p.m. on February 4, 1883, registered the next day. Age, parents and birthplace strongly suggest he was the Ireneo recorded in Argentina. Keep this identification provisional."
+    },
+    {
+      "name": "Alphonsus Vandevoorde",
+      "sources": [
+        "A84",
+        "CE"
+      ],
+      "es": "Hijo de Petrus y Maria Mathildis, primer nacimiento anotado en Drongen en 1884. El día parece ser el 3 de enero, a las cinco de la mañana. No figura con ellos en el censo argentino de 1895. Se ignora si viajó.",
+      "en": "Son of Petrus and Maria Mathildis. His was the first birth registered in Drongen in 1884, apparently on January 3 at 5 a.m. He is absent from the household in the 1895 Argentine census. Whether he traveled is unknown."
+    }
+  ],
+  "research_notes": [
+    {
+      "title": "Dos firmas a ambos lados del Atlántico",
+      "text": "En la página de 1882 se distinguen las firmas de Petrus, Mathilde y J. B. Van de Voorde. En 1908 Pedro vuelve a firmar, esta vez como padre de la novia. Son un lindo par de imágenes para mostrar juntas, sin hacer una pericia de identidad por caligrafía.",
+      "sources": [
+        "F82",
+        "M3"
+      ]
+    },
+    {
+      "title": "Del telar al tren",
+      "text": "Henricus y Francies eran tejedores. Marie y Marie Thérèse eran hilanderas. Los hijos de ambas familias se casaron en 1852. La crisis del tejido manual está documentada en el pueblo. El estudio que cita actas municipales sitúa los 50 telares en funcionamiento ya en 1844 y una reseña local da la misma cifra para 1846. Evitar deducir que una persona concreta recibió asistencia.",
+      "sources": [
+        "M17",
+        "J23",
+        "M21",
+        "V22",
+        "M52",
+        "TEX",
+        "LOC"
+      ]
+    },
+    {
+      "title": "Un alcalde con dirección conocida",
+      "text": "Charles de Seille aparece como alcalde en las partidas de Virginie y Joannes. Una historia local lo sitúa entre 1819 y 1831 en el castillo de Sel, Voordestraat 7, Hansbeke. Era la residencia del funcionario, no la de la familia.",
+      "sources": [
+        "V22",
+        "J23",
+        "LOC"
+      ]
+    },
+    {
+      "title": "Antes de que existiera Bélgica",
+      "text": "En el matrimonio de Francies se lee una fecha en el calendario francés para su madre. En 1822 y 1823, al nacer Virginie y Joannes, Hansbeke formaba parte del Reino Unido de los Países Bajos. En 1852 se casaron en la Bélgica independiente.",
+      "sources": [
+        "M21",
+        "CAL",
+        "V22",
+        "J23",
+        "M52",
+        "HIS"
+      ]
+    },
+    {
+      "title": "La pista argentina",
+      "text": "La campaña de Darío Beccar ofreció pasajes en Flandes Oriental. El primer embarque subsidiado desde Amberes fue en septiembre de 1888. Priorizar 1888 y 1889 al buscar listas. No hay prueba individual de subsidio, barco, puerto o fecha de llegada.",
+      "sources": [
+        "MIG",
+        "CE",
+        "A84",
+        "M1",
+        "DE"
+      ]
+    },
+    {
+      "title": "Qué queda por verificar",
+      "text": "Buscar el nacimiento de Maria Mathildis en enero de 1857, con Nevele como pista a contrastar. Para Bruno, comprobar Halluin, departamento del Norte de Francia, el 1 de diciembre de 1871. El nombre está partido entre dos líneas. No asignar estos lugares como ciertos. Revisar las bajas del registro de población de Drongen y las defunciones locales para encontrar el destino de Alphonsus.",
+      "sources": [
+        "M82",
+        "A84"
+      ]
+    }
+  ],
+  "sources": {
+    "CE": {
+      "title": "Segundo Censo Nacional, 1895. Empedrado, primera sección rural, renglones 6–10",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:S3HY-66TJ-P"
+    },
+    "EL": {
+      "title": "Nacimiento de Elena, hermana de Delfina. Pedro declara la filiación de ambos padres y los nombres de los cuatro abuelos",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3QHV-J36C-39WD-8"
+    },
+    "M1": {
+      "title": "Registro Civil de Resistencia, 22 de febrero de 1908. Matrimonio Zampa–Van de Voorde, datos de los contrayentes, padres y consentimiento",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3QHV-P3J3-X9ZF-F"
+    },
+    "M3": {
+      "title": "Matrimonio, tercera página. Firmas de Santiago, Delfina y Pedro, antes del acta 8",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3QHV-P3J3-X9Z3-N"
+    },
+    "DE": {
+      "title": "Defunción de Delfina Vandevoorde de Zampa, Resistencia, junio de 1981. Diferenciar fecha de muerte e inscripción",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3QHV-J3DX-93SP"
+    },
+    "IR": {
+      "title": "Matrimonio de Ireneo Van de Voorde, Makallé, 15 de mayo de 1943",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3QHV-23XQ-S2DS"
+    },
+    "ID": {
+      "title": "Defunción de Ireneo Van de Voorde, 1958",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3QHV-V3XQ-SBY2"
+    },
+    "P55": {
+      "title": "Hansbeke · Nacimiento de Petrus, 1855, n.º 10, arriba a la izquierda",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:S7WF-96Y5-J9"
+    },
+    "M82": {
+      "title": "Hansbeke · Matrimonio de Petrus y Maria Mathildis, 27 de abril de 1882, n.º 4, abajo a la derecha",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:33S7-8B2S-ZC"
+    },
+    "F82": {
+      "title": "Hansbeke · Continuación del matrimonio de 1882 y firmas, página izquierda",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:33SQ-GB2S-J3"
+    },
+    "R83": {
+      "title": "Drongen · Nacimiento de René, 1883, n.º 10",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:33S7-9P6M-9K6"
+    },
+    "A84": {
+      "title": "Drongen · Nacimiento de Alphonsus, enero de 1884, n.º 1",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:33S7-9P6M-9FP"
+    },
+    "J23": {
+      "title": "Hansbeke · Nacimiento de Jan Baptiste, 1823, n.º 64, arriba a la izquierda",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:S7WF-9X6P-P9"
+    },
+    "V22": {
+      "title": "Hansbeke · Nacimiento de Virginia, 1822, n.º 49, arriba a la derecha",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:S7WF-9X61-G9"
+    },
+    "M52": {
+      "title": "Hansbeke · Matrimonio Van de Voorde y Van Nevel, 12 de mayo de 1852, n.º 6, página izquierda",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:SQWX-YYF3-9"
+    },
+    "M17": {
+      "title": "Hansbeke · Matrimonio Vandevoorde y De Weert, 16 de enero de 1817, página izquierda",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:S7WF-9QX1-M9"
+    },
+    "M21": {
+      "title": "Hansbeke · Matrimonio Van Nevel y Gyssels, 3 de septiembre de 1821, página derecha",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:S7WX-9789-M9"
+    },
+    "IND": {
+      "title": "Familiekunde Deinze · Índice de matrimonios de Nevele y sus localidades, 1796–1910. Buscar por los dos cónyuges",
+      "url": "https://www.familiekundedeinze.be/wp-content/uploads/2024/01/Huwelijken-fusie-Nevele-1796-1910.pdf"
+    },
+    "TEX": {
+      "title": "Het Land van Nevele · Crisis textil, asistencia y actas del consejo municipal de 1844",
+      "url": "https://www.landvannevele.com/upload/1/paginas/het%20klooster%20van%20hansbeke.pdf#page=7"
+    },
+    "LOC": {
+      "title": "Recorrido por Hansbeke · Telares, casa del alcalde Charles de Seille y edificios históricos",
+      "url": "https://mijnplatteland.com/meetjesland/hansbeke/nl/wandeling.php"
+    },
+    "HIS": {
+      "title": "Bélgica · The Belgian Monarchy, ocupación francesa, Países Bajos y revolución de 1830",
+      "url": "https://www.belgium.be/sites/default/files/downloads/280410_monarchie_EN.pdf#page=12"
+    },
+    "CAL": {
+      "title": "Senado francés · Correspondencia entre los calendarios republicano y gregoriano",
+      "url": "https://www.senat.fr/connaitre-le-senat/lhistoire-du-senat/dossiers-dhistoire/le-senat-conservateur/tableau-de-concordance-entre-les-calendriers-republicain-et-gregorien.html"
+    },
+    "MIG": {
+      "title": "Alejandro Fernández · Estudio sobre emigración subvencionada. Apartado sobre la oficina de Bruselas, pp. 162–163",
+      "url": "https://pdfs.semanticscholar.org/1633/14b4da5ec948344128792eb6e2ad88eb01b8.pdf#page=8"
+    },
+    "COL": {
+      "title": "Dobbel-Beker · Genealogía secundaria de Monica y Sophia, hijas de Benedictus Dominicus y Theresia Teirlinck. Pista para cotejar en la parroquia",
+      "url": "https://dobbel-beker.be/GensdataWEBPubliek/indexpubliek000615.htm"
+    },
+    "RAIL": {
+      "title": "Inventario del patrimonio flamenco · Estación de Hansbeke y línea Gante–Brujas",
+      "url": "https://inventaris.onroerenderfgoed.be/erfgoedobjecten/35215"
+    }
+  }
+}

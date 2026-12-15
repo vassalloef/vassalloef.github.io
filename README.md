@@ -26,6 +26,9 @@ excluded from the selected tree. The `-edits.json` file records the family's sub
 end the Rodino line at Bernardino (excluding Francesco and his ancestors),
 remove incomplete parent couples, normalize names and accents, and fill missing
 birth countries from the family's information. It adds no unverified towns.
+Its `personOverrides` also applies the family's dated corrections to birth
+dates and places; `correctionNotes` preserves their provenance without changing
+the original FamilySearch transcription.
 These are the site's contributed tree facts, not independent verification of
 historical documents.
 
@@ -45,14 +48,72 @@ names, approximate dates, duplicate parent couples, and rejected links.
 records explicit choices. Conflicting family dates are preserved; blank source
 fields do not erase family knowledge. The family supplied Spain for missing
 countries in the Galician branches and Italy for the remaining new ancestors;
-these overrides add no towns
+these initial overrides add no towns
 and do not alter the original transcription.
+The 2026-12-15 documentary supplement is preserved verbatim in
+`docs/silvia-zampa-research-2026-12-15.json` and `.md`, and included in the text
+archive. It corrects Delfina to 20 July 1890 – 20 June 1981, Empedrado,
+Corrientes; Pedro Van de Voorde and María Matilde d’Haenens now have Belgian
+flags. Explicit `personOverrides` take precedence over the original snapshot.
+The estimated birth years 1855/1857 remain in the research archive. That first supplement left four grandparents archived while Virginie and
+Coleta had no confirmed surname. The later Belgian supplement resolves both
+couples and adds 12 displayed ancestors. The complete-couple rule still excludes
+Herman Van Nevel / Marie Anne and the reviewed Gyssels parents. All proposals,
+including those excluded, remain archived verbatim in
+`docs/belgian-branch-research-2026-12-15.json` and `.md`.
+`additionalPeople` supplies stable local IDs for documented ancestors without
+FamilySearch profile IDs. Pedro now has the exact birth 5 March 1855 in
+Hansbeke; María Matilde has January 1857, with the day and town still unknown.
+The 26 admitted bilingual facts replace only two superseded facts and retain
+earlier Argentine notes. Estimated years and unverified death/place readings
+stay in the archive. New birth markers cover Hansbeke, Ursel, and Nevele. The 53
+bilingual facts retain source references in the supplement and prefix
+context/inference in card notes, preserving earlier personal notes.
+
 The impossible Codutti parent link and the disputed Metica parent link are
 excluded from display. Research files are outside Hugo's published content.
 
 Run `python3 scripts/import_maternal_familysearch.py` to regenerate the maternal
 text and website data, or add `--check` to verify synchronization. Both importers
 work offline, leave FamilySearch untouched, and preserve the other branches.
+
+Two birthplace maps follow the tree: Argentina/Uruguay and Spain/Italy/Belgium. They
+include only displayed ancestors with a recorded locality, currently 64 people
+in 32 places. `data/family_places.json` groups spelling and historical province
+variants by locality, with reviewed coordinates and GeoNames source links.
+`docs/family-map-geodata.json` records the geographic selection and homonym
+decisions. Country-only records appear in the expandable directory and are never mapped
+to a capital, country center, or inferred town. Belgium uses the same locality
+points and clustering as the other countries, with no country shading or label.
+The six older Belgian ancestors with no country supplied by the documents now
+have Belgian flags at the family’s request; their towns remain unknown.
+The old Natural Earth outline is retained only in the geographic research archive.
+The original family records are unchanged.
+
+Leaflet 1.9.4 is vendored in `static/vendor/leaflet/` with its BSD license.
+Map backgrounds use standard OpenStreetMap tiles with visible attribution and
+an origin-only Referer. Maps initialize as they approach the viewport, and
+download only the tiles currently displayed. Coordinates are local, from the
+GeoNames country dumps (CC BY 4.0); no geocoding requests or family names are
+sent to an external service at runtime. Map backgrounds require a connection;
+the expandable place directory remains available without tiles or JavaScript.
+Wheel zoom is disabled so ordinary page scrolling stays predictable; use the
+zoom controls, double click, keyboard, or touch gestures. Nearby localities
+group by their distance in screen pixels; `+N` counts localities, not relatives.
+Clicking a group zooms in. Individual points label cities when space permits
+and show relatives on hover, focus, or tap.
+
+Run `node --test scripts/family-maps.test.cjs` for the zoom grouping and label
+checks. The production build also checks coordinate ranges, unique aliases,
+and that both maps include exactly the appropriate people in both languages.
+
+Personal card notes live in `data/family_notes.json`, keyed by the existing
+person IDs, with Spanish (`es`) and optional English (`en`) text. They are
+separate from FamilySearch records so re-imports cannot erase them. Only cards
+with a note are focusable and open the note panel on hover, focus, or tap;
+flags and dates retain their own details. Enter opens the panel for keyboard
+reading, Escape closes it, and long notes scroll inside the panel. Both text
+research archives also include the Spanish personal notes for their branch.
 
 ## Reading list
 

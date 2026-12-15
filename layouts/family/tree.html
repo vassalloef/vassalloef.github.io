@@ -12,10 +12,14 @@
   <title>{{ $t.title }} · Fabrizio Vassallo</title>
   <link rel="icon" href="{{ "favicon.svg" | relURL }}" type="image/svg+xml">
   <link rel="preload" href="{{ "fonts/nunito-sans-latin.woff2" | relURL }}" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="{{ "vendor/leaflet/leaflet.css" | relURL }}">
   {{ $css := resources.Get "family.css" | minify | fingerprint }}
   <link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
   {{ $js := resources.Get "family.js" | minify | fingerprint }}
   <script src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}" defer></script>
+  <script src="{{ "vendor/leaflet/leaflet.js" | relURL }}" defer></script>
+  {{ $maps := slice (resources.Get "family-map-core.js") (resources.Get "family-maps.js") | resources.Concat "family-map-bundle.js" | minify | fingerprint }}
+  <script src="{{ $maps.RelPermalink }}" integrity="{{ $maps.Data.Integrity }}" defer></script>
 </head>
 <body>
   <a class="family-skip" href="#tree">{{ $t.skip }}</a>
@@ -38,14 +42,20 @@
         <div id="tree" class="tree-viewport" tabindex="0" role="region" aria-label="{{ $t.explore }}">
           <div class="tree-stage"><div class="tree-world">
             <svg class="tree-connectors" aria-hidden="true"></svg>
-            <ol class="ancestor-list" role="list">{{ partial "family-person.html" (dict "people" $family.people "id" $family.root "t" $t "generation" 0 "side" "root" "path" "root") }}</ol>
+            <ol class="ancestor-list" role="list">{{ partial "family-person.html" (dict "people" $family.people "id" $family.root "t" $t "notes" .Site.Data.family_notes "lang" $lang "generation" 0 "side" "root" "path" "root") }}</ol>
           </div></div>
         </div>
         <div class="tree-caption"><span class="tree-hint" hidden><svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M10 2v16M2 10h16M7 5l3-3 3 3M7 15l3 3 3-3M5 7l-3 3 3 3M15 7l3 3-3 3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>{{ $t.hint }}</span><span>{{ $t.note }}</span></div>
       </section>
+      {{ partial "family-maps.html" (dict "t" $t "family" $family "places" .Site.Data.family_places.places "regions" .Site.Data.family_places.regions) }}
     </main>
     <footer class="family-footer"><span class="footer-sprout" aria-hidden="true">✦</span> Vassallo · Lentati</footer>
   </div>
   <div class="birthplace-tooltip" id="birthplace-tooltip" role="tooltip" hidden><span>{{ $t.birthplace }}</span><strong></strong></div>
+  <span class="family-sr-only" id="person-note-hint">{{ $t.personalNoteHint }}</span>
+  <aside class="person-note-panel" id="person-note-panel" role="dialog" aria-modal="false" aria-labelledby="person-note-label person-note-name" tabindex="-1" hidden>
+    <div class="person-note-header"><div><span id="person-note-label">{{ $t.personalNote }}</span><h2 id="person-note-name"></h2></div><button type="button" class="person-note-close" aria-label="{{ $t.closeNote }}">×</button></div>
+    <div class="person-note-body" tabindex="0" aria-label="{{ $t.personalNote }}"></div>
+  </aside>
 </body>
 </html>

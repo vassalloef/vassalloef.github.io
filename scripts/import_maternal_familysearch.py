@@ -5,7 +5,7 @@ import json
 import sys
 from pathlib import Path
 
-from family_research import raw_archive
+from family_research import raw_archive, personal_notes
 from import_familysearch import curate_people, display_date, exact_date
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -15,7 +15,7 @@ ORIGINAL = DOCS / 'familysearch-maternal-original.json'
 EDITS = DOCS / 'familysearch-maternal-edits.json'
 TEXT = DOCS / 'familysearch-maternal.txt'
 COUNTRIES = {'argentina': 'AR', 'uruguay': 'UY', 'italia': 'IT', 'italy': 'IT', 'españa': 'ES', 'spain': 'ES'}
-COUNTRY_NAMES = {'AR': 'Argentina', 'UY': 'Uruguay', 'IT': 'Italia', 'ES': 'España'}
+COUNTRY_NAMES = {'AR': 'Argentina', 'UY': 'Uruguay', 'IT': 'Italia', 'ES': 'España', 'BE': 'Bélgica'}
 
 
 def profile_id(link):
@@ -99,12 +99,22 @@ def merge_person(profile, original, profiles, edits):
 
 
 def prepare(family, profiles, original, edits):
-    managed = set(original['people']) | {source_id_to_local(key, edits) for key in profiles}
+    additions = edits.get('additionalPeople', {})
+    managed = set(original['people']) | {source_id_to_local(key, edits) for key in profiles} | set(additions)
     people = {key: copy.deepcopy(p) for key, p in family['people'].items() if key not in managed}
     people.update(copy.deepcopy(original['people']))
     for source_id, profile in profiles.items():
         key = source_id_to_local(source_id, edits)
         people[key] = merge_person(profile, original['people'].get(key, {}), profiles, edits)
+    # Documentary ancestors without a FamilySearch profile retain stable local IDs.
+    people.update(copy.deepcopy(additions))
+    # Later documentary corrections take precedence over the archived tree snapshot.
+    for key, changes in edits.get('personOverrides', {}).items():
+        assert key in people, f'Correction for an unknown person: {key}'
+        for event in ('birth', 'death'):
+            if event + 'Date' in changes:
+                people[key].pop(event + 'Year', None)
+        people[key].update(changes)
     return curate_people(people, family['root'], edits)
 
 
@@ -146,6 +156,11 @@ def research_text(profiles, original, people, edits):
         'DECISIONES Y DISCREPANCIAS',
     ]
     lines.extend('- ' + note for note in edits['notes'])
+    for supplement in edits.get('researchSupplements', []):
+        # Markdown hard-break spaces have no meaning in this plain-text appendix.
+        # The separate original supplement files remain byte-for-byte intact.
+        source_text = '\n'.join(line.rstrip() for line in (DOCS / supplement).read_text().splitlines())
+        lines += ['', 'INVESTIGACIÓN COMPLEMENTARIA — ' + supplement, source_text, '']
     lines += ['', 'ÁRBOL SELECCIONADO PARA LA PÁGINA', 'Cada sangría representa una generación.', '']
 
     def tree(key, depth=0, label=''):
@@ -167,6 +182,7 @@ def research_text(profiles, original, people, edits):
     for key in original['roots']:
         tree(key)
     lines += [
+        personal_notes({key: person for key, person in people.items() if key in maternal}),
         'DATOS FAMILIARES ANTERIORES A ESTA REVISIÓN',
         'Copia íntegra: conserva también los valores que difieren de FamilySearch.',
         json.dumps(original, ensure_ascii=False, indent=2),

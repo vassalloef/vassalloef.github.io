@@ -9,7 +9,7 @@ import re
 import sys
 from datetime import date
 from pathlib import Path
-from family_research import raw_archive
+from family_research import raw_archive, personal_notes
 
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE = ROOT / 'docs/familysearch-rodolfo-vassallo.jsonl'
@@ -79,6 +79,8 @@ def make_person(profile, edits):
     for relation in ('mother', 'father'):
         if relation in profile:
             result[relation] = local_id(profile[relation])
+    # Family corrections override the displayed values, not the archived source.
+    result.update(edits.get('personOverrides', {}).get(profile['id'], {}))
     return result
 
 
@@ -118,7 +120,7 @@ def display_date(value):
     return '/'.join(reversed(value.split('-')))
 
 
-def text_tree(profiles, people):
+def text_tree(profiles, people, edits):
     selected = {key: person for key, person in people.items() if person.get('familysearchId') in profiles}
 
     def depth(key):
@@ -141,8 +143,9 @@ def text_tree(profiles, people):
         '- Se omiten parejas incompletas y su ascendencia. Se excluye a Francesco',
         '  Rodino y su ascendencia; esa línea termina en Bernardino Rodino.',
         '- Los países que faltaban fueron indicados por la familia: Italia,',
-        '  salvo Elena Eyarche, nacida en Argentina. No se agregan localidades.',
-        '- Los lugares conservan el texto de la ficha, con espacios normalizados.',
+        '  salvo Elena Eyarche, nacida en Argentina. No se inventan localidades.',
+        '- Los lugares conservan el texto de la ficha, salvo las correcciones',
+        '  familiares documentadas más abajo, con espacios normalizados.',
         '- Se transcriben los datos y vínculos de FamilySearch; esta recopilación',
         '  no constituye una comprobación independiente de documentos históricos.',
         '- El archivo JSONL conserva las 46 fichas originales, incluidas las ramas',
@@ -151,11 +154,12 @@ def text_tree(profiles, people):
         'Discrepancias para revisar:',
         '- Aquiles Miguel Vassallo (GZF5-FGF): la ficha de nacimiento dice día 24;',
         '  la fecha normalizada y el encabezado dicen 25. Se transcribe 24/09/1864.',
-        '- Anna Maria Vera (G5JD-3HT): el lugar escrito es "Rocchetta Cario",',
-        '  asociado por FamilySearch a una localidad de Caserta, Campania.',
-        '  Se conserva el lugar escrito sin agregar esa provincia o región.',
         '- Varias localidades tienen provincias distintas entre el texto original',
-        '  y la normalización de FamilySearch. Se conserva el texto original.',
+        '  y la normalización de FamilySearch. Se conserva el texto original salvo',
+        '  las correcciones familiares documentadas a continuación.',
+        '',
+        'Correcciones aportadas por la familia:',
+        *['- ' + note for note in edits.get('correctionNotes', [])],
         '',
         'ÁRBOL (cada nivel de sangría representa una generación)',
         '',
@@ -198,10 +202,11 @@ def main():
     imported = {local_id(row['id']): make_person(row, edits) for row in rows}
     family_path = ROOT / 'data/family.json'
     family = json.loads(family_path.read_text())
-    expected_people = {key: person for key, person in family['people'].items() if key not in imported}
+    expected_people = dict(family['people'])
     expected_people.update(imported)
     expected_people = curate_people(expected_people, family['root'], edits)
-    text = text_tree(profiles, expected_people) + '\n' + raw_archive(profiles, expected_people)
+    notes = personal_notes({key: p for key, p in expected_people.items() if p.get('familysearchId') in profiles})
+    text = text_tree(profiles, expected_people, edits) + '\n' + notes + '\n' + raw_archive(profiles, expected_people)
     if '--check' in sys.argv:
         assert TEXT.read_text() == text, 'Text tree is out of sync with the transcription'
         assert family['people'] == expected_people, 'Website data is out of sync with the curated transcription'

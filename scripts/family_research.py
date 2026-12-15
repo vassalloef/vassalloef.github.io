@@ -1,5 +1,17 @@
 """Readable, lossless research appendices; display pruning never edits the source."""
 import json
+from pathlib import Path
+
+
+def personal_notes(people):
+    notes = json.loads((Path(__file__).resolve().parents[1] / 'data/family_notes.json').read_text())
+    selected = [(person['name'], key, notes[key]['es']) for key, person in people.items() if key in notes]
+    if not selected:
+        return ''
+    lines = ['NOTAS PERSONALES DE FABRIZIO', 'Se conservan aparte de la transcripción de FamilySearch.', '']
+    for name, key, text in selected:
+        lines.extend([f'{name} [{key}]', text, ''])
+    return '\n'.join(lines)
 
 
 def raw_archive(profiles, people):

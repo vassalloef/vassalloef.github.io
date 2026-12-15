@@ -13,8 +13,9 @@ Criterios:
 - Se omiten parejas incompletas y su ascendencia. Se excluye a Francesco
   Rodino y su ascendencia; esa línea termina en Bernardino Rodino.
 - Los países que faltaban fueron indicados por la familia: Italia,
-  salvo Elena Eyarche, nacida en Argentina. No se agregan localidades.
-- Los lugares conservan el texto de la ficha, con espacios normalizados.
+  salvo Elena Eyarche, nacida en Argentina. No se inventan localidades.
+- Los lugares conservan el texto de la ficha, salvo las correcciones
+  familiares documentadas más abajo, con espacios normalizados.
 - Se transcriben los datos y vínculos de FamilySearch; esta recopilación
   no constituye una comprobación independiente de documentos históricos.
 - El archivo JSONL conserva las 46 fichas originales, incluidas las ramas
@@ -23,11 +24,17 @@ Criterios:
 Discrepancias para revisar:
 - Aquiles Miguel Vassallo (GZF5-FGF): la ficha de nacimiento dice día 24;
   la fecha normalizada y el encabezado dicen 25. Se transcribe 24/09/1864.
-- Anna Maria Vera (G5JD-3HT): el lugar escrito es "Rocchetta Cario",
-  asociado por FamilySearch a una localidad de Caserta, Campania.
-  Se conserva el lugar escrito sin agregar esa provincia o región.
 - Varias localidades tienen provincias distintas entre el texto original
-  y la normalización de FamilySearch. Se conserva el texto original.
+  y la normalización de FamilySearch. Se conserva el texto original salvo
+  las correcciones familiares documentadas a continuación.
+
+Correcciones aportadas por la familia:
+- 15/12/2026 — Felipe Epifanio Vassallo (G31Z-H89): nacimiento el 01/05/1900. La fecha 13/07/1901 transcrita de FamilySearch corresponde al bautismo, según la familia; no se usa como nacimiento.
+- 15/12/2026 — Aquiles Miguel Vassallo (GZF5-FGF): nacimiento en San Martino d'Albaro, Genova, Italia, según su partida matrimonial citada por la familia. Reemplaza San Francesco d'Albaro; se mantiene la fecha de nacimiento existente.
+- 15/12/2026 — Anna María Vera (G5JD-3HT): se corrige Rocchetta Cario por Rocchetta Cairo, Italia. La grafía anterior y la asociación de FamilySearch a Caserta, Campania, se conservan únicamente en la transcripción original.
+- 15/12/2026 — María Rodino (KGT6-DW6) y Epifanio Satragno (KGT6-DWD): se uniforma el lugar de nacimiento como Rocchetta Cairo, Cairo Montenotte, Savona, Liguria, Italia, usando la división administrativa actual indicada por la familia.
+- 15/12/2026 — Ángelo Vassallo (GRSF-Y2W): se incorpora 1821 como año de nacimiento aportado por la familia. La ficha original decía aproximadamente 1821; ese valor original permanece archivado sin alteración.
+- 15/12/2026 — Lorenzo Satragno (G5JD-8YJ): se comprueba que el nacimiento de 1784 ya estaba incluido y se conserva.
 
 ÁRBOL (cada nivel de sangría representa una generación)
 
@@ -38,7 +45,7 @@ Rodolfo Alberto Vassallo
   Perfil: https://www.familysearch.org/en/tree/person/details/GG5D-PC3
 
   Padre: Felipe Epifanio Vassallo
-    Nacimiento: 13/07/1901
+    Nacimiento: 01/05/1900
     Defunción: ?
     Lugar de nacimiento: San Justo, La Matanza, Buenos Aires, Argentina
     Perfil: https://www.familysearch.org/en/tree/person/details/G31Z-H89
@@ -46,10 +53,12 @@ Rodolfo Alberto Vassallo
     Padre: Aquiles Miguel Vassallo
       Nacimiento: 24/09/1864
       Defunción: 22/07/1945
-      Lugar de nacimiento: San Francesco d'Albaro, Genova, Italia
+      Lugar de nacimiento: San Martino d'Albaro, Genova, Italia
       Perfil: https://www.familysearch.org/en/tree/person/details/GZF5-FGF
 
       Padre: Ángelo Vassallo
+        Nacimiento: 1821
+        Defunción: ?
         Lugar de nacimiento: San Martino d'Albaro, Genova, Genova, Italia
         Perfil: https://www.familysearch.org/en/tree/person/details/GRSF-Y2W
 
@@ -83,7 +92,7 @@ Rodolfo Alberto Vassallo
       Padre: Epifanio Satragno
         Nacimiento: 31/10/1825
         Defunción: 02/05/1903
-        Lugar de nacimiento: Rocchetta Cairo, Cairo Montenotte, Genova, Liguria, Italia
+        Lugar de nacimiento: Rocchetta Cairo, Cairo Montenotte, Savona, Liguria, Italia
         Perfil: https://www.familysearch.org/en/tree/person/details/KGT6-DWD
 
         Padre: Lorenzo Satragno
@@ -105,7 +114,7 @@ Rodolfo Alberto Vassallo
         Madre: Anna María Vera
           Nacimiento: 1797
           Defunción: 27/09/1876
-          Lugar de nacimiento: Rocchetta Cario, Italia
+          Lugar de nacimiento: Rocchetta Cairo, Italia
           Perfil: https://www.familysearch.org/en/tree/person/details/G5JD-3HT
 
           Padre: Bartolomeo Vera
@@ -123,7 +132,7 @@ Rodolfo Alberto Vassallo
       Madre: María Rodino
         Nacimiento: 13/06/1827
         Defunción: ?
-        Lugar de nacimiento: Rocchetta Cairo, Cairo Montenotte, Genova, Italia
+        Lugar de nacimiento: Rocchetta Cairo, Cairo Montenotte, Savona, Liguria, Italia
         Perfil: https://www.familysearch.org/en/tree/person/details/KGT6-DW6
 
         Padre: Giovanni Battista Rodino
@@ -199,6 +208,12 @@ Rodolfo Alberto Vassallo
     Lugar de nacimiento: Argentina
     Perfil: https://www.familysearch.org/en/tree/person/details/GLZ1-CNQ
     Fin de la rama incluida.
+
+NOTAS PERSONALES DE FABRIZIO
+Se conservan aparte de la transcripción de FamilySearch.
+
+Giovanni Battista Rodino [fs-g451-7d6]
+En 1812 aceptó, a cambio de un pago, reemplazar a un conscripto que quería evitar ir a la guerra. Sirvió en el ejército de Napoleón entre 1813 y 1814 y desertó en 1814.
 
 FICHAS ORIGINALES COMPLETAS
 Se conservan literalmente los valores recopilados, incluso las fechas

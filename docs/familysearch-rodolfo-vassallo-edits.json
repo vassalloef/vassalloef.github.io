@@ -3,6 +3,22 @@
   "requireCompleteParentPairs": true,
   "missingBirthCountry": "IT",
   "birthCountryOverrides": {"GLZ1-CNQ": "AR"},
+  "personOverrides": {
+    "G31Z-H89": {"birthDate": "1900-05-01"},
+    "GZF5-FGF": {"birthPlace": "San Martino d'Albaro, Genova"},
+    "G5JD-3HT": {"birthPlace": "Rocchetta Cairo"},
+    "KGT6-DW6": {"birthPlace": "Rocchetta Cairo, Cairo Montenotte, Savona, Liguria"},
+    "KGT6-DWD": {"birthPlace": "Rocchetta Cairo, Cairo Montenotte, Savona, Liguria"},
+    "GRSF-Y2W": {"birthDate": "1821"}
+  },
+  "correctionNotes": [
+    "15/12/2026 — Felipe Epifanio Vassallo (G31Z-H89): nacimiento el 01/05/1900. La fecha 13/07/1901 transcrita de FamilySearch corresponde al bautismo, según la familia; no se usa como nacimiento.",
+    "15/12/2026 — Aquiles Miguel Vassallo (GZF5-FGF): nacimiento en San Martino d'Albaro, Genova, Italia, según su partida matrimonial citada por la familia. Reemplaza San Francesco d'Albaro; se mantiene la fecha de nacimiento existente.",
+    "15/12/2026 — Anna María Vera (G5JD-3HT): se corrige Rocchetta Cario por Rocchetta Cairo, Italia. La grafía anterior y la asociación de FamilySearch a Caserta, Campania, se conservan únicamente en la transcripción original.",
+    "15/12/2026 — María Rodino (KGT6-DW6) y Epifanio Satragno (KGT6-DWD): se uniforma el lugar de nacimiento como Rocchetta Cairo, Cairo Montenotte, Savona, Liguria, Italia, usando la división administrativa actual indicada por la familia.",
+    "15/12/2026 — Ángelo Vassallo (GRSF-Y2W): se incorpora 1821 como año de nacimiento aportado por la familia. La ficha original decía aproximadamente 1821; ese valor original permanece archivado sin alteración.",
+    "15/12/2026 — Lorenzo Satragno (G5JD-8YJ): se comprueba que el nacimiento de 1784 ya estaba incluido y se conserva."
+  ],
   "nameWords": {
     "Maria": "María",
     "Jose": "José",

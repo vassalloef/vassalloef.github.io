@@ -1,0 +1,47 @@
+{{ $t := .t.maps }}
+{{ $family := .family }}
+{{ $countries := .t.countries }}
+{{ $sites := slice }}
+{{ $regions := slice }}
+{{ range .places }}
+  {{ $place := . }}
+  {{ $people := slice }}
+  {{ range $id, $person := $family.people }}
+    {{ if and (ne $id $family.root) (eq $person.birthCountry $place.country) (in $place.aliases $person.birthPlace) }}
+      {{ $people = $people | append (dict "id" $id "name" $person.name) }}
+    {{ end }}
+  {{ end }}
+  {{ if $people }}
+    {{ $sites = $sites | append (dict "id" .id "name" .name "country" .country "lat" .lat "lon" .lon "people" (sort $people "name")) }}
+  {{ end }}
+{{ end }}
+{{ range .regions }}
+  {{ $region := . }}
+  {{ $people := slice }}
+  {{ range $id, $person := $family.people }}
+    {{ if and (ne $id $family.root) (eq $person.birthCountry $region.country) (not $person.birthPlace) }}
+      {{ $people = $people | append (dict "id" $id "name" $person.name) }}
+    {{ end }}
+  {{ end }}
+  {{ if $people }}
+    {{ $regions = $regions | append (dict "id" .id "name" (index $countries .country) "country" .country "precision" "country" "people" (sort $people "name")) }}
+  {{ end }}
+{{ end }}
+<section id="birthplaces" class="family-maps" aria-labelledby="birth-maps-title">
+  <div class="maps-intro"><h2 id="birth-maps-title">{{ $t.title }}</h2><p>{{ $t.intro }}</p></div>
+  <div class="birth-maps-grid">
+    {{ range slice (dict "id" "south-america" "title" $t.southAmerica "countries" (slice "AR" "UY")) (dict "id" "europe" "title" $t.europe "countries" (slice "ES" "IT" "BE")) }}
+      {{ $region := . }}
+      {{ $localities := where $sites "country" "in" .countries }}
+      {{ $countryRegions := where $regions "country" "in" .countries }}
+      <section class="birth-map-card" data-countries="{{ delimit .countries "," }}" aria-labelledby="map-title-{{ .id }}">
+        <header class="map-card-header"><div><h3 id="map-title-{{ .id }}">{{ .title }}</h3><p>{{ len $localities }} {{ $t.localities }}{{ with $countryRegions }} · {{ len . }} {{ if eq (len .) 1 }}{{ $t.countryOnly }}{{ else }}{{ $t.countryOnlyPlural }}{{ end }}{{ end }}</p></div><button type="button" class="map-reset" aria-label="{{ $t.reset }} · {{ .title }}" title="{{ $t.reset }}"><svg viewBox="0 0 20 20" width="20" height="20" fill="none" aria-hidden="true"><path d="M4 7a6.5 6.5 0 1 1-.3 5M4 3v4h4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>{{ $t.reset }}</span></button></header>
+        <div id="birth-map-{{ .id }}" class="birth-map" role="region" aria-label="{{ $t.map }} · {{ .title }}"><p class="map-status" role="status">{{ $t.loading }}</p></div>
+      </section>
+    {{ end }}
+  </div>
+  <p class="maps-hint">{{ $t.hint }}</p>
+  <details class="map-directory"><summary>{{ $t.directory }}</summary><div class="map-directory-grid">{{ range sort ($sites | collections.Append $regions) "name" }}<div data-map-place="{{ .id }}"><h3>{{ .name }}</h3>{{ if eq .precision "country" }}<p>{{ $t.unknownLocality }}</p>{{ end }}<ul>{{ range .people }}<li>{{ .name }}</li>{{ end }}</ul></div>{{ end }}</div></details>
+  <noscript><style>.birth-maps-grid{display:none}</style></noscript>
+  <script type="application/json" id="family-map-data">{{ dict "sites" $sites "regions" $regions "copy" $t | jsonify | safeJS }}</script>
+</section>

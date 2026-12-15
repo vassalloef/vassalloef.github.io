@@ -1,0 +1,371 @@
+{
+  "places": [
+    {
+      "id": "ar-3436221",
+      "name": "Ayacucho",
+      "country": "AR",
+      "lat": -37.15276,
+      "lon": -58.48838,
+      "aliases": [
+        "Ayacucho, Ayacucho, Buenos Aires"
+      ],
+      "source": "https://www.geonames.org/3436221"
+    },
+    {
+      "id": "ar-3428775",
+      "name": "San Justo",
+      "country": "AR",
+      "lat": -34.68107,
+      "lon": -58.56379,
+      "aliases": [
+        "San Justo, La Matanza, Buenos Aires"
+      ],
+      "source": "https://www.geonames.org/3428775"
+    },
+    {
+      "id": "ar-3429577",
+      "name": "Resistencia",
+      "country": "AR",
+      "lat": -27.46363,
+      "lon": -58.98665,
+      "aliases": [
+        "Resistencia",
+        "Resistencia, San Fernando, Chaco"
+      ],
+      "source": "https://www.geonames.org/3429577"
+    },
+    {
+      "id": "ar-3434510",
+      "name": "El Palmar",
+      "country": "AR",
+      "lat": -27.51833,
+      "lon": -59.00425,
+      "aliases": [
+        "El Palmar, Chaco",
+        "El Palmar, San Fernando, Chaco"
+      ],
+      "source": "https://www.geonames.org/3434510"
+    },
+    {
+      "id": "ar-3434154",
+      "name": "Empedrado",
+      "country": "AR",
+      "lat": -27.95178,
+      "lon": -58.80584,
+      "aliases": [
+        "Empedrado, Corrientes"
+      ],
+      "source": "https://www.geonames.org/3434154"
+    },
+    {
+      "id": "ar-3432707",
+      "name": "La Eduvigis",
+      "country": "AR",
+      "lat": -26.83607,
+      "lon": -59.06211,
+      "aliases": [
+        "La Eduvigis, Chaco"
+      ],
+      "source": "https://www.geonames.org/3432707"
+    },
+    {
+      "id": "ar-3435340",
+      "name": "Colonia Benítez",
+      "country": "AR",
+      "lat": -27.33026,
+      "lon": -58.94579,
+      "aliases": [
+        "Colonia Benitez, Chaco"
+      ],
+      "source": "https://www.geonames.org/3435340"
+    },
+    {
+      "id": "uy-3440714",
+      "name": "Salto",
+      "country": "UY",
+      "lat": -31.38811,
+      "lon": -57.95983,
+      "aliases": [
+        "Salto"
+      ],
+      "source": "https://www.geonames.org/3440714"
+    },
+    {
+      "id": "es-3127476",
+      "name": "Burela",
+      "country": "ES",
+      "lat": 43.662,
+      "lon": -7.367,
+      "aliases": [
+        "Burela de Cabo, Cervo, Lugo, Galicia",
+        "Burela, Lugo, Galicia"
+      ],
+      "source": "https://www.geonames.org/3127476"
+    },
+    {
+      "id": "es-3125287",
+      "name": "Cervo",
+      "country": "ES",
+      "lat": 43.67019,
+      "lon": -7.41013,
+      "aliases": [
+        "Cervo, Lugo, Galicia"
+      ],
+      "source": "https://www.geonames.org/3125287"
+    },
+    {
+      "id": "it-3164699",
+      "name": "Varese",
+      "country": "IT",
+      "lat": 45.82058,
+      "lon": 8.82511,
+      "aliases": [
+        "Varese, Lombardia"
+      ],
+      "source": "https://www.geonames.org/3164699"
+    },
+    {
+      "id": "it-3165072",
+      "name": "Udine",
+      "country": "IT",
+      "lat": 46.0693,
+      "lon": 13.23715,
+      "aliases": [
+        "Udine, Friuli Venezia Giulia",
+        "Udine, Friuli-Venezia Giulia"
+      ],
+      "source": "https://www.geonames.org/3165072"
+    },
+    {
+      "id": "it-3166265",
+      "name": "Spigno Monferrato",
+      "country": "IT",
+      "lat": 44.54314,
+      "lon": 8.33395,
+      "aliases": [
+        "Spigno Monferrato, Alessandria, Piemonte"
+      ],
+      "source": "https://www.geonames.org/3166265"
+    },
+    {
+      "id": "it-3166691",
+      "name": "Serole",
+      "country": "IT",
+      "lat": 44.55404,
+      "lon": 8.25974,
+      "aliases": [
+        "Serole, Asti, Piemonte"
+      ],
+      "source": "https://www.geonames.org/3166691"
+    },
+    {
+      "id": "it-3171728",
+      "name": "Padova",
+      "country": "IT",
+      "lat": 45.40797,
+      "lon": 11.88586,
+      "aliases": [
+        "Padova, Veneto"
+      ],
+      "source": "https://www.geonames.org/3171728"
+    },
+    {
+      "id": "it-3172542",
+      "name": "Moruzzo",
+      "country": "IT",
+      "lat": 46.11967,
+      "lon": 13.124,
+      "aliases": [
+        "Moruzzo, Udine"
+      ],
+      "source": "https://www.geonames.org/3172542"
+    },
+    {
+      "id": "it-3176219",
+      "name": "Genova",
+      "country": "IT",
+      "lat": 44.40478,
+      "lon": 8.94439,
+      "aliases": [
+        "Genova, Liguria"
+      ],
+      "source": "https://www.geonames.org/3176219"
+    },
+    {
+      "id": "it-3177292",
+      "name": "Fagagna",
+      "country": "IT",
+      "lat": 46.10698,
+      "lon": 13.09361,
+      "aliases": [
+        "Fagagna, Udine, Friuli Venezia Giulia"
+      ],
+      "source": "https://www.geonames.org/3177292"
+    },
+    {
+      "id": "it-3178247",
+      "name": "Comabbio",
+      "country": "IT",
+      "lat": 45.77359,
+      "lon": 8.67833,
+      "aliases": [
+        "Comabbio, Varese, Lombardia"
+      ],
+      "source": "https://www.geonames.org/3178247"
+    },
+    {
+      "id": "it-3179674",
+      "name": "Castelgomberto",
+      "country": "IT",
+      "lat": 45.58267,
+      "lon": 11.39007,
+      "aliases": [
+        "Castelgomberto, Vicenza, Veneto"
+      ],
+      "source": "https://www.geonames.org/3179674"
+    },
+    {
+      "id": "it-3181186",
+      "name": "Calizzano",
+      "country": "IT",
+      "lat": 44.23612,
+      "lon": 8.11817,
+      "aliases": [
+        "Calizzano, Savona, Liguria"
+      ],
+      "source": "https://www.geonames.org/3181186"
+    },
+    {
+      "id": "it-3181259",
+      "name": "Cairo Montenotte",
+      "country": "IT",
+      "lat": 44.3979,
+      "lon": 8.27775,
+      "aliases": [
+        "Cairo Montenotte, Savona, Liguria"
+      ],
+      "source": "https://www.geonames.org/3181259"
+    },
+    {
+      "id": "it-3220020",
+      "name": "Plaino",
+      "country": "IT",
+      "lat": 46.11056,
+      "lon": 13.17944,
+      "aliases": [
+        "Plaino, Pagnacco, Udine, Friuli Venezia Giulia"
+      ],
+      "source": "https://www.geonames.org/3220020"
+    },
+    {
+      "id": "it-3220021",
+      "name": "Zampis",
+      "country": "IT",
+      "lat": 46.1175,
+      "lon": 13.18,
+      "aliases": [
+        "Zampis, Pagnacco, Udine"
+      ],
+      "source": "https://www.geonames.org/3220021"
+    },
+    {
+      "id": "it-3220022",
+      "name": "Pagnacco",
+      "country": "IT",
+      "lat": 46.11462,
+      "lon": 13.18377,
+      "aliases": [
+        "Pagnacco, Udine, Friuli Venezia Giulia",
+        "Pagnacco, Udine, Friuli-Venezia Giulia"
+      ],
+      "source": "https://www.geonames.org/3220022"
+    },
+    {
+      "id": "it-3220028",
+      "name": "Fontanabona",
+      "country": "IT",
+      "lat": 46.14249,
+      "lon": 13.18502,
+      "aliases": [
+        "Fontanabona, Pagnacco, Udine, Friuli Venezia Giulia"
+      ],
+      "source": "https://www.geonames.org/3220028"
+    },
+    {
+      "id": "it-7603226",
+      "name": "San Martino d'Albaro",
+      "country": "IT",
+      "lat": 44.40656,
+      "lon": 8.97562,
+      "aliases": [
+        "San Martino D'albaro",
+        "San Martino d'Albaro, Genova",
+        "San Martino d'Albaro, Genova, Genova"
+      ],
+      "source": "https://www.geonames.org/7603226"
+    },
+    {
+      "id": "it-8949674",
+      "name": "Rocchetta Cairo",
+      "country": "IT",
+      "lat": 44.42919,
+      "lon": 8.29972,
+      "aliases": [
+        "Rocchetta Cairo",
+        "Rocchetta Cairo, Cairo Montenotte, Genova, Liguria",
+        "Rocchetta Cairo, Cairo Montenotte, Savona, Liguria"
+      ],
+      "source": "https://www.geonames.org/8949674"
+    },
+    {
+      "id": "it-8984058",
+      "name": "Santa Giulia",
+      "country": "IT",
+      "lat": 44.47112,
+      "lon": 8.22973,
+      "aliases": [
+        "Santa Giulia, Dego, Savona, Liguria"
+      ],
+      "source": "https://www.geonames.org/8984058"
+    },
+    {
+      "id": "be-2796575",
+      "name": "Hansbeke",
+      "country": "BE",
+      "lat": 51.07442,
+      "lon": 3.53571,
+      "aliases": [
+        "Hansbeke, Flandes Oriental"
+      ],
+      "source": "https://www.geonames.org/2796575"
+    },
+    {
+      "id": "be-2785094",
+      "name": "Ursel",
+      "country": "BE",
+      "lat": 51.12895,
+      "lon": 3.48655,
+      "aliases": [
+        "Ursel, Flandes Oriental"
+      ],
+      "source": "https://www.geonames.org/2785094"
+    },
+    {
+      "id": "be-2790235",
+      "name": "Nevele",
+      "country": "BE",
+      "lat": 51.03531,
+      "lon": 3.54574,
+      "aliases": [
+        "Nevele, Flandes Oriental"
+      ],
+      "source": "https://www.geonames.org/2790235"
+    }
+  ],
+  "regions": [
+    {
+      "id": "country-be",
+      "country": "BE"
+    }
+  ]
+}
