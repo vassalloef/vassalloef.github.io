@@ -63,7 +63,8 @@ including those excluded, remain archived verbatim in
 `docs/belgian-branch-research-2026-12-15.json` and `.md`.
 `additionalPeople` supplies stable local IDs for documented ancestors without
 FamilySearch profile IDs. Pedro now has the exact birth 5 March 1855 in
-Hansbeke; María Matilde has January 1857, with the day and town still unknown.
+Hansbeke; María Mathilda D’haenens has 30 January 1857 in Nevele, subsequently confirmed
+by the family.
 The 26 admitted bilingual facts replace only two superseded facts and retain
 earlier Argentine notes. Estimated years and unverified death/place readings
 stay in the archive. New birth markers cover Hansbeke, Ursel, and Nevele. The 53
@@ -78,7 +79,7 @@ text and website data, or add `--check` to verify synchronization. Both importer
 work offline, leave FamilySearch untouched, and preserve the other branches.
 
 Two birthplace maps follow the tree: Argentina/Uruguay and Spain/Italy/Belgium. They
-include only displayed ancestors with a recorded locality, currently 64 people
+include only displayed ancestors with a recorded locality, currently 65 people
 in 32 places. `data/family_places.json` groups spelling and historical province
 variants by locality, with reviewed coordinates and GeoNames source links.
 `docs/family-map-geodata.json` records the geographic selection and homonym

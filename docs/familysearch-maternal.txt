@@ -47,6 +47,7 @@ DECISIONES Y DISCREPANCIAS
 - De los 27 textos del complemento belga se muestran 26; el de Marie Anne queda archivado con su filiación en revisión. Se reemplaza la nota de agricultor de Pedro por la del guardabarreras y agricultor; la inferencia migratoria de María Matilde pasa a enero de 1884–julio de 1890, solo si los padres viajaron juntos. No se deduce barco ni subsidio.
 - René/Ireneo y Alphonsus se conservan como investigación colateral, sin agregarlos como antepasados ni dar por probada la identidad de René e Ireneo. Las notas internas, discrepancias, variantes y fuentes se conservan íntegramente.
 - Corrección posterior de la familia: se asigna la bandera de Bélgica a Bruno D’haenens, Coleta Bultinck, Benedictus Dominicus Van de Voorde, Theresia Teirlinck, Joannes De Weert y Joanna Catharina Plets. El país es una indicación familiar; no se completan sus localidades natales. Se retira el sombreado de Bélgica del mapa: los casos sin localidad se conservan en el listado, y el mapa usa únicamente puntos de localidades documentadas.
+- Dato confirmado por la familia el 15/12/2026: nombre María Mathilda D’haenens, nacimiento el 30/01/1857 en Nevele, Flandes Oriental, Bélgica. Se reemplazan la fecha limitada a enero de 1857 y la localidad desconocida. Se conserva el ID fs-pm1p-n7k, sus padres, sus notas y las transcripciones anteriores. En el mapa pasa al marcador existente de Nevele; no permanece en el grupo sin localidad.
 
 INVESTIGACIÓN COMPLEMENTARIA — silvia-zampa-research-2026-12-15.md
 # Silvia Zampa · Cambios para el árbol familiar
@@ -2914,10 +2915,10 @@ Silvia Zampa
             Defunción: ?
             Lugar de nacimiento: Hansbeke, Flandes Oriental, Bélgica
 
-      Madre: María Matilde D’haenens
-        Nacimiento: 01/1857
+      Madre: María Mathilda D’haenens
+        Nacimiento: 30/01/1857
         Defunción: ?
-        Lugar de nacimiento: Bélgica
+        Lugar de nacimiento: Nevele, Flandes Oriental, Bélgica
         Perfil: https://www.familysearch.org/en/tree/person/details/PM1P-N7K
 
         Padre: Bruno D’haenens
@@ -3326,7 +3327,7 @@ Se casó con Maria Mathildis D’haenens en Hansbeke el 27 de abril de 1882. Ent
 
 Se conserva su firma en dos casamientos, el suyo en Hansbeke en 1882 y el de su hija Delfina en Resistencia en 1908.
 
-María Matilde D’haenens [fs-pm1p-n7k]
+María Mathilda D’haenens [fs-pm1p-n7k]
 Su hijo Ireneo nació en Bélgica y su hija Delfina en Empedrado, Corrientes.
 
 En 1895 declaró cuatro hijos y trece años de matrimonio con Pedro.
@@ -6263,7 +6264,7 @@ Estado en la página: incluido como Pedro Van de Voorde.
 
 Maria Matilde Domenero [PM1P-N7K]
 https://www.familysearch.org/en/tree/person/details/PM1P-N7K
-Estado en la página: incluido como María Matilde D’haenens.
+Estado en la página: incluido como María Mathilda D’haenens.
 {
   "id": "PM1P-N7K",
   "url": "https://www.familysearch.org/en/tree/person/details/PM1P-N7K",

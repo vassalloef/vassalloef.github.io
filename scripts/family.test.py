@@ -2,7 +2,7 @@
 """Regression checks for dates transcribed in several languages and deep trees."""
 import unittest
 import json
-from check_family import validate_family, validate_regions
+from check_family import validate_family, validate_regions, validate_places
 from import_familysearch import EDITS, exact_date, curate_people
 import import_maternal_familysearch as maternal
 from family_research import raw_archive
@@ -136,7 +136,7 @@ class MaternalResearch(unittest.TestCase):
         self.assertEqual(delfina['birthDate'], '1890-07-20')
         self.assertEqual(delfina['deathDate'], '1981-06-20')
         self.assertEqual(delfina['birthPlace'], 'Empedrado, Corrientes')
-        for key, name in [('fs-pm1g-bcg', 'Pedro Van de Voorde'), ('fs-pm1p-n7k', 'María Matilde D’haenens')]:
+        for key, name in [('fs-pm1g-bcg', 'Pedro Van de Voorde'), ('fs-pm1p-n7k', 'María Mathilda D’haenens')]:
             person = self.people[key]
             self.assertEqual(person['name'], name)
             self.assertEqual(person['birthCountry'], 'BE')
@@ -168,20 +168,23 @@ class MaternalResearch(unittest.TestCase):
 
     def test_country_regions_only_include_relatives_whose_town_is_unknown(self):
         _, mapped = validate_regions(self.family)
-        unknown = {'fs-pm1p-n7k', 'bruno-dhaenens', 'coleta-bultinck', 'benedictus-dominicus-van-de-voorde', 'theresia-teirlinck', 'joannes-de-weert', 'joanna-catharina-plets'}
+        unknown = {'bruno-dhaenens', 'coleta-bultinck', 'benedictus-dominicus-van-de-voorde', 'theresia-teirlinck', 'joannes-de-weert', 'joanna-catharina-plets'}
         self.assertEqual(mapped, dict.fromkeys(unknown, 'country-be'))
         # A future known town must leave the country-only group automatically.
         family = json.loads(json.dumps(self.family))
-        family['people']['fs-pm1p-n7k']['birthPlace'] = 'Documented town'
+        family['people']['bruno-dhaenens']['birthPlace'] = 'Documented town'
         _, mapped = validate_regions(family)
-        self.assertEqual(mapped, dict.fromkeys(unknown - {'fs-pm1p-n7k'}, 'country-be'))
+        self.assertEqual(mapped, dict.fromkeys(unknown - {'bruno-dhaenens'}, 'country-be'))
 
     def test_belgian_records_extend_complete_couples_and_preserve_date_precision(self):
         ids = self.edits['belgianSupplementLocalIds']
         p = self.people
         self.assertEqual(p[ids['pedro']]['birthDate'], '1855-03-05')
-        self.assertEqual(p[ids['matilde']]['birthDate'], '1857-01')
-        self.assertNotIn('birthPlace', p[ids['matilde']])
+        self.assertEqual(p[ids['matilde']]['birthDate'], '1857-01-30')
+        self.assertEqual(p[ids['matilde']]['birthPlace'], 'Nevele, Flandes Oriental')
+        _, towns = validate_places(self.family)
+        self.assertEqual(towns[ids['matilde']], towns[ids['francies']])
+        self.assertEqual(towns[ids['matilde']], 'be-2790235')
         self.assertEqual(p[ids['juan']]['birthDate'], '1823-07-20')
         self.assertEqual(p[ids['bruno']]['deathDate'], '1871-12-01')
         self.assertEqual(p[ids['henricus']]['birthDate'], '1793-11-17')
